@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>朝のラテアート</title>
+<link rel="stylesheet" href="style.css?v=1"><script defer src="engine.js?v=1"></script><script defer src="app.js?v=1"></script></head>
+<body><main aria-label="朝のラテアート"><header><h1>❧ 朝のラテアート ❧</h1><div class="stats">
+<div class="milk"><b>ミルク</b><progress id="milk" value="100" max="100" aria-label="残りのミルク"></progress></div>
+<div><b>残り時間</b><strong id="time">0:30</strong></div>
+<div><b>注ぎ跡</b><span id="dots" aria-label="進み具合 0%">○○○○○</span></div>
+</div></header>
+<canvas width="1122" height="817" id="cup" tabindex="0" aria-label="ラテアートのカップ。矢印で移動し、スペースキーを押しながら注げます。"></canvas>
+<footer><p id="status" aria-live="polite">なぞって注ぐ</p><div class="actions"><button id="start">▶ はじめる</button><button id="retry">↻ やり直し</button></div></footer>
+</main></body></html>
