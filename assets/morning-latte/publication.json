@@ -3,10 +3,10 @@
   "game_url": "https://kicchomen.github.io/game-idea-lab/games/morning-latte/?v=20261129a",
   "pages_commit": "7704b079868ed88a19968616818c67c2383db950",
   "blogger_post_id": "7615455727993870313",
-  "blogger_status": "draft",
-  "public_article_url": null,
-  "published_at": null,
-  "blocking_check": "Blogger CDN upload not verified; draft uses GitHub Pages images temporarily",
+  "blogger_status": "published",
+  "public_article_url": "https://game-idea-lab.blogspot.com/2026/11/blog-post_29.html",
+  "published_at": "2026-11-29T12:20:11.768+09:00",
+  "blocking_check": null,
   "preview_viewport_widths": [
     320,
     360,
@@ -22,5 +22,20 @@
     680
   ],
   "desktop_preview_embed_start_and_reset_verified": true,
-  "physical_phone_tested": false
+  "physical_phone_tested": false,
+  "preview_embed_start_and_reset_verified_widths": [
+    "desktop",
+    320,
+    360,
+    390
+  ],
+  "live_embed_start_and_reset_verified_widths": [
+    "desktop",
+    320,
+    360,
+    390
+  ],
+  "images_host": "blogger.googleusercontent.com",
+  "live_cover_og_verified": true,
+  "article_source_verified_via_atom": true
 }
