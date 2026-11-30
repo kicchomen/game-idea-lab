@@ -1,0 +1,11 @@
+const {test}=require('node:test'),A=require('node:assert/strict');
+const {newMatch,play,tell}=require('../games/star-rooftop/engine.js');
+const run=(moves,s=newMatch())=>moves.reduce(play,s);
+test('guard blocks the exact move telegraphed by the opponent',()=>{let s=newMatch(); A.equal(tell(s),'heavy'); s=play(s,'guard'); A.equal(s.hp,5); A.equal(s.turn,1); A.match(s.message,/受け止め/);});
+test('rest recovers charge against guard; jab is blocked',()=>{let s=play(newMatch(),'guard');A.equal(tell(s),'guard');A.equal(play(s,'jab').rival,6);A.equal(play({...s,st:0},'rest').st,2);});
+test('three clean counters win without mutating original input or advancing KO',()=>{let original=newMatch();let s=run(['guard','rest','jab','jab','guard','rest','guard','jab'],original);A.equal(s.result,'win');A.equal(s.hp,5);A.equal(original.turn,0);A.equal(play(s,'rest'),s);});
+test('ignoring heavy attacks loses; retry is clean',()=>{let s=run(Array(7).fill('rest'));A.equal(s.result,'loss');A.equal(s.hp,0);A.deepEqual(newMatch(),{turn:0,hp:5,rival:6,st:2,result:null,message:''});});
+test('invalid actions and taking a jab without charge do not advance',()=>{let s={...newMatch(),st:0};for(const m of ['jab','noop',null])A.equal(play(s,m),s);});
+test('jab loses to heavy and spends charge but interrupts an opening',()=>{let s=play(newMatch(),'jab');A.equal(s.hp,3);A.equal(s.rival,6);A.equal(s.st,1);s=run(['guard','rest','jab']);A.equal(s.rival,4);A.equal(s.st,2);});
+test('round limit awards win only when strictly ahead as fractions of full HP',()=>{let s=run(Array(12).fill('guard'));A.equal(s.result,'loss');s=run(['guard','rest','jab',...Array(9).fill('guard')]);A.equal(s.result,'win');});
+test('an opening can follow an opening; at two initial charge, three jabs need a rest',()=>{let s=run(['guard','guard','jab','jab','guard','guard','guard']);A.equal(tell(s),'open');A.equal(s.st,0);A.equal(play(s,'jab'),s);});

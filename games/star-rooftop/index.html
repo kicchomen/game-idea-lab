@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="星空ロボボクシング。相手の構えを見て、打つ・守る・休むを選ぶブラウザゲーム。">
+<title>星空ロボボクシング | STAR ROOFTOP</title><link rel="stylesheet" href="style.css">
+<script src="engine.js" defer></script><script src="game.js" defer></script></head>
+<body><main class="cabinet">
+<h1 aria-label="星空ロボボクシング"><span lang="en">STAR ROOFTOP</span></h1>
+<section class="hud" aria-label="体力とスタミナ">
+ <div class="fighter you"><div><i class="robot mint" aria-hidden="true"></i><b lang="en">YOU</b></div>
+ <label><b>HP</b><meter id="you-hp" aria-label="自分の体力" min="0" max="5" value="5"></meter><span id="you-hp-no">5</span></label>
+ <label><b>ST</b><meter id="stamina" aria-label="自分のスタミナ" min="0" max="3" value="2"></meter><span id="stamina-no">2</span></label></div>
+ <div class="fighter rival"><div><i class="robot flame" aria-hidden="true"></i><b lang="en">RIVAL</b></div>
+ <label><b>HP</b><meter id="rival-hp" aria-label="相手の体力" min="0" max="6" value="6"></meter><span id="rival-hp-no">6</span></label>
+ <label><b>ST</b><meter id="rival-st" aria-label="相手のパンチの勢い" min="0" max="3" value="3"></meter><span id="rival-st-no">3</span></label></div>
+</section>
+<figure class="arena" id="arena"><img src="arena.webp" alt="星空を背にミント色と赤色のロボが、屋上のリングで対峙している" width="800" height="616"><figcaption id="round">TURN 1 / 12</figcaption><output id="event" hidden></output></figure>
+<section class="tell" aria-label="相手の構え" aria-live="polite"><i class="robot flame" aria-hidden="true"></i><div><b id="pose" lang="en">WIND UP</b><span id="hint">相手が大振りをためている</span></div></section>
+<section class="moves" aria-label="操作">
+<button type="button" data-move="jab" aria-keyshortcuts="1"><b lang="en">JAB</b><small>打つ・ST −1</small></button>
+<button type="button" data-move="guard" aria-keyshortcuts="2"><b lang="en">GUARD</b><small>守る</small></button>
+<button type="button" data-move="rest" aria-keyshortcuts="3"><b lang="en">REST</b><small>休む・ST ＋2</small></button>
+</section>
+<button type="button" id="retry"><b lang="en">REMATCH</b><small> 最初から</small></button>
+<span class="sr" id="feedback" role="status"></span>
+</main></body></html>

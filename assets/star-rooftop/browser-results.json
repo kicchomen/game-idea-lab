@@ -1,0 +1,343 @@
+{
+  "standalone": [
+    {
+      "viewport": [
+        1200,
+        850
+      ],
+      "input": "keyboard",
+      "initial": {
+        "innerWidth": 1200,
+        "clientWidth": 1200,
+        "scrollWidth": 1200,
+        "innerHeight": 850,
+        "scrollHeight": 850,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 1200,
+        "clientWidth": 1200,
+        "scrollWidth": 1200,
+        "innerHeight": 850,
+        "scrollHeight": 850,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 1200,
+        "clientWidth": 1200,
+        "scrollWidth": 1200,
+        "innerHeight": 850,
+        "scrollHeight": 850,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "innerHeight": 568,
+        "scrollHeight": 568,
+        "top": 0,
+        "bottom": 522.078125,
+        "button": 516.078125,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "innerHeight": 568,
+        "scrollHeight": 568,
+        "top": 0,
+        "bottom": 522.078125,
+        "button": 516.078125,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "innerHeight": 568,
+        "scrollHeight": 568,
+        "top": 0,
+        "bottom": 522.078125,
+        "button": 516.078125,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "innerHeight": 640,
+        "scrollHeight": 640,
+        "top": 0,
+        "bottom": 557.203125,
+        "button": 551.203125,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "innerHeight": 640,
+        "scrollHeight": 640,
+        "top": 0,
+        "bottom": 557.203125,
+        "button": 551.203125,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "innerHeight": 640,
+        "scrollHeight": 640,
+        "top": 0,
+        "bottom": 557.203125,
+        "button": 551.203125,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "innerHeight": 700,
+        "scrollHeight": 700,
+        "top": 0,
+        "bottom": 583.765625,
+        "button": 577.765625,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "innerHeight": 700,
+        "scrollHeight": 700,
+        "top": 0,
+        "bottom": 583.765625,
+        "button": 577.765625,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "innerHeight": 700,
+        "scrollHeight": 700,
+        "top": 0,
+        "bottom": 583.765625,
+        "button": 577.765625,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    }
+  ],
+  "localEmbed": [
+    {
+      "viewport": [
+        1200,
+        850
+      ],
+      "input": "mouse",
+      "initial": {
+        "innerWidth": 750,
+        "clientWidth": 750,
+        "scrollWidth": 750,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 750,
+        "clientWidth": 750,
+        "scrollWidth": 750,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 750,
+        "clientWidth": 750,
+        "scrollWidth": 750,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    }
+  ],
+  "physicalPhone": false
+}
