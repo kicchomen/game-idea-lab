@@ -339,5 +339,200 @@
       "blankErrors": true
     }
   ],
-  "physicalPhone": false
+  "physicalPhone": false,
+  "liveEmbed": [
+    {
+      "viewport": [
+        1200,
+        850
+      ],
+      "input": "mouse",
+      "initial": {
+        "innerWidth": 810,
+        "clientWidth": 810,
+        "scrollWidth": 810,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 810,
+        "clientWidth": 810,
+        "scrollWidth": 810,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 810,
+        "clientWidth": 810,
+        "scrollWidth": 810,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 644.5625,
+        "button": 638.5625,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 288,
+        "clientWidth": 288,
+        "scrollWidth": 288,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 496.46875,
+        "button": 490.46875,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 328,
+        "clientWidth": 328,
+        "scrollWidth": 328,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 528.828125,
+        "button": 522.828125,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "input": "emulated touch",
+      "initial": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "win": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "loss": {
+        "innerWidth": 358,
+        "clientWidth": 358,
+        "scrollWidth": 358,
+        "innerHeight": 650,
+        "scrollHeight": 650,
+        "top": 0,
+        "bottom": 555.421875,
+        "button": 549.421875,
+        "arena": 800
+      },
+      "repeatReset": true,
+      "blankErrors": true
+    }
+  ],
+  "draftPreview": {
+    "viewportWidth": [
+      1200,
+      320,
+      360,
+      390
+    ],
+    "articleWidth": [
+      666,
+      288,
+      328,
+      358
+    ],
+    "loadedImageSizes": [
+      [
+        1280,
+        720
+      ],
+      [
+        404,
+        720
+      ]
+    ],
+    "controlsAndRematchVerified": true
+  }
 }

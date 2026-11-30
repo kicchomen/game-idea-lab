@@ -1,0 +1,22 @@
+{
+  "title": "発案＆試遊｜星空ロボボクシング",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/star-rooftop/?v=20261130a",
+  "pages_commit": "9249a6d90add32c486f543f02bfcb483b0522aaa",
+  "pages_build_verified": "built",
+  "blogger_post_id": "6615625289986056383",
+  "blogger_status": "published",
+  "public_article_url": "https://game-idea-lab.blogspot.com/2026/11/blog-post_30.html",
+  "published_at": "2026-11-30T10:10:20.454+09:00",
+  "source_verified_atom_exact": true,
+  "image_cdn": "blogger.googleusercontent.com",
+  "og_cover_verified": true,
+  "live_embed_success_failure_rematch_widths": [
+    1200,
+    320,
+    360,
+    390
+  ],
+  "physical_phone_tested": false,
+  "initial_human_test": false,
+  "node_tests_passed": 1266
+}
