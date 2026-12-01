@@ -1,0 +1,78 @@
+{
+  "title": "発案＆試遊｜ガラス工房の色あわせ",
+  "blogger_post_id": "6697348919685664141",
+  "blogger_status": "published_verified",
+  "published_at": "2026-12-01T10:13:00+09:00",
+  "published_at_precision": "minute",
+  "public_article_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/glass-color-studio/?v=20261201a",
+  "pages_commit": "5bd957bf7a53fb35135ba3ecf059865b3fdc1641",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/46550918327",
+  "pages_build_verified": "success",
+  "image_cdn": {
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA4c8rkt_ePZqxByxnb85Rv-Av7IFNaU55HNey1wjdyRMWgNvlw3UiQkKh352LmMJmjuk_lsT4N34NiAwY9QkD49PEYdBfqmCcs4SPOkObz2aWcgJEEZxS9ZiC592eqNv4rFqJ6egLKo_uURB6smUQxrlgkyMeF7UFRU2RHRFWPfiuxdPy-3Wsx6XWPRQ/s1080/cover.jpg",
+    "design": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigrT1SBGdv2i2aMFmIT3mp-EUPJob_HNrtQpnsR6EppCLG_LO-YL21YYPvb4ulFc_-LY7qku3TImQEOW91Em85XQ175nYlEuw6trpcS1leF8NY0R5oE4Vnmnq3Kd4-OE9SBbF2VBaiHygfBif3bbWOus8rA6AJ6biz9lp-2tgdJk41pWuP-ISM6odKiIY/s810/design.jpg"
+  },
+  "og_cover_verified": true,
+  "editor_saved_readback_exact": true,
+  "browser_embed": [
+    {
+      "viewport": [
+        1200,
+        800
+      ],
+      "iframe": [
+        810,
+        700
+      ],
+      "images_loaded": 2,
+      "first_order_delivered": true,
+      "loss_retry": false,
+      "no_horizontal_page_or_internal_iframe_overflow": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "iframe": [
+        273,
+        565
+      ],
+      "images_loaded": 2,
+      "first_order_delivered": true,
+      "loss_retry": true,
+      "no_horizontal_page_or_internal_iframe_overflow": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "iframe": [
+        313,
+        565
+      ],
+      "images_loaded": 2,
+      "first_order_delivered": true,
+      "loss_retry": false,
+      "no_horizontal_page_or_internal_iframe_overflow": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "iframe": [
+        343,
+        565
+      ],
+      "images_loaded": 2,
+      "first_order_delivered": true,
+      "loss_retry": false,
+      "no_horizontal_page_or_internal_iframe_overflow": true
+    }
+  ],
+  "physical_phone_tested": false,
+  "human_first_time_tested": false
+}
