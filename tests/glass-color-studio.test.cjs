@@ -1,0 +1,7 @@
+const {test}=require('node:test'), A=require('node:assert/strict'), G=require('../games/glass-color-studio/engine.js');
+const mix=(s,a)=>a.reduce((out,c)=>G.add(out,c),s);
+test('target mixtures end in success in the full run',()=>{let s=G.start();for(let i=0;i<3;i++){const units=G.ORDERS[i].flatMap((n,j)=>Array(n).fill(j));s=mix(s,units);A.equal(G.distance(G.color(s),G.goal(s)),0);s=G.send(s);A.equal(s.order,i+1);}A.equal(s.mode,'won');A.equal(s.tries,3);});
+test('incorrect deliveries consume a batch and eventually fail',()=>{let s=G.start();for(let i=0;i<3;i++)s=G.send(mix(s,[0]));A.equal(s.mode,'lost');A.equal(s.tries,0);A.equal(G.add(s,1),s);A.equal(G.send(s),s);A.deepEqual(G.restart(s),G.start());});
+test('cannot submit blank glass, exceed five units, or use invalid color',()=>{const s=G.start();A.equal(G.send(s),s);A.equal(G.restart(s),s);A.equal(G.add(s,-1),s);A.equal(G.add(s,0.1),s);A.equal(G.count(mix(s,[0,1,2,0,1,2])),5);A.equal(s.parts.length,0);});
+test('recycling uses one batch, not an order',()=>{const s=G.restart(mix(G.start(),[1,2]));A.equal(s.tries,2);A.deepEqual(s.parts,[]);A.equal(s.order,0);});
+test('enumerate every feasible mix: all accepted solutions require color combinations',()=>{for(let j=0;j<3;j++){let accepted=0;for(let a=0;a<=5;a++)for(let b=0;b<=5-a;b++)for(let c=0;c<=5-a-b;c++){if(G.distance(G.mix([a,b,c]),G.mix(G.ORDERS[j]))<=G.TOL){accepted++;A.ok([a,b,c].filter(x=>x>0).length>=2);}}A.ok(accepted>0);}});

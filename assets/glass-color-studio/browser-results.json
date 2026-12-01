@@ -1,0 +1,89 @@
+{
+  "device": "Chrome desktop / isolated responsive iframe at CSS sizes (not a physical smartphone)",
+  "rendering": {
+    "reference": "design.jpg",
+    "reference_generated_before_implementation": true,
+    "design_differences": [
+      "SVG facets simplify crystal detail",
+      "indicator reflects actual added dyes rather than a fixed graphic",
+      "live coaching and attempt-cost instruction",
+      "test captured with two colors already added, so live tile is mint rather than the reference's sample blue"
+    ]
+  },
+  "rows": [
+    {
+      "viewport": [
+        470,
+        730
+      ],
+      "gamePanel": [
+        460,
+        633
+      ],
+      "document": [
+        470,
+        730
+      ],
+      "minButtonHeight": 44,
+      "success": true,
+      "fail": true,
+      "retry": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "gamePanel": [
+        310,
+        515
+      ],
+      "document": [
+        320,
+        568
+      ],
+      "minButtonHeight": 44,
+      "success": true,
+      "fail": true,
+      "retry": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "gamePanel": [
+        350,
+        565
+      ],
+      "document": [
+        360,
+        640
+      ],
+      "minButtonHeight": 44,
+      "success": true,
+      "fail": true,
+      "retry": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "gamePanel": [
+        380,
+        576
+      ],
+      "document": [
+        390,
+        700
+      ],
+      "minButtonHeight": 44,
+      "success": true,
+      "fail": true,
+      "retry": true
+    }
+  ],
+  "engineTests": 5,
+  "independentReview": "56 feasible mixtures; exact recipes through three orders; fixed post-submit and full-capacity focus; added textual proximity information. No human first impression test."
+}
