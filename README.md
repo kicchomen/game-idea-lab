@@ -567,3 +567,10 @@ Published 2026-11-05 10:46 JST: https://game-idea-lab.blogspot.com/2026/11/blog-
 - 公開記事: https://game-idea-lab.blogspot.com/2026/11/blog-post_21.html
 - 生成UI原本・検査: `assets/market-snowplow/generated-ui-reference.png`、`assets/market-snowplow/ui-v2-verification.md`
 - 公開台帳と本文控え: `assets/market-snowplow/publication.json`、`assets/market-snowplow/article.html`
+
+## 夕暮れトラム / Evening Tram（2026-12-02）
+加速・惰行・ブレーキを切り替え、56秒以内に2つの停留所へ。画像生成の運転席を先に設計し、計器と操作を実装。PC・スマホ3幅のChromeと公開埋め込みを検証。ゲーム固有9テスト、初見の人・実機スマホは未検査。
+- 記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_02.html
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/evening-tram/?v=20261202a
+- 生成画面と実ブラウザ比較: `assets/evening-tram/comparison.jpg`
+- 記録: `assets/evening-tram/{design-notes.md,qa/browser-results.json,article.html,publication.json}`

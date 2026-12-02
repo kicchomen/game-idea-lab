@@ -1,0 +1,116 @@
+{
+  "title": "発案＆試遊｜夕暮れトラム",
+  "blogger_post_id": "1777235632033895091",
+  "published_at": "2026-12-02T10:16:00+09:00",
+  "published_at_precision": "minute",
+  "public_article_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_02.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/evening-tram/?v=20261202a",
+  "pages_commit": "350442839e4f3627689ca2fc10b07fa00d5826e5",
+  "workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/46785492440",
+  "workflow_conclusion": "success",
+  "saved_html_exact_reload": true,
+  "cover_og_verified": true,
+  "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo2b2-oZ2a2-_dcnQhO3zyXl-cM4qi-zV0G3V8K3k3Beq9Qm0MlRjCNJxjvAG6yjkP19a1k9kpAQoXULigYbm1kIOojTEvF8MQso8RqyGLqJBt4kBbT8YZfJLyhY77x97WmH6DyQCO708TzIhcYm8OZepnbzLeNL8vA4LDlzMAfqdfgWYPo6I98BLJu60/s760-rw/clipboard.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWwnhG0C6di_TZFE3rcBQPIQHpBbbNQM3OFOsou76MACFlH0P3Z1lCKmnEdfhAh1SfXd1l-jQht7M1CkGd9g7AcvG1jAzJ6JNi2W3QcRlvY-VK8G2pu4DoGqotzYAhleSvgPgRuevvPaDB0U5J19wRpyuK1cJwMKEJueM-oX54KKqJ4HBqIn-rbRcZmCE/s720-rw/clipboard.png"
+  ],
+  "local_browser": "PC and mobile emulated touch: success, overshoot, repeated retry, pause/resume in four standalone and four iframe sizes; QA artifacts under qa/",
+  "saved_blogger_preview": "320/360/390 px with both images and active game. Outer 320 px scroll width 341 from Blogger preview-only watermark, absent from actual public article; not game overflow.",
+  "public_embeds": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "iframe": [
+        288,
+        565
+      ],
+      "loaded_images": [
+        [
+          760,
+          427
+        ],
+        [
+          480,
+          720
+        ]
+      ],
+      "enabled_power_and_pause": true,
+      "outer_width_fits": true,
+      "game_inner_has_no_scroll": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "iframe": [
+        328,
+        565
+      ],
+      "loaded_images": [
+        [
+          760,
+          427
+        ],
+        [
+          480,
+          720
+        ]
+      ],
+      "enabled_power_and_pause": true,
+      "outer_width_fits": true,
+      "game_inner_has_no_scroll": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "iframe": [
+        358,
+        565
+      ],
+      "loaded_images": [
+        [
+          760,
+          427
+        ],
+        [
+          480,
+          720
+        ]
+      ],
+      "enabled_power_and_pause": true,
+      "outer_width_fits": true,
+      "game_inner_has_no_scroll": true
+    },
+    {
+      "viewport": [
+        1200,
+        800
+      ],
+      "iframe": [
+        810,
+        700
+      ],
+      "loaded_images": [
+        [
+          760,
+          427
+        ],
+        [
+          480,
+          720
+        ]
+      ],
+      "enabled_power_and_pause": true,
+      "outer_width_fits": true,
+      "game_inner_has_no_scroll": true
+    }
+  ],
+  "physical_phone_tested": false,
+  "human_first_time_tested": false,
+  "existing_other_drafts_unchanged": 5
+}
