@@ -1,0 +1,298 @@
+[
+  {
+    "kind": "standalone",
+    "viewport": [
+      1200,
+      800
+    ],
+    "win": {
+      "w": 1200,
+      "h": 800,
+      "sw": 1200,
+      "sh": 800,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 1200,
+      "h": 800,
+      "sw": 1200,
+      "sh": 800,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "mouse and keyboard",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "standalone",
+    "viewport": [
+      320,
+      568
+    ],
+    "win": {
+      "w": 320,
+      "h": 568,
+      "sw": 320,
+      "sh": 568,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 320,
+      "h": 568,
+      "sw": 320,
+      "sh": 568,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "standalone",
+    "viewport": [
+      360,
+      640
+    ],
+    "win": {
+      "w": 360,
+      "h": 640,
+      "sw": 360,
+      "sh": 640,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 360,
+      "h": 640,
+      "sw": 360,
+      "sh": 640,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "standalone",
+    "viewport": [
+      390,
+      700
+    ],
+    "win": {
+      "w": 390,
+      "h": 700,
+      "sw": 390,
+      "sh": 700,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 390,
+      "h": 700,
+      "sw": 390,
+      "sh": 700,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "embed",
+    "viewport": [
+      1200,
+      800
+    ],
+    "win": {
+      "w": 1154,
+      "h": 700,
+      "sw": 1154,
+      "sh": 700,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 1154,
+      "h": 700,
+      "sw": 1154,
+      "sh": 700,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "mouse and keyboard",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "embed",
+    "viewport": [
+      320,
+      568
+    ],
+    "win": {
+      "w": 274,
+      "h": 565,
+      "sw": 274,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 274,
+      "h": 565,
+      "sw": 274,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "embed",
+    "viewport": [
+      360,
+      640
+    ],
+    "win": {
+      "w": 314,
+      "h": 565,
+      "sw": 314,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 314,
+      "h": 565,
+      "sw": 314,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  },
+  {
+    "kind": "embed",
+    "viewport": [
+      390,
+      700
+    ],
+    "win": {
+      "w": 344,
+      "h": 565,
+      "sw": 344,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "loss": {
+      "w": 344,
+      "h": 565,
+      "sw": 344,
+      "sh": 565,
+      "fit": true,
+      "hit": 44
+    },
+    "ordinaryInput": "emulated touchscreen",
+    "checks": [
+      "start",
+      "pause",
+      "frozen clock",
+      "resume",
+      "station 1",
+      "station 2",
+      "win",
+      "retry",
+      "overshoot",
+      "retry"
+    ],
+    "errors": []
+  }
+]
