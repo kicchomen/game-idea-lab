@@ -1,0 +1,146 @@
+{
+  "title": "発案＆試遊｜冬窓の星ひろい",
+  "blogger_post_id": "5374459187332607114",
+  "published_at": "2026-12-03T10:17:00+09:00",
+  "published_at_precision": "minute",
+  "public_article_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_03.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/winter-window/?v=20261203a",
+  "pages_commit": "c223f59b742a42ae59e54b33c437b2b60c2dd64b",
+  "workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/47009394419",
+  "workflow_conclusion": "success",
+  "saved_html_exact_reload": true,
+  "cover_og_verified": true,
+  "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiltYpfDeBTqsc9Kwhz429RRU36OgtvF_cRwczUVKv285tJl-ZzhEDy-efiaRKUSU7yWm-jh1xxU0Pfn4-GJJUcAurhgQvU-Js6FmFK6SgXJ7nthc_BbodrH_AgKbKUZgNhbQyKznub9ApyLwAmvBQwn7FFQHo-O2S9X4u7hc96RkcjUfivUY_gMwOoGEc/s880-rw/clipboard.jpeg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcclMF8gCgiCRWPn-MEzZN3aTR0UKClcDn-uqsgcxaEEU6oFjZ5PtumRCYk_QvsaYgKBCiznPUkA_ADGbi5194QVQEIdJY9XnHN_L4ejwnWfiHOe-j2crK0s4_vPrHaw1XkavmGtFURbT1ifwdoUKw_YLYXQtgEyuJo6X5DpIzngxzK5kSoDfPn9d6myQ/s870-rw/clipboard.jpeg"
+  ],
+  "existing_posts_untouched": true,
+  "tests_total": 1286,
+  "preview_sizes_css_px": [
+    [
+      1100,
+      800,
+      666,
+      775
+    ],
+    [
+      320,
+      568,
+      273,
+      510
+    ],
+    [
+      360,
+      640,
+      313,
+      510
+    ],
+    [
+      390,
+      700,
+      343,
+      510
+    ]
+  ],
+  "live_article_checks": [
+    {
+      "viewport": [
+        1100,
+        800
+      ],
+      "iframe": [
+        760,
+        775
+      ],
+      "images_loaded": [
+        [
+          880,
+          495
+        ],
+        [
+          870,
+          580
+        ]
+      ],
+      "win": true,
+      "reset": true,
+      "remaining_heat_in_win": 11,
+      "iframe_no_scroll": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "iframe": [
+        273,
+        510
+      ],
+      "images_loaded": [
+        [
+          880,
+          495
+        ],
+        [
+          870,
+          580
+        ]
+      ],
+      "win": true,
+      "reset": true,
+      "remaining_heat_in_win": 11,
+      "iframe_no_scroll": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "iframe": [
+        313,
+        510
+      ],
+      "images_loaded": [
+        [
+          880,
+          495
+        ],
+        [
+          870,
+          580
+        ]
+      ],
+      "win": true,
+      "reset": true,
+      "remaining_heat_in_win": 11,
+      "iframe_no_scroll": true
+    },
+    {
+      "viewport": [
+        390,
+        700
+      ],
+      "iframe": [
+        343,
+        510
+      ],
+      "images_loaded": [
+        [
+          880,
+          495
+        ],
+        [
+          870,
+          580
+        ]
+      ],
+      "win": true,
+      "reset": true,
+      "remaining_heat_in_win": 11,
+      "iframe_no_scroll": true
+    }
+  ],
+  "standalone_cloud_chromium_test": "Success, failure, repeat retry, drag and keyboard. Local tests see qa/local.json.",
+  "physical_phone_tested": false,
+  "human_playtest": false
+}
