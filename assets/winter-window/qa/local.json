@@ -1,0 +1,146 @@
+[
+  {
+    "w": 1100,
+    "h": 800,
+    "embed": false,
+    "layout": {
+      "width": 1100,
+      "height": 800,
+      "sw": 1100,
+      "sh": 800,
+      "mainBottom": 686.5,
+      "tile": 108.25,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": false
+  },
+  {
+    "w": 1100,
+    "h": 800,
+    "embed": true,
+    "layout": {
+      "width": 1068,
+      "height": 775,
+      "sw": 1068,
+      "sh": 775,
+      "mainBottom": 686.296875,
+      "tile": 108.25,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": false
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "embed": false,
+    "layout": {
+      "width": 320,
+      "height": 568,
+      "sw": 320,
+      "sh": 568,
+      "mainBottom": 380.359375,
+      "tile": 33.984375,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "embed": true,
+    "layout": {
+      "width": 288,
+      "height": 510,
+      "sw": 288,
+      "sh": 510,
+      "mainBottom": 378.828125,
+      "tile": 30.5625,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "embed": false,
+    "layout": {
+      "width": 360,
+      "height": 640,
+      "sw": 360,
+      "sh": 640,
+      "mainBottom": 382.265625,
+      "tile": 38.265625,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "embed": true,
+    "layout": {
+      "width": 328,
+      "height": 510,
+      "sw": 328,
+      "sh": 510,
+      "mainBottom": 380.734375,
+      "tile": 34.84375,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "embed": false,
+    "layout": {
+      "width": 390,
+      "height": 700,
+      "sw": 390,
+      "sh": 700,
+      "mainBottom": 386.84375,
+      "tile": 41.46875,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "embed": true,
+    "layout": {
+      "width": 358,
+      "height": 510,
+      "sw": 358,
+      "sh": 510,
+      "mainBottom": 382.171875,
+      "tile": 38.0625,
+      "button": 46
+    },
+    "win": true,
+    "loss": true,
+    "retry": true,
+    "touch": true
+  }
+]

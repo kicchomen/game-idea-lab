@@ -1,0 +1,10 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),e=require('../games/winter-window/engine.js');
+const win=[19,11,3,2,20,21,13,5,6];
+const lose=[16,17,8,9,1,0,28,29,30,31,23,22,15,14,13];
+const play=xs=>xs.reduce(e.melt,e.fresh());
+test('four starter panes, 22 heat, three distinct targets',()=>{const s=e.fresh();a.equal(s.clear.filter(Boolean).length,4);a.equal(s.heat,22);a.equal(new Set(e.stars).size,3);a.equal(s.found,0);});
+test('never wraps rows or opens nonadjacent and invalid values',()=>{const s=e.fresh();a.equal(e.adjacent(7,8),false);a.equal(e.adjacent(15,23),true);for(const x of [2,6,21,32,-1,2.5,NaN,null,undefined,'19'])a.equal(e.melt(s,x),s);});
+test('pays only once, does not mutate previous state, charges thick frost',()=>{const s=e.fresh(),n=e.melt(s,16);a.equal(n.heat,20);a.equal(s.heat,22);a.equal(s.clear[16],false);a.equal(e.melt(n,16),n);a.equal(e.melt(n,17).heat,19);});
+test('winning route and harmless subsequent input',()=>{const s=play(win);a.equal(s.phase,'win');a.equal(s.found,3);a.equal(s.heat,11);a.equal(e.melt(s,4),s);});
+test('losing route depletes heat before three stars, retry restores all',()=>{const s=play(lose);a.equal(s.phase,'loss');a.equal(s.heat,0);a.equal(s.found,0);a.equal(e.melt(s,21),s);a.equal(play(win).phase,'win');});
+test('adjacency and affordability invariant for 600 randomized routes',()=>{let seed=271139; for(let k=0;k<600;k++){let s=e.fresh();for(let t=0;t<32 && s.phase==='play';t++){const choices=Array.from({length:32},(_,j)=>j).filter(j=>!s.clear[j]&&[-8,-1,1,8].some(d=>Math.abs(d)===1&&(j/8|0)!==((j+d)/8|0)?false:s.clear[j+d])&&(e.thick.includes(j)?2:1)<=s.heat);a.ok(choices.length);seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=choices[seed%choices.length],n=e.melt(s,j);a.notEqual(n,s);a.equal(n.found,e.stars.filter(i=>n.clear[i]).length);a.equal(n.phase==='win',n.found===3);a.ok(n.heat>=0);s=n;}}});
