@@ -25,30 +25,56 @@ function tryTile(i,feedback=true){
  const newStar=next.found>state.found;
  state=next;draw(newStar?'星を見つけた。次の金色の光へ。':'霜がとけた。次は明るいふちのマスへ。');
 }
-function tileIndex(e){
+function gridPoint(e){
  const r=board.getBoundingClientRect();
- const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
- return x<0||x>=1||y<0||y>=1?null:(y*M.rows|0)*M.cols+(x*M.cols|0);
+ const x=(e.clientX-r.left)*M.cols/r.width,y=(e.clientY-r.top)*M.rows/r.height;
+ return x>=0&&x<M.cols&&y>=0&&y<M.rows?{x,y}:null;
+}
+const indexAt=(x,y)=>Math.floor(y)*M.cols+Math.floor(x);
+function sweep(from,to){
+ const dx=to.x-from.x,dy=to.y-from.y;
+ if(!dx&&!dy)return;
+ const cuts=[0,1];
+ function collect(origin,delta,limit){
+  if(!delta)return;
+  for(let boundary=1;boundary<limit;boundary++){
+   const t=(boundary-origin)/delta;
+   if(t>0&&t<1)cuts.push(t);
+  }
+ }
+ collect(from.x,dx,M.cols);collect(from.y,dy,M.rows);
+ cuts.sort((a,b)=>a-b);
+ // Sample each interior interval in order. Exact corner crossings never add side panes.
+ for(let i=1;i<cuts.length;i++){
+  if(cuts[i]-cuts[i-1]<=1e-10)continue;
+  const t=(cuts[i]+cuts[i-1])/2;
+  tryTile(indexAt(from.x+t*dx,from.y+t*dy),false);
+ }
 }
 board.addEventListener('pointerdown',e=>{
  if(pointer!==null||e.button!==0)return;
- const i=tileIndex(e);if(i===null)return;
- pointer=e.pointerId;last=i;board.setPointerCapture(e.pointerId);tryTile(i);
+ const point=gridPoint(e);if(!point)return;
+ pointer=e.pointerId;last=point;board.setPointerCapture(e.pointerId);tryTile(indexAt(point.x,point.y));
 });
+function movePointer(e){
+ const point=gridPoint(e);
+ if(point){
+  if(last)sweep(last,point);
+  else tryTile(indexAt(point.x,point.y),false);
+ }
+ last=point;
+}
 board.addEventListener('pointermove',e=>{
  if(pointer!==e.pointerId)return;
- const i=tileIndex(e);
- if(i===null){last=null;return}
- if(i===last)return;
- // Traverse fast, axis-aligned strokes without skipping panes. A diagonal never opens a disconnected tile.
- if(last!==null&&(i%M.cols===last%M.cols||(i/M.cols|0)===(last/M.cols|0))){
-  const step=(i>last?1:-1)*(i%M.cols===last%M.cols?M.cols:1);
-  for(let k=last+step;k!==i;k+=step)tryTile(k,false);
- }
- last=i;tryTile(i,false);
+ for(const sample of e.getCoalescedEvents?.()??[])movePointer(sample);
+ movePointer(e);
 });
 function endPointer(e){if(e.pointerId===pointer){pointer=null;last=null}}
-for(const event of ['pointerup','pointercancel','lostpointercapture'])board.addEventListener(event,endPointer);
+board.addEventListener('pointerup',e=>{
+ if(pointer!==e.pointerId)return;
+ movePointer(e);endPointer(e);
+});
+for(const event of ['pointercancel','lostpointercapture'])board.addEventListener(event,endPointer);
 board.addEventListener('click',e=>{
  const b=e.target.closest('.tile');
  if(b&&e.detail===0)tryTile(Number(b.dataset.index));
