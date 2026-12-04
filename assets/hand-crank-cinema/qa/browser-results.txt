@@ -1,0 +1,8 @@
+standalone 360×640 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+standalone 320×568 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+standalone 390×700 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+standalone 1100×720 keyboard: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+embed 1100×720 keyboard: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+embed 390×700 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+embed 360×640 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.
+embed 320×568 Chromium touch events: idle → failure → reset → 3 scenes → success → reset; no overflow, JS errors, or too-small buttons.

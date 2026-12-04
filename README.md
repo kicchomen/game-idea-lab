@@ -574,3 +574,11 @@ Published 2026-11-05 10:46 JST: https://game-idea-lab.blogspot.com/2026/11/blog-
 - 試遊: https://kicchomen.github.io/game-idea-lab/games/evening-tram/?v=20261202a
 - 生成画面と実ブラウザ比較: `assets/evening-tram/comparison.jpg`
 - 記録: `assets/evening-tram/{design-notes.md,qa/browser-results.json,article.html,publication.json}`
+
+## 手回し映写室 / Hand-Crank Cinema
+
+Hold the crank to accelerate and release it to slow down. Match the green band as its target speed shifts across three scenes. A sustained mismatch ends the screening; quick resets are available. Touch, mouse and Space support. No network dependencies. See [design and checks](assets/hand-crank-cinema/design-notes.md) and [design comparison](assets/hand-crank-cinema/comparison.jpg).
+
+`node --test tests/hand-crank-cinema.test.cjs`
+
+Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-browser.cjs` and `EMBED=1 node tests/hand-crank-cinema-browser.cjs`.

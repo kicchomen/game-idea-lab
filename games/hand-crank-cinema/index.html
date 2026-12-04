@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>手回し映写室</title><link rel="stylesheet" href="style.css"><script defer src="engine.js"></script><script defer src="game.js"></script></head>
+<body><main><article class="booth" aria-labelledby="title">
+<header><p class="eyebrow" lang="en">PROJECTION BOOTH</p><h1 id="title">手回し映写室</h1><p class="tagline">速度を合わせて、短い映画を上映しよう。</p></header>
+<div class="screen" role="img" aria-label="月夜の湾。灯台と小さな船の短編映画。">
+<svg viewBox="0 0 1220 309" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><defs><linearGradient id="r"><stop stop-color="#ffe1a2" stop-opacity=".58"/><stop offset="1" stop-color="#ffe1a2" stop-opacity="0"/></linearGradient></defs><path id="light" fill="url(#r)" d="M154 100 L588 60 L587 151Z"/></svg><span class="screen-label" id="cue">灯台がともる</span>
+</div>
+<section aria-label="映写の状態" class="gauges">
+<div class="row"><strong>回転速度</strong><div class="track speed" id="speed" role="meter" aria-label="回転速度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="target"></i><b id="needle"></b></div></div>
+<div class="row"><strong>上映</strong><div class="track film" id="film" role="progressbar" aria-label="上映の進み具合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progress"></i></div></div>
+</section>
+<p id="status" class="status" aria-live="polite">長押しで加速。指を離すと減速。</p>
+<div class="controls"><button id="crank" class="run" type="button" aria-label="回す。長押しで加速"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30h9l9-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="29" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="7" cy="30" r="4" fill="none" stroke="currentColor" stroke-width="3"/></svg>回す</button><button id="reset" type="button">やり直す</button></div>
+</article></main></body></html>
