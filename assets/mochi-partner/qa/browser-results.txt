@@ -1,0 +1,8 @@
+single 1080×760 keyboard ready/pause/win/retry pass
+single 360×640 touch ready/pause/win/retry pass
+single 390×700 touch ready/pause/win/retry pass
+single 320×568 touch ready/pause/win/retry/timeout/restart pass
+embed 1080×760 keyboard ready/pause/win/retry pass
+embed 390×700 touch ready/pause/win/retry pass
+embed 360×640 touch ready/pause/win/retry pass
+embed 320×568 touch ready/pause/win/retry/timeout/restart pass

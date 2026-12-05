@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>餅つきの相棒</title>
+<style>
+:root{color-scheme:light;--ink:#402516;--cream:#faeacb;--red:#a63c24;--teal:#205951;--gold:#e4a522}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#e5ca9e;color:var(--ink);font-family:system-ui,sans-serif;display:grid;place-items:center}
+main{width:min(100%,490px);height:min(100svh,770px);min-height:360px;display:grid;grid-template-rows:auto auto minmax(90px,1fr) auto auto auto;gap:8px;padding:9px;background:radial-gradient(ellipse at 50% 28%,#fff4d7,var(--cream));border:3px solid var(--ink);border-radius:12px;overflow:hidden}
+h1{margin:0;text-align:center;font-family:YuMincho,"Hiragino Mincho ProN",serif;font-size:clamp(25px,7.4vw,44px);letter-spacing:.02em;line-height:1.12}
+dl{margin:0;display:grid;grid-template-columns:1.08fr 1fr 1fr;gap:5px}
+dl div{border:2px solid var(--ink);border-radius:9px;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 4px;padding:3px 1px;font-size:clamp(11px,3vw,15px);font-weight:700}dt,dd{margin:0}dd{font-size:1.28em;font-variant-numeric:tabular-nums}
+.stage{position:relative;display:grid;place-items:center;overflow:hidden;border:2px solid var(--ink);border-radius:9px;background:#b97b48 url(table.webp) center 52%/cover no-repeat}
+.stage.flash{animation:beat .22s ease-out}@keyframes beat{50%{filter:brightness(1.20)}}.badge{position:absolute;top:6px;left:6px;max-width:calc(100% - 12px);border-radius:8px;background:#fff1c9;color:var(--ink);font-weight:800;padding:4px 7px;font-size:13px}.badge:empty{display:none}
+.guide{border:2px solid var(--ink);padding:5px;display:grid;gap:4px;border-radius:9px}
+.track{height:22px;position:relative;border-radius:5px;background:linear-gradient(to right,var(--teal) 29%,var(--gold) 29% 71%,var(--teal) 71%)}
+.needle{position:absolute;left:0%;top:0;width:0;height:0;border-inline:6px solid transparent;border-top:11px solid #fff8de;filter:drop-shadow(0 1px 1px #27180e);transform:translateX(-50%)}
+#cue{display:block;text-align:center;border-radius:5px;background:#f9d77f;font-size:14px;font-weight:800;min-height:22px;padding:1px 0} .actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+button{touch-action:manipulation;border:2px solid var(--ink);border-radius:10px;font:inherit;font-weight:800;cursor:pointer;min-height:44px}
+.actions button{background:var(--red);color:#ffefcb;font-size:clamp(22px,6.5vw,35px);min-height:52px}
+.actions button+button{background:var(--teal)}button:focus-visible{outline:3px solid #715401;outline-offset:2px}
+footer{display:flex;justify-content:center;gap:5px}footer button{background:var(--cream);color:var(--ink);padding:0 13px;font-size:13px}footer button[hidden]{display:none}
+.start{font-size:16px;background:#fff0ca;color:var(--ink);padding:0 15px;box-shadow:0 1px 0 1px var(--ink)}
+@media(max-height:520px){main{gap:4px;padding:5px}.track{height:16px}.actions button{min-height:44px} footer button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.stage.flash{animation:none}}
+</style></head>
+<body><main aria-label="餅つきの相棒">
+<h1>餅つきの相棒</h1><dl><div><dt>まとまり</dt><dd id="score">0/6</dd></div><div><dt>水分</dt><dd id="water">3/5</dd></div><div><dt>残り</dt><dd id="left">12拍</dd></div></dl>
+<section class="stage" id="stage" aria-label="臼と杵"><span class="badge" id="result" role="status"></span><button class="start" id="begin">はじめる</button></section>
+<section class="guide" aria-label="タイミング"><div class="track" aria-hidden="true"><i class="needle" id="needle"></i></div><span id="cue">黄色で打つ、人の手は帯の端で返す</span></section>
+<div class="actions"><button id="hit" aria-label="打つ（Dキー）">打つ</button><button id="turn" aria-label="返す（Fキー）">返す</button></div>
+<footer><button id="reset">やり直す</button><button id="pause" hidden>一時停止</button></footer>
+</main><script src="rules.js"></script><script>
+'use strict';
+const $ = id => document.getElementById(id), M = Mochi;
+const el = { score:$('score'), water:$('water'), left:$('left'), stage:$('stage'), result:$('result'), begin:$('begin'), needle:$('needle'), cue:$('cue'), pause:$('pause') };
+const span = 1760;
+let state = null, begun = 0, raf = 0, freeze = null, lock = false;
+function draw(){
+  el.score.textContent = (state?.score || 0) + '/6';
+  el.water.textContent = (state?.water ?? 3) + '/5';
+  el.left.textContent = (12 - (state?.beat ?? 0)) + '拍';
+  el.result.textContent = state?.message || '';
+  const running = state?.status === 'running';
+  el.begin.hidden = !!running; el.pause.hidden = !running;
+  el.begin.textContent = state ? 'もう一度' : 'はじめる';
+  el.pause.textContent = freeze === null ? '一時停止' : '再開';
+  if (!running) el.cue.textContent = state ? (state.status === 'win' ? '成功！6回つけました' : '失敗。水分とタイミングを見よう') : '黄色で打つ、端で返す';
+}
+function tick(t){
+  if (state?.status !== 'running' || freeze !== null) return;
+  if (t - begun >= span) {
+    if (!lock) state = M.step(state, 'skip', .7);
+    begun = t; lock = false; draw();
+    if (state.status !== 'running') return;
+  }
+  const p = Math.max(0,Math.min(1,(t-begun)/span));
+  el.needle.style.left = (p * 100) + '%';
+  const label = lock ? '次の拍を待つ' : M.zone(p) === 'hit' ? 'いまは打てる' : 'いまは返せる';
+  if (el.cue.textContent !== label) el.cue.textContent = label;
+  raf = requestAnimationFrame(tick);
+}
+function begin(){
+  cancelAnimationFrame(raf);
+  state = M.start(); begun = performance.now(); freeze = null; lock = false;
+  draw(); raf = requestAnimationFrame(tick);
+}
+function choose(kind) {
+  if (state?.status !== 'running' || freeze !== null || lock) return;
+  const p = (performance.now()-begun)/span;
+  if (p >= 1) return;
+  state = M.step(state, kind, Math.max(0,p)); lock = true; draw();
+  el.stage.classList.remove('flash'); void el.stage.offsetWidth; el.stage.classList.add('flash');
+}
+function pause(){
+  if(state?.status !== 'running') return;
+  const now=performance.now();
+  if(freeze === null){ freeze=now;cancelAnimationFrame(raf); el.cue.textContent='一時停止中'; }
+  else { begun += now-freeze; freeze=null; raf=requestAnimationFrame(tick); }
+  draw();
+}
+el.begin.addEventListener('click',begin); $('reset').addEventListener('click',begin); el.pause.addEventListener('click',pause);
+$('hit').addEventListener('click',()=>choose('hit')); $('turn').addEventListener('click',()=>choose('turn'));
+document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.metaKey||e.ctrlKey)return; const k=e.key.toLowerCase(); if(k==='d'||k==='f'){e.preventDefault();choose(k==='d'?'hit':'turn');} if(k==='escape'&&state?.status==='running'){e.preventDefault();pause();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&state?.status==='running'&&freeze===null)pause();});
+draw();
+</script></body></html>
