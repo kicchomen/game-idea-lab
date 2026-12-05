@@ -1,0 +1,70 @@
+{
+  "title": "発案＆試遊｜餅つきの相棒",
+  "blogger_post_id": "2081941134660883299",
+  "published": "2026-12-05T10:12:11.050+09:00",
+  "article": "https://game-idea-lab.blogspot.com/2026/12/blog-post_05.html",
+  "game": "https://kicchomen.github.io/game-idea-lab/games/mochi-partner/?v=20261205a",
+  "pages_commit": "e577c8c188b4e54261f2752d2fce8f5bc9100d44",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/47459291870",
+  "cdn_images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTZVxfWNM_M2_UwKqsqGVmYzN1zvEz1ks5jFHk6GnuNU39ev3S-sNTmPnKHJAPQoF7ZwuZyURlil-GL3wRTl7pPt6HRTxtzIEGkx0TLOPxVHtgWeHH0_s3xWGb_M0BzA89Yd27N5gpWh0IEEbhu2u_9H8XD9VrVlzPjsyERtmvvMQD_HnwmpaDtlicMFU/s1600/cover.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf2vV5UNbdGoHqnI2CQvepNbvE28ti_aYzZ89O4Kx1QyPmr7-yixXHW1A4BNIaf_oMspkgw5BnAOl283jwqI1jvj_SF8x2PJ8fUnzf1kYoVoJ0cpiE8dSybdkBtJ-eiN_hGdWyYTLzfK9NWZqza4kjnKrRLhO59Cloz-N4ZnqR86lZYotzn7sM5g-3P3c/s1600/comparison.jpg"
+  ],
+  "completed_checks": [
+    {
+      "width": 1100,
+      "height": 760,
+      "embed": {
+        "w": 810,
+        "h": 655,
+        "sw": 810,
+        "sh": 655,
+        "fit": true
+      },
+      "images": 2,
+      "start_pause": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "embed": {
+        "w": 288,
+        "h": 490,
+        "sw": 288,
+        "sh": 490,
+        "fit": true
+      },
+      "images": 2,
+      "start_pause": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "embed": {
+        "w": 328,
+        "h": 490,
+        "sw": 328,
+        "sh": 490,
+        "fit": true
+      },
+      "images": 2,
+      "start_pause": true
+    },
+    {
+      "width": 390,
+      "height": 700,
+      "embed": {
+        "w": 358,
+        "h": 490,
+        "sw": 358,
+        "sh": 490,
+        "fit": true
+      },
+      "images": 2,
+      "start_pause": true
+    }
+  ],
+  "workflow_conclusion": "success",
+  "verified_at": "2026-12-05T01:13:16.245Z",
+  "physical_phone_test": false
+}
