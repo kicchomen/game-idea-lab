@@ -1,0 +1,7 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),g=require('../games/ice-sculpture/engine');
+const target=[0,0,3,0,2,0,1,0,0];
+function sculpt(heights){let s=g.start();for(let z=2;z>=0;z--)for(let i=0;i<9;i++)if(heights[i]<=z)s=g.carve(s,z,i);return s}
+test('starts from solid cube; unsupported and invalid removals no-op',()=>{const s=g.start();for(const [z,i] of [[1,0],[0,0],[-1,1],[3,1],[2,-1],[2,9],[2,0.5]])a.equal(g.carve(s,z,i),s);a.equal(g.project(s.heights).count,27);a.equal(g.undo(s),s);});
+test('remove only top, undo exact state, keep originals unchanged',()=>{const s=g.start(),n=g.carve(s,2,0);a.equal(s.heights[0],3);a.equal(n.heights[0],2);a.equal(g.carve(n,2,0),n);a.deepEqual(g.undo(n),s)});
+test('both shadows and minimum mass required, not only a shape match',()=>{a.equal(g.project(sculpt(target).heights).won,true);const extra=target.slice();extra[1]=1;const p=g.project(sculpt(extra).heights);a.equal(p.match,true);a.equal(p.won,false);const other=[0,0,3,1,2,0,0,0,0];a.equal(g.project(sculpt(other).heights).won,false)});
+test('independent exhaustive oracle: all 262144 supported shapes',()=>{let solutions=0;const h=Array(9);for(let code=0;code<4**9;code++){let n=code;for(let i=0;i<9;i++){h[i]=n%4;n>>=2;}const oracle=h.reduce((a,b)=>a+b,0)===6&&Math.max(h[0],h[3],h[6])===1&&Math.max(h[1],h[4],h[7])===2&&Math.max(h[2],h[5],h[8])===3&&Math.max(...h.slice(0,3))===3&&Math.max(...h.slice(3,6))===2&&Math.max(...h.slice(6,9))===1;const p=g.project(h);a.equal(p.won,oracle);solutions+=+oracle}a.equal(solutions,1)});

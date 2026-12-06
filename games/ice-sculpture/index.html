@@ -1,0 +1,7 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>氷の彫刻室</title><link rel="stylesheet" href="style.css"><script defer src="engine.js"></script><script defer src="app.js"></script></head>
+<body><main aria-label="氷の彫刻室"><h1>氷の彫刻室</h1><section class="views" aria-label="2方向の影と見本">
+<div><h2>正面</h2><div id="front" class="shadow" role="img"></div></div><div><h2>右側</h2><div id="side" class="shadow" role="img"></div></div>
+<p class="legend">水色の枠＝見本 ／ 色のついたマス＝いまの影</p>
+</section><div class="tabs" role="group" aria-label="彫る段"><button type="button" data-layer="0">下段</button><button type="button" data-layer="1">中段</button><button type="button" data-layer="2">上段</button></div>
+<section class="work" aria-label="氷を削る"><div class="axis">奥 ↑</div><div id="grid" role="group" aria-label="3列3行の作業台"></div><div class="axis">手前 ↓</div></section>
+<p id="status" role="status"></p><div class="actions"><button id="undo" type="button">ひとつ戻す</button><button id="judge" type="button">判定</button><button id="reset" type="button">やりなおす</button></div></main></body></html>

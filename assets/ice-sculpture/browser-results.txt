@@ -1,0 +1,48 @@
+{
+  width: 1280,
+  height: 900,
+  embed: false,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 1280,
+  height: 900,
+  embed: true,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 320,
+  height: 568,
+  embed: false,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 320,
+  height: 568,
+  embed: true,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 360,
+  height: 640,
+  embed: false,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 360,
+  height: 640,
+  embed: true,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 390,
+  height: 664,
+  embed: false,
+  result: 'success, fail, undo, retry, fit'
+}
+{
+  width: 390,
+  height: 664,
+  embed: true,
+  result: 'success, fail, undo, retry, fit'
+}
