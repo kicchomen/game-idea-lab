@@ -13,11 +13,17 @@ const a=require('node:assert/strict');
   const status=c.locator('#status');
   a.equal(await fit(),true);
   if(!embed)await p.screenshot({path:`qa/${width}.png`});
+  const top=c.locator('[data-layer="2"]');
+  a.equal(await top.getAttribute('aria-pressed'),'true');
+  await button(grid.nth(0));a.match(await status.innerText(),/氷 26個/);
+  await button(c.locator('#undo'));a.match(await status.innerText(),/氷 27個/);
+  await button(c.locator('[data-layer="1"]'));
   await button(grid.nth(0));a.match(await status.innerText(),/上に氷/);
   await button(c.locator('#judge'));a.equal(await main.getAttribute('data-result'),'fail');a.equal(await fit(),true);
   for(let z=2;z>=0;z--){await button(c.locator(`[data-layer="${z}"]`)); for(let i=0;i<9;i++)if([0,0,3,0,2,0,1,0,0][i]<=z)await button(grid.nth(i));}
   await button(c.locator('#judge'));a.equal(await main.getAttribute('data-result'),'won');a.equal(await fit(),true);
   await button(c.locator('#undo'));a.match(await status.innerText(),/氷 7個/);
-  await button(c.locator('#reset'));a.match(await status.innerText(),/氷 27個/);a.equal(await c.locator('[data-layer="1"]').getAttribute('aria-pressed'),'true');
+  await button(c.locator('#reset'));a.match(await status.innerText(),/氷 27個/);a.equal(await top.getAttribute('aria-pressed'),'true');
+  await button(grid.nth(0));a.match(await status.innerText(),/氷 26個/);
   a.deepEqual(errors,[]);console.log({width,height,embed,result:'success, fail, undo, retry, fit'});await p.close();
  }await b.close()})().catch(e=>{console.error(e);process.exit(1)});
