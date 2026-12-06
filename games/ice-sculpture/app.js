@@ -1,7 +1,8 @@
 'use strict';
 const e=window.ice, $=id=>document.getElementById(id), layerButtons=[...document.querySelectorAll('[data-layer]')];
 const main=document.querySelector('main');
-let s=e.start(),z=1;
+const topLayer=2;
+let s=e.start(),z=topLayer;
 const cells=Array.from({length:9},(_,i)=>{
  const b=document.createElement('button');b.type='button';b.addEventListener('click',()=>{const next=e.carve(s,z,i);
  if(next===s){render(s.heights[i]>z+1?'上に氷があります。先に上の段を削ってください。':'このマスには氷がありません。');return;}
@@ -29,7 +30,7 @@ function render(message,result='play'){
 }
 layerButtons.forEach((b,i)=>b.addEventListener('click',()=>{z=i;render()}));
 $('undo').addEventListener('click',()=>{const a=s.history.at(-1);if(a){z=a.z;s=e.undo(s);render()}});
-$('reset').addEventListener('click',()=>{s=e.start();z=1;render()});
+$('reset').addEventListener('click',()=>{s=e.start();z=topLayer;render()});
 $('judge').addEventListener('click',()=>{
  const p=e.project(s.heights);
  render(p.won?'完成！ 2方向の影がそろい、氷はぴったり6個。':p.count<6?'削りすぎです。「ひとつ戻す」で氷を戻せます。':p.match?'影は一致。影が変わらない氷を削って6個に。':'影が見本と違います。水色の枠と色のついたマスを比べてください。',p.won?'won':'fail');
