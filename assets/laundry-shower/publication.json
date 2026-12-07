@@ -1,0 +1,20 @@
+{
+  "title": "発案＆試遊｜夕立の洗濯屋",
+  "blog_id": "3556407006374124911",
+  "post_id": "7114904979329290414",
+  "published_at": "2026-12-07T10:09:03.939+09:00",
+  "post_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_07.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/laundry-shower/?v=20261207a",
+  "game_commit": "66db3cce654579d0bd155bd39215d91e89b3091f",
+  "pages_workflow_run": "47726562704",
+  "verification": {
+    "public_title_canonical_og_image": true,
+    "two_blogger_cdn_images_decoded": true,
+    "public_iframe_start_reset": true,
+    "draft_320_360_390_css_px": true,
+    "engine_tests": 6,
+    "all_regression_tests": 1312,
+    "physical_phone": false,
+    "novice_human_test": false
+  }
+}
