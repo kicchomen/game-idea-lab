@@ -582,3 +582,7 @@ Hold the crank to accelerate and release it to slow down. Match the green band a
 `node --test tests/hand-crank-cinema.test.cjs`
 
 Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-browser.cjs` and `EMBED=1 node tests/hand-crank-cinema-browser.cjs`.
+
+## 夕立の洗濯屋（2026-12-07）
+試遊: https://kicchomen.github.io/game-idea-lab/games/laundry-shower/?v=20261207a
+1枚の屋根を左・中・右に移動し、雨で濡れるのを防ぎながら35秒で10枚を納品する。固定の1ステージ。企画と生成画面、実ブラウザ照合、操作検証、記事原稿は `assets/laundry-shower/`。Bloggerの公開と実機検証は別途確認。

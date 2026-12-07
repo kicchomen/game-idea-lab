@@ -1,0 +1,7 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),g=require('../games/laundry-shower/engine');
+test('idle does not advance; invalid controls are ignored',()=>{const s=g.reset();g.step(s);g.move(s,3);g.move(s,1.5);a.equal(s.t,0);a.equal(s.status,'ready');a.equal(s.awning,0);});
+test('covered rain dries; uncovered rain soaks; sun dries faster',()=>{const s=g.reset();g.move(s,1);g.step(s);a.ok(s.dry[0]<23);a.ok(s.dry[1]>48);a.ok(s.dry[2]-76>s.dry[1]-48);g.move(s,0);const start=s.dry[0];g.step(s);a.ok(s.dry[0]>start);});
+test('the forecast exactly matches every switch',()=>{for(let t=0;t<350;t++)assertEqualTurn(t);function assertEqualTurn(t){a.equal(g.cloud(t),g.cloud(t-t%20));a.ok(g.cloud(t)>=0&&g.cloud(t)<=2);}});
+test('moving rain-aware wins; every static awning loses',()=>{for(const policy of [0,1,2,true]){const s=g.reset();for(let n=0;n<350;n++){g.move(s,policy===true?g.cloud(n):policy);g.step(s);}a.equal(s.status,policy===true?'won':'lost');a.equal(s.t,policy===true?210:350);a.equal(s.counts.reduce((x,y)=>x+y),s.delivered);}});
+test('after end inputs cannot mutate score; reset clears a previous round',()=>{const s=g.reset();g.move(s,0);for(let n=0;n<350;n++)g.step(s);let snap=JSON.stringify(s);g.move(s,1);g.step(s);a.equal(JSON.stringify(s),snap);a.equal(g.reset().delivered,0);});
+test('pausing does not consume the timer and lane keys resume',()=>{const s=g.reset();g.move(s,0);g.step(s);s.status='pause';g.step(s);a.equal(s.t,1);g.move(s,2);g.step(s);a.equal(s.t,2);a.equal(s.awning,2);});

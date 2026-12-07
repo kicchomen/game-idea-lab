@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#081436"><title>夕立の洗濯屋｜ゲームアイデア実験室</title><link rel="stylesheet" href="style.css?v=20261207a"></head><body><main data-state="ready"><header><small>LAUNDRY LAB</small><h1>夕立の洗濯屋</h1></header><dl class="hud"><div><dt>残り</dt><dd id="time">35秒</dd></div><div><dt>納品</dt><dd id="count">0</dd></div><div><dt>次の雨</dt><dd id="next">左→中</dd><i id="forecast"></i></div></dl>
+<div class="yard" aria-label="3列の物干し">
+ <div class="columns" id="columns"></div>
+ <div class="awning" id="awning" aria-hidden="true"></div><div class="cloud" id="cloud" aria-hidden="true"></div>
+</div>
+<p id="help" role="status">左・中・右を押すと開始。屋根で雨を防ごう！</p>
+<div class="controls" aria-label="屋根を移動"><button data-lane="0" aria-pressed="true">左</button><button data-lane="1" aria-pressed="false">中</button><button data-lane="2" aria-pressed="false">右</button></div>
+<footer><button id="reset">やり直す</button><strong id="progress">進捗：0 / 10</strong></footer>
+</main><script src="engine.js?v=20261207a"></script><script src="app.js?v=20261207a"></script></body></html>

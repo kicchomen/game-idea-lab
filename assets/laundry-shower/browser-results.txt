@@ -1,0 +1,8 @@
+1280×900 standalone: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+1280×900 iframe: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+320×568 standalone: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+320×568 iframe: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+360×640 standalone: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+360×640 iframe: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+390×664 standalone: ready, input, fail 3/10, retry, win 10/10, repeat, fit
+390×664 iframe: ready, input, fail 3/10, retry, win 10/10, repeat, fit
