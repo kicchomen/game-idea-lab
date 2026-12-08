@@ -586,3 +586,8 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 ## 夕立の洗濯屋（2026-12-07）
 試遊: https://kicchomen.github.io/game-idea-lab/games/laundry-shower/?v=20261207a
 1枚の屋根を左・中・右に移動し、雨で濡れるのを防ぎながら35秒で10枚を納品する。固定の1ステージ。企画と生成画面、実ブラウザ照合、操作検証、記事原稿は `assets/laundry-shower/`。Bloggerの公開と実機検証は別途確認。
+
+## ひつじの毛刈り屋 / Sheep Shearing
+試遊: https://kicchomen.github.io/game-idea-lab/games/sheep-shearing/?v=20261208a
+毛をクリック・タップ・なぞって刈り取る。端を刈ると緊張が上がりやすい。休憩は4回で、緊張100%に達する前に22か所を刈れば成功。キーボードでは矢印で毛を選び、Enter/Spaceで刈る。
+[画面設計・PDCA・検証](assets/sheep-shearing/design-notes.md) · [生成と実画面の比較](assets/sheep-shearing/comparison.jpg) · [検証結果](assets/sheep-shearing/browser-results.txt)
