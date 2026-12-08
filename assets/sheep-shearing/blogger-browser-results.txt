@@ -1,0 +1,4 @@
+1280×900 Blogger: 2 CDN images, iframe 810px, first snip, reset and fit PASS
+320×568 Blogger: 2 CDN images, iframe 288px, first snip, reset and fit PASS
+360×640 Blogger: 2 CDN images, iframe 328px, first snip, reset and fit PASS
+390×664 Blogger: 2 CDN images, iframe 358px, first snip, reset and fit PASS

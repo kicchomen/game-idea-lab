@@ -1,0 +1,21 @@
+{
+  "title": "発案＆試遊｜ひつじの毛刈り屋",
+  "blog_id": "3556407006374124911",
+  "post_id": "949199984925836619",
+  "published_at": "2026-12-08T10:10:20.442+09:00",
+  "post_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_08.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/sheep-shearing/?v=20261208a",
+  "game_commit": "401d4c34126d3d5cb8ca7af80d3d6e445370ac83",
+  "pages_workflow_run": "47960438591",
+  "verification": {
+    "public_title_canonical_og_image": true,
+    "two_blogger_cdn_images_decoded": true,
+    "public_blogger_iframe_start_reset": true,
+    "public_blogger_browser_conditions": 4,
+    "pages_game_browser_conditions": 8,
+    "engine_tests": 6,
+    "all_regression_tests": 1318,
+    "physical_phone": false,
+    "novice_human_test": false
+  }
+}
