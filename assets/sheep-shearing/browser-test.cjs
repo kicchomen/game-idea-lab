@@ -3,7 +3,7 @@ const P=require('node:path');
 const base=process.env.BASE||'http://127.0.0.1:8871', local=process.env.EMBED_PAGE||'/assets/sheep-shearing/iframe-test.html';
 (async()=>{
  const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/chromium',args:['--no-sandbox']});
- for(const [width,height] of [[1280,900],[320,568],[360,640],[390,664]])for(const embedded of [false,true]){
+ for(const [width,height] of [[1280,900],[320,568],[360,640],[390,664],[810,640]])for(const embedded of [false,true]){
   const mobile=width<400, page=await b.newPage({viewport:{width,height},hasTouch:mobile,isMobile:mobile}),errors=[];
   page.on('pageerror',e=>errors.push(e.message));await page.goto((embedded&&local.startsWith('http'))?local:base+(embedded?local:'/games/sheep-shearing/?v=20261208a'));
   const ctx=embedded?page.frameLocator('iframe[src*="sheep-shearing"]'):page, main=ctx.locator('main'),rest=ctx.locator('#rest'),reset=ctx.locator('#reset');

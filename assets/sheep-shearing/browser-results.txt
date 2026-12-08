@@ -6,3 +6,5 @@
 360×640 iframe: input, fail, reset, 22/22, replay, fit
 390×664 standalone: input, fail, reset, 22/22, replay, fit
 390×664 iframe: input, fail, reset, 22/22, replay, fit
+810×640 standalone: input, fail, reset, 22/22, replay, fit
+810×640 iframe: input, fail, reset, 22/22, replay, fit
