@@ -601,3 +601,4 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 - 先に生成したUIと実画面の比較: `assets/bubble-post/comparison.jpg`
 - ルールと検証: `assets/bubble-post/design-notes.md`、`assets/bubble-post/browser-results.json`
 - 独立エンジンテスト: `node --test tests/bubble-post.test.cjs`。実機・初見の人は未検証。
+- 紹介記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_09.html （2026-12-09 10:17 JST）。

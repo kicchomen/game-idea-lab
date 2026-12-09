@@ -1,0 +1,21 @@
+{
+  "title": "発案＆試遊｜しゃぼん玉の風便",
+  "blog_id": "3556407006374124911",
+  "post_id": "8811746349193435369",
+  "published_at": "2026-12-09T10:17:13.771+09:00",
+  "post_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_09.html",
+  "game_url": "https://kicchomen.github.io/game-idea-lab/games/bubble-post/?v=20261209a",
+  "game_commit": "13782af141530d4400e346051449ca33e817f063",
+  "pages_workflow_run": "48202563744",
+  "verification": {
+    "public_feed_and_article": true,
+    "two_blogger_cdn_images_decoded": true,
+    "open_graph_uses_cover": true,
+    "public_article_browser_conditions": 4,
+    "game_browser_conditions": 8,
+    "engine_tests": 7,
+    "all_regression_tests": 1325,
+    "physical_phone": false,
+    "novice_human": false
+  }
+}
