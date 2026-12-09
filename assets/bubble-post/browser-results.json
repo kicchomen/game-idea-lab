@@ -1,0 +1,98 @@
+[
+  {
+    "width": 1280,
+    "height": 900,
+    "embed": false,
+    "input": "mouse",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 495,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "embed": true,
+    "input": "mouse",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 400,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "embed": false,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 265.59375,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "embed": true,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 265.59375,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "embed": false,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 298.796875,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "embed": true,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 298.796875,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 390,
+    "height": 664,
+    "embed": false,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 323.6875,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  },
+  {
+    "width": 390,
+    "height": 664,
+    "embed": true,
+    "input": "touch events in Chromium",
+    "image": [
+      1086,
+      814
+    ],
+    "stage": 323.6875,
+    "result": "overinflate, deadline, retry, 3 controlled goals, retry, no overflow"
+  }
+]

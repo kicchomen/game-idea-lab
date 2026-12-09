@@ -1,0 +1,44 @@
+:root{color-scheme:light;--ink:#104946;--bg:#fbf3e4;--teal:#226a66;--amber:#a95013;--muted:#516e63}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 62% 0,#fff8ee,var(--bg) 80%);color:var(--ink);min-height:100svh;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;display:grid;justify-items:center}
+main{align-self:start;width:min(100%,660px);padding:5px clamp(8px,3vw,20px) 8px;}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:32px;margin-bottom:-2px}
+.wordmark{font-size:clamp(10px,2.3vw,14px);letter-spacing:.22em;font-weight:800;position:relative;padding-bottom:3px}
+.wordmark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:45%;background:#79b7aa}
+h1{margin:-1px 0 3px;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;font-size:clamp(24px,7.3vw,49px);font-weight:850;letter-spacing:.015em;line-height:1.17}
+button{cursor:pointer;font:inherit;color:inherit;touch-action:none;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #184a70;outline-offset:2px}
+#reset{border:none;background:transparent;font-size:11px;font-weight:700;min-height:34px;min-width:72px;padding:4px 5px;text-decoration:underline;text-underline-offset:3px}
+.scorebar{display:grid;grid-template-columns:1fr 1.12fr .78fr;margin:7px 0 9px;line-height:1.15;font-size:clamp(11px,3.25vw,18px);font-weight:650;font-variant-numeric:tabular-nums}
+.scorebar div{display:flex;justify-content:center;gap:.38em;align-items:baseline;white-space:nowrap}
+.scorebar div:first-child{justify-content:flex-start;padding-left:2px}
+.scorebar div+div{border-left:1px solid #80b7ae}
+.scorebar dd{font-size:1.24em;font-weight:800;margin:0}
+#stage{position:relative;overflow:hidden;width:100%;height:clamp(175px,min(83vw,calc(100svh - 206px)),495px);border-radius:clamp(11px,2vw,21px);background:#83c5cf url("garden.webp") center/100% 100% no-repeat;isolation:isolate;box-shadow:0 1px 2px #2c4e3525}
+#pieces{width:100%;height:100%;overflow:visible;display:block;position:absolute;inset:0}
+#wind-lines{opacity:.88}
+#hoop,#bubble,#guide{pointer-events:none}
+#bubble{filter:drop-shadow(0 0 4px #dff6fd95)}
+.overlay{position:absolute;inset:0;background:#063b3a65;display:grid;place-items:center;text-align:center;padding:12px}
+.overlay[hidden]{display:none}
+.overlay>div{padding:12px clamp(10px,8vw,35px);border:1px solid #bfad84;background:#fff6e8;border-radius:14px;box-shadow:0 6px 14px #244f4070;}
+.overlay strong{font-size:clamp(19px,5.6vw,29px)}
+.overlay p{margin:4px 0 10px;font-size:14px}
+#again{background:var(--teal);color:white;border:none;padding:4px 14px;min-height:44px;border-radius:9px;font-weight:750}
+.meter{display:flex;gap:10px;align-items:center;margin:12px 0 13px}
+.meter #breath-caption{font-size:clamp(12px,3.1vw,17px);font-weight:800;white-space:nowrap}
+#breath{position:relative;isolation:isolate;flex:1;background:#b1d5ca;border-radius:40px;height:14px;overflow:hidden;box-shadow:inset 0 1px 2px #16484025}
+#breath i{position:absolute;top:0;bottom:0;display:block}
+#zone{background:#f5b253;left:61%;width:22%;z-index:1}
+#fill{background:#19766c;left:0;width:0;opacity:.86}
+#marker{width:3px;background:#154d46;left:0;z-index:2}
+.keys{display:grid;grid-template-columns:1fr 2.8fr 1fr;gap:clamp(6px,2vw,12px)}
+.keys button{min-width:44px;min-height:47px;border:1px solid #124e46;border-radius:clamp(9px,3vw,15px);background:linear-gradient(155deg,#2a7f77,var(--teal));color:white;box-shadow:inset 0 1px #fff4df3c,0 2px 0 #0f4b3e27;font-size:25px;font-weight:800;line-height:1.12}
+.keys #blow{background:linear-gradient(155deg,#b96926,var(--amber));border-color:#93420d;font-size:clamp(14px,4.15vw,23px);letter-spacing:.035em}
+.keys button[data-held]{filter:brightness(.83)}
+#tip{text-align:center;margin:9px 0 0;font-size:clamp(10px,2.95vw,13px);min-height:2em;color:var(--muted);font-weight:650}
+@media(min-width:660px){main{padding-top:13px}.keys button{min-height:54px}}
+@media(max-width:359px){.overlay>div{max-width:100%}.keys button{min-height:44px}.meter{margin:9px 0}}
+
+.keys svg{display:block;margin:auto}
+@media(min-width:660px){#stage{height:clamp(175px,calc(100svh - 300px),495px)}}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf3e4">
+<title>しゃぼん玉の風便 | Game Idea Lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<main id="game" data-mode="ready" data-phase="idle" aria-labelledby="title">
+  <header>
+    <div class="top"><span class="wordmark" aria-hidden="true">WIND POST</span><button id="reset" type="button">やり直す</button></div>
+    <h1 id="title">しゃぼん玉の風便</h1>
+    <dl class="scorebar" aria-label="すすみ具合">
+      <div><dt>残り</dt><dd id="time">30秒</dd></div>
+      <div><dt>届いた</dt><dd id="score">0 / 3</dd></div>
+      <div><dt>風</dt><dd id="wind" aria-label="左向き">←</dd></div>
+    </dl>
+  </header>
+  <section id="stage" aria-label="庭・金色の輪にしゃぼん玉を通す">
+    <svg id="pieces" viewBox="0 0 640 530" aria-hidden="true">
+      <defs>
+        <linearGradient id="gold" x2=".25" y2="1"><stop stop-color="#fff5bb"/><stop offset=".37" stop-color="#e9a121"/><stop offset=".74" stop-color="#b96d21"/><stop offset="1" stop-color="#ffdc78"/></linearGradient>
+        <radialGradient id="soap"><stop offset=".25" stop-color="#e2f9fe" stop-opacity=".10"/><stop offset=".79" stop-color="#94e2ed" stop-opacity=".46"/><stop offset=".91" stop-color="#e0a7e6" stop-opacity=".82"/><stop offset="1" stop-color="#fff6d8" stop-opacity=".97"/></radialGradient>
+      </defs>
+      <g id="wind-lines" stroke="#fffaf0" stroke-opacity=".75" fill="none" stroke-linecap="round">
+        <path d="M130 220q83-31 151 4t127 5" stroke-width="3"/>
+        <path d="M228 277q66-12 119 8t113 7" stroke-width="2"/>
+      </g>
+      <path id="guide" stroke="#fffdf2" stroke-width="4" stroke-dasharray="1 12" fill="none" stroke-linecap="round"/>
+      <g id="hoop">
+        <path id="cord" d="" stroke="#c99752" stroke-width="6" stroke-linecap="round" opacity=".78"/>
+        <circle id="ring-glow" r="66" fill="#fff8ce" fill-opacity=".16" stroke="#fff0a7" stroke-opacity=".83" stroke-width="15"/>
+        <circle id="ring" r="66" fill="none" stroke="url(#gold)" stroke-width="9"/>
+        <circle id="ring-shine" r="62" fill="none" stroke="#fff2bd" stroke-width="1.8" opacity=".88"/>
+      </g>
+      <g id="bubble">
+        <circle r="24" fill="url(#soap)" stroke="#fff" stroke-width="1.3"/>
+        <path d="M-17 -10q4-7 12-9 M14 13q-4 5-9 6" stroke="#fff9ef" stroke-width="3" stroke-linecap="round" fill="none" opacity=".88"/>
+        <circle cx="-11" cy="-13" r="2.5" fill="#fff" opacity=".8"/>
+      </g>
+    </svg>
+    <div id="overlay" class="overlay" hidden><div><strong id="outcome"></strong><p id="summary"></p><button id="again" type="button">もう一度</button></div></div>
+  </section>
+  <div class="meter"><span id="breath-caption">息の強さ</span><div id="breath" role="meter" aria-labelledby="breath-caption" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="zone"></i><i id="fill"></i><i id="marker"></i></div></div>
+  <div class="keys" aria-label="操作">
+    <button id="left" type="button" aria-label="左へあおぐ"><svg width="25" height="22" viewBox="0 0 28 24" aria-hidden="true"><path d="M25 12H4m9-8-9 8 9 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button id="blow" type="button">ふくらませる</button>
+    <button id="right" type="button" aria-label="右へあおぐ"><svg style="transform:scaleX(-1)" width="25" height="22" viewBox="0 0 28 24" aria-hidden="true"><path d="M25 12H4m9-8-9 8 9 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <p id="tip" aria-live="polite">長押しして、黄色の帯で離そう。</p>
+  <noscript>この試遊にはJavaScriptが必要です。</noscript>
+</main>
+</body>
+</html>

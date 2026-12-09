@@ -591,3 +591,13 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 試遊: https://kicchomen.github.io/game-idea-lab/games/sheep-shearing/?v=20261208a
 毛をクリック・タップ・なぞって刈り取る。端を刈ると緊張が上がりやすい。休憩は4回で、緊張100%に達する前に22か所を刈れば成功。キーボードでは矢印で毛を選び、Enter/Spaceで刈る。
 [画面設計・PDCA・検証](assets/sheep-shearing/design-notes.md) · [生成と実画面の比較](assets/sheep-shearing/comparison.jpg) · [検証結果](assets/sheep-shearing/browser-results.txt)
+
+
+## しゃぼん玉の風便 / Bubble Post（2026-12-09）
+
+長押しで息の強さを合わせ、風と慣性を読みながら30秒で3個のしゃぼん玉を輪へ通す。
+
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/bubble-post/?v=20261209a
+- 先に生成したUIと実画面の比較: `assets/bubble-post/comparison.jpg`
+- ルールと検証: `assets/bubble-post/design-notes.md`、`assets/bubble-post/browser-results.json`
+- 独立エンジンテスト: `node --test tests/bubble-post.test.cjs`。実機・初見の人は未検証。
