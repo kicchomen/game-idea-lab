@@ -1,0 +1,23 @@
+{
+  "ui": {
+    "subject": "ふたつの鐘の調律室",
+    "purpose": "Actual implementation UI reference for a responsive Japanese playable browser game, not a cover illustration",
+    "canvas": "portrait 4:5; straight-on screenshot, no device frame",
+    "layout": [
+      "top header, centered title and small 1/3 at upper right",
+      "large central illustrated apparatus, two brass hanging bells under a wooden beam, left small oval pill 基準, right 調整, hanging from brown hooks; alternating tones visualized as rings",
+      "one narrow visual meter footer in the apparatus, two waves or a single violet-and-gold pulse line, no numbers on graph",
+      "three touch buttons on one row 「低く」「聴く」「高く」 with centered primary gold. one discreet bottom link 「やり直す」"
+    ],
+    "style": "Warm cozy indie game, restrained dark chocolate and amber with soft blue-lavender as secondary color. Deliberate high-contrast Japanese type, paper-cut simple 2D stylized materials. Visible thin rounded bronze keyline. Compact responsive mobile game layout, straightforward to reproduce using CSS and SVG, with wide uncluttered areas. One dark plum card only, no shadowed nonsense, rich warm hanging amber bells and simple dark shelves behind. The UI must remain readable about 320px wide.",
+    "textRules": "Exact Japanese title 「ふたつの鐘の調律室」. Status 「ずれのうなり」 above the wave. Button labels and two bell role labels only. No extra filler, symbols or logos or decorative Latin text beyond 1/3."
+  },
+  "cover": {
+    "purpose": "wide 16:9 editorial cover for a small cozy Japanese game prototype, title image only, neither a new UI reference nor a mock-up",
+    "subject": "two antique brass bells hanging side by side from a warmly lit timber beam in a dark mahogany plum-colored workshop; a single cream and pale violet ripple from the bells curling toward each other",
+    "style": "bold simple layered paper-cut game illustration, warm gold brass on dark blackberry navy, cinematic, no people, no fake game UI, warm grain, very strong mobile read and flat light not 3d",
+    "layout": "huge bells in the middle-right and ample even dark contrast on left, crisp cream Japanese title in two left-aligned lines, ample margin 8%, no boundary crop, landscape full-bleed",
+    "text": "ふたつの鐘の\n調律室",
+    "exclusions": "exact text only; no small slogan, no logos, no subtitle, no English"
+  }
+}

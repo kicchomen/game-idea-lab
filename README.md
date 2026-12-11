@@ -602,3 +602,12 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 - ルールと検証: `assets/bubble-post/design-notes.md`、`assets/bubble-post/browser-results.json`
 - 独立エンジンテスト: `node --test tests/bubble-post.test.cjs`。実機・初見の人は未検証。
 - 紹介記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_09.html （2026-12-09 10:17 JST）。
+
+
+## ふたつの鐘の調律室 / Bell Tuning（2026-12-11）
+
+二つの音の強弱の揺れを聴き、右の鐘の音を高く/低くして、決められた手数で3組をそろえる。音なしなら波形で遊べる。試遊は固定3組。実機での聴感、初見の人、長期的な面白さは未検証。
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/bell-tuning/?v=20261211a
+- 企画・PDCA: `assets/bell-tuning/design-notes.md`
+- 生成時の試遊画面とChrome 4幅の比較: `assets/bell-tuning/comparison.jpg`
+- 検証: `assets/bell-tuning/browser-qa.md`。記事と試遊の配信記録は別に確定する。
