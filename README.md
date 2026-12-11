@@ -611,3 +611,5 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 - 企画・PDCA: `assets/bell-tuning/design-notes.md`
 - 生成時の試遊画面とChrome 4幅の比較: `assets/bell-tuning/comparison.jpg`
 - 検証: `assets/bell-tuning/browser-qa.md`。記事と試遊の配信記録は別に確定する。
+
+- 紹介記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_11.html （2026-12-11 10:13 JST）。公開台帳: `assets/bell-tuning/publication.json`

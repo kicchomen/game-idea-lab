@@ -1,0 +1,53 @@
+{
+  "title": "発案＆試遊｜ふたつの鐘の調律室",
+  "blogId": "3556407006374124911",
+  "postId": "7811171813228911741",
+  "articleUrl": "https://game-idea-lab.blogspot.com/2026/12/blog-post_11.html",
+  "publishedAtLocal": "2026-12-11T10:13:00+09:00",
+  "publishedTimestampPrecision": "minute from public time element",
+  "gameUrl": "https://kicchomen.github.io/game-idea-lab/games/bell-tuning/?v=20261211a",
+  "pagesGameCommit": "3b0f77228eb26f810de9dd9bbae59605b010cb3e",
+  "pagesBuild": "built; all five published game files byte-matched",
+  "generatedUiBeforeImplementation": true,
+  "browserLayouts": [
+    [
+      1080,
+      768
+    ],
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      390,
+      700
+    ]
+  ],
+  "savedBodyReloadMatch": true,
+  "bloggerSmartphonePreviewSuccessfulFirstRoundAndReset": true,
+  "publicArticleVerified": [
+    "title",
+    "canonical",
+    "og:image uses cover",
+    "both images decoded",
+    "exact embedded game link",
+    "standalone link",
+    "embedded start/fail/retry/all three rounds/success at each test width"
+  ],
+  "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisaBzKT3OKglloSp9gcaWE1hRI1UlGeojnAH2rc2OWRWx5uG7Sd5UmvDfj648Ur8-2l8QtWpBXFEoQCUbJK6fsW0kJaBm6yGpezOYPot4lFMRDbL0ViEdrJ7ZVbQ20Pb9FgTOnDKZnSf9Y5U07ck92fPj3cBJczDW6BFcjXXThSmg5VndjHb9Quy2xG-k/s1280/cover.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEuwRpNqWLoaworwp6HUX0IV6LR6OWLTH9zdYpTeRIUQM17e7sZT57lg_p7UBhaQaioS9aLzjD05eAF9RRzBBWIhcfntdkpgo3EdVLld_zhV5opHpWB742J6c4bA_ccLUYP_ZiZes7ZQzweVJyjbQhCXYKTFsyUANXUdDy3Jzy4Tf8NpYjylgrFSNNCaA/s486/gameplay.jpg"
+  ],
+  "testsPassed": 1332,
+  "publicBrowserResults": "qa/public-browser-results.json",
+  "notChecked": [
+    "physical smartphone",
+    "human first-time play",
+    "audible playback on actual device",
+    "long-term fun"
+  ]
+}
