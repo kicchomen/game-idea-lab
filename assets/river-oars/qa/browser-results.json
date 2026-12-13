@@ -1,0 +1,170 @@
+[
+  {
+    "viewport": [
+      1000,
+      700
+    ],
+    "embed": false,
+    "input": "keyboard",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 1000,
+      "height": 700,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1209
+  },
+  {
+    "viewport": [
+      1000,
+      700
+    ],
+    "embed": true,
+    "input": "keyboard",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 1000,
+      "height": 700,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1116
+  },
+  {
+    "viewport": [
+      320,
+      500
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 320,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1485
+  },
+  {
+    "viewport": [
+      320,
+      500
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 320,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1444
+  },
+  {
+    "viewport": [
+      360,
+      585
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 360,
+      "height": 585,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1456
+  },
+  {
+    "viewport": [
+      360,
+      585
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 360,
+      "height": 585,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1445
+  },
+  {
+    "viewport": [
+      390,
+      650
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 390,
+      "height": 650,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1460
+  },
+  {
+    "viewport": [
+      390,
+      650
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 390,
+      "height": 650,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1434
+  }
+]

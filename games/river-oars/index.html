@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>渓流のオール</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<header><h1>渓流のオール</h1><div class="metrics" aria-label="成績"><span id="score">ゲート 0 / 6</span><span id="lives">余力 3</span></div></header>
+<section class="field" aria-label="川とゲート">
+<canvas id="river" width="960" height="440" role="img" aria-label="黄色いボートと赤い浮標のゲート。川は手前に流れます。"></canvas>
+<div id="result" class="result" hidden><strong id="resultTitle" tabindex="-1"></strong><p id="resultText"></p><button id="retry" type="button">もう一度</button></div>
+</section>
+<div class="paddles"><button id="left" type="button" aria-describedby="help">左を漕ぐ</button><button id="right" type="button" aria-describedby="help">右を漕ぐ</button></div>
+<p id="help">左を漕ぐと右へ、右を漕ぐと左へ。赤いゲートをくぐろう。</p>
+<footer><span id="feedback" aria-live="polite">長押しでスタート</span><button id="reset" type="button">やり直す</button></footer>
+</main>
+</body></html>

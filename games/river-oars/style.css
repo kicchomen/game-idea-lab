@@ -1,0 +1,23 @@
+:root{color-scheme:dark;--paper:#f8efd8;--muted:#b8d5cc;--night:#102b35;--pill:#153d49;--raft:#ffcd64}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--night);color:var(--paper);font-family:system-ui,"Noto Sans JP",sans-serif}
+body{min-height:100svh;display:flex;justify-content:center}
+main{width:min(100%,1000px);padding:clamp(10px,3vw,32px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:clamp(8px,1.8vw,20px)}
+h1{margin:0;font-size:clamp(18px,5.2vw,52px);letter-spacing:-.045em;line-height:1.06;white-space:nowrap}
+.metrics{display:flex;gap:clamp(4px,1.6vw,14px);white-space:nowrap}
+.metrics span{padding:.48em .68em;border-radius:.85em;background:var(--pill);font-weight:750;font-size:clamp(11px,2.55vw,23px);font-variant-numeric:tabular-nums}
+.field{position:relative;overflow:hidden;border-radius:clamp(9px,2vw,22px);height:clamp(120px, calc(100svh - clamp(180px,31vw,302px)), 420px);background:#1da99e}
+canvas{display:block;width:100%;height:100%}
+.paddles{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,22px);margin-top:clamp(8px,2vw,18px)}
+button{border:0;border-radius:12px;background:var(--pill);color:var(--paper);font:inherit;font-weight:800;cursor:pointer;touch-action:none;user-select:none}
+.paddles button{height:clamp(52px,8vw,85px);font-size:clamp(20px,4.6vw,43px);letter-spacing:.045em}
+button:focus-visible{outline:3px solid var(--raft);outline-offset:2px}
+button.pressed{background:var(--raft);color:var(--night)}
+#help{text-align:center;margin:8px 0 0;font-size:clamp(11px,2.5vw,16px);line-height:1.4;font-weight:650;text-wrap:balance}
+footer{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:4px;color:var(--muted);font-size:12px}
+footer button{height:32px;padding:0 9px;background:transparent;color:var(--muted);text-decoration:underline;text-underline-offset:.18em;touch-action:manipulation}
+.result{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;background:#102b35e7;text-align:center;padding:10px}
+.result[hidden]{display:none}.result strong{font-size:clamp(24px,6vw,54px)}.result p{margin:6px 0 10px}.result button{background:var(--raft);color:var(--night);min-width:112px;min-height:44px}
+@media(max-width:540px){.field{height:clamp(125px,calc(100svh - 163px),310px)}}
+@media(max-height:340px){main{padding-block:6px}.field{height:clamp(88px,calc(100svh - 140px),150px)}.paddles button{height:44px}footer button{height:26px}}
