@@ -7,7 +7,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;mar
 h1{margin:0;font-size:clamp(18px,5.2vw,52px);letter-spacing:-.045em;line-height:1.06;white-space:nowrap}
 .metrics{display:flex;gap:clamp(4px,1.6vw,14px);white-space:nowrap}
 .metrics span{padding:.48em .68em;border-radius:.85em;background:var(--pill);font-weight:750;font-size:clamp(11px,2.55vw,23px);font-variant-numeric:tabular-nums}
-.field{position:relative;overflow:hidden;border-radius:clamp(9px,2vw,22px);height:clamp(120px, calc(100svh - clamp(180px,31vw,302px)), 420px);background:#1da99e}
+.field{position:relative;overflow:hidden;border-radius:clamp(9px,2vw,22px);height:clamp(120px, calc(100svh - clamp(195px,calc(36vw + 16px),302px)), 420px);background:#1da99e}
 canvas{display:block;width:100%;height:100%}
 .paddles{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,22px);margin-top:clamp(8px,2vw,18px)}
 button{border:0;border-radius:12px;background:var(--pill);color:var(--paper);font:inherit;font-weight:800;cursor:pointer;touch-action:none;user-select:none}

@@ -617,6 +617,6 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 ## 渓流のオール / River Oars（2026-12-13）
 
 赤い浮標の間を抜けるラフティングの試作。左右のオールを長押しして横滑りを調整する。6ゲート中4つ以上でクリア、3ミスで失敗。
-- 試遊: https://kicchomen.github.io/game-idea-lab/games/river-oars/?v=20261213a
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/river-oars/?v=20261213b
 - 企画・生成画面・改善: [制作記録](assets/river-oars/design-notes.md) · [生成原案と実画面比較](assets/river-oars/comparison.jpg)
 - 検証: `node --test tests/river-oars.test.cjs`、[ブラウザ8条件](assets/river-oars/qa/browser-results.json)

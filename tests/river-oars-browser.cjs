@@ -15,7 +15,7 @@ const reason=(f,w,h)=>f.evaluate(([w,h])=>{
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/chromium',args:['--no-sandbox']});
  const results=[];
- for(const [w,h] of [[1000,700],[320,500],[360,585],[390,650]]) {
+ for(const [w,h] of [[1000,700],[320,500],[360,585],[390,650],[666,615],[273,500],[313,500],[343,500]]) {
   for(const embed of [false,true]){
    const context=await browser.newContext({viewport:{width:w,height:h},hasTouch:w<500,isMobile:w<500});
    const page=await context.newPage(), errors=[];

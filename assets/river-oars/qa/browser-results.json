@@ -18,7 +18,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1209
+    "ms": 1242
   },
   {
     "viewport": [
@@ -39,7 +39,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1116
+    "ms": 1145
   },
   {
     "viewport": [
@@ -60,7 +60,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1485
+    "ms": 1490
   },
   {
     "viewport": [
@@ -70,7 +70,7 @@
     "embed": true,
     "input": "Chromium touch",
     "loss": true,
-    "win": "通過 4 / 6",
+    "win": "通過 5 / 6",
     "retry": true,
     "layout": {
       "width": 320,
@@ -81,7 +81,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1444
+    "ms": 1448
   },
   {
     "viewport": [
@@ -102,7 +102,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1456
+    "ms": 1491
   },
   {
     "viewport": [
@@ -123,7 +123,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1445
+    "ms": 1478
   },
   {
     "viewport": [
@@ -144,7 +144,7 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1460
+    "ms": 1465
   },
   {
     "viewport": [
@@ -154,7 +154,7 @@
     "embed": true,
     "input": "Chromium touch",
     "loss": true,
-    "win": "通過 4 / 6",
+    "win": "通過 5 / 6",
     "retry": true,
     "layout": {
       "width": 390,
@@ -165,6 +165,174 @@
       "reset": true,
       "retry": false
     },
-    "ms": 1434
+    "ms": 1450
+  },
+  {
+    "viewport": [
+      666,
+      615
+    ],
+    "embed": false,
+    "input": "keyboard",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 666,
+      "height": 615,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1107
+  },
+  {
+    "viewport": [
+      666,
+      615
+    ],
+    "embed": true,
+    "input": "keyboard",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 666,
+      "height": 615,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1112
+  },
+  {
+    "viewport": [
+      273,
+      500
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 273,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1487
+  },
+  {
+    "viewport": [
+      273,
+      500
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 273,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1465
+  },
+  {
+    "viewport": [
+      313,
+      500
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 313,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1526
+  },
+  {
+    "viewport": [
+      313,
+      500
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 313,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1448
+  },
+  {
+    "viewport": [
+      343,
+      500
+    ],
+    "embed": false,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 4 / 6",
+    "retry": true,
+    "layout": {
+      "width": 343,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1467
+  },
+  {
+    "viewport": [
+      343,
+      500
+    ],
+    "embed": true,
+    "input": "Chromium touch",
+    "loss": true,
+    "win": "通過 5 / 6",
+    "retry": true,
+    "layout": {
+      "width": 343,
+      "height": 500,
+      "header": true,
+      "canvas": true,
+      "buttons": true,
+      "reset": true,
+      "retry": false
+    },
+    "ms": 1455
   }
 ]
