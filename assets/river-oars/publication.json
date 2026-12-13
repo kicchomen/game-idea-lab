@@ -1,0 +1,131 @@
+{
+  "title": "発案＆試遊｜渓流のオール",
+  "blogId": "3556407006374124911",
+  "postId": "3662749177402750917",
+  "articleUrl": "https://game-idea-lab.blogspot.com/2026/12/blog-post_13.html",
+  "publishedAtLocal": "2026-12-13T10:17:17.110+09:00",
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaz3fAhKDskLG8PXO2sUpnZnpkck-CtDNHIMGKc52rEb3YUPCUiBffauwbBt7xF9cErj2c5Sk6HS1At-jAi_QwGp7bVHbcEzpBwZZ5VTcr1YwaBMIIL0PNKrk7pNr2h01uRGa-DncowWwK43_G3ZMfP_OVXDKbAesfVJt950Hi1CzfgKgAkbUaxi2-ZrY/s72-c/cover.jpg",
+  "gameUrl": "https://kicchomen.github.io/game-idea-lab/games/river-oars/?v=20261213b",
+  "pagesGameCommit": "10f116d1c89576855d57140412ffa6b59baebc86",
+  "pagesBuild": "built; all four live game files byte match Git",
+  "generatedUiBeforeImplementation": true,
+  "savedBodyReloadMatch": true,
+  "preflightBrowserScenarios": 16,
+  "publicBrowserScenarios": [
+    {
+      "article": [
+        1000,
+        740
+      ],
+      "dims": {
+        "width": 810,
+        "height": 615,
+        "scroll": [
+          810,
+          615
+        ],
+        "check": true
+      },
+      "images": [
+        [
+          1280,
+          720
+        ],
+        [
+          1000,
+          700
+        ]
+      ],
+      "start": true,
+      "retry": true,
+      "input": "keyboard"
+    },
+    {
+      "article": [
+        320,
+        568
+      ],
+      "dims": {
+        "width": 288,
+        "height": 500,
+        "scroll": [
+          288,
+          500
+        ],
+        "check": true
+      },
+      "images": [
+        [
+          1280,
+          720
+        ],
+        [
+          1000,
+          700
+        ]
+      ],
+      "start": true,
+      "retry": true,
+      "input": "touch"
+    },
+    {
+      "article": [
+        360,
+        640
+      ],
+      "dims": {
+        "width": 328,
+        "height": 500,
+        "scroll": [
+          328,
+          500
+        ],
+        "check": true
+      },
+      "images": [
+        [
+          1280,
+          720
+        ],
+        [
+          1000,
+          700
+        ]
+      ],
+      "start": true,
+      "retry": true,
+      "input": "touch"
+    },
+    {
+      "article": [
+        390,
+        700
+      ],
+      "dims": {
+        "width": 358,
+        "height": 500,
+        "scroll": [
+          358,
+          500
+        ],
+        "check": true
+      },
+      "images": [
+        [
+          1280,
+          720
+        ],
+        [
+          1000,
+          700
+        ]
+      ],
+      "start": true,
+      "retry": true,
+      "input": "touch"
+    }
+  ],
+  "physicalPhoneTested": false,
+  "humanFirstPlayTested": false,
+  "independentReview": "Corrected successful gate collision margins to account for raft width, buoy radius and turning; re-tested."
+}

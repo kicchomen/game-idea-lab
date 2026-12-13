@@ -1,0 +1,114 @@
+[
+  {
+    "article": [
+      1000,
+      740
+    ],
+    "dims": {
+      "width": 810,
+      "height": 615,
+      "scroll": [
+        810,
+        615
+      ],
+      "check": true
+    },
+    "images": [
+      [
+        1280,
+        720
+      ],
+      [
+        1000,
+        700
+      ]
+    ],
+    "start": true,
+    "retry": true,
+    "input": "keyboard"
+  },
+  {
+    "article": [
+      320,
+      568
+    ],
+    "dims": {
+      "width": 288,
+      "height": 500,
+      "scroll": [
+        288,
+        500
+      ],
+      "check": true
+    },
+    "images": [
+      [
+        1280,
+        720
+      ],
+      [
+        1000,
+        700
+      ]
+    ],
+    "start": true,
+    "retry": true,
+    "input": "touch"
+  },
+  {
+    "article": [
+      360,
+      640
+    ],
+    "dims": {
+      "width": 328,
+      "height": 500,
+      "scroll": [
+        328,
+        500
+      ],
+      "check": true
+    },
+    "images": [
+      [
+        1280,
+        720
+      ],
+      [
+        1000,
+        700
+      ]
+    ],
+    "start": true,
+    "retry": true,
+    "input": "touch"
+  },
+  {
+    "article": [
+      390,
+      700
+    ],
+    "dims": {
+      "width": 358,
+      "height": 500,
+      "scroll": [
+        358,
+        500
+      ],
+      "check": true
+    },
+    "images": [
+      [
+        1280,
+        720
+      ],
+      [
+        1000,
+        700
+      ]
+    ],
+    "start": true,
+    "retry": true,
+    "input": "touch"
+  }
+]

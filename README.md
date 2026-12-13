@@ -619,4 +619,5 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 赤い浮標の間を抜けるラフティングの試作。左右のオールを長押しして横滑りを調整する。6ゲート中4つ以上でクリア、3ミスで失敗。
 - 試遊: https://kicchomen.github.io/game-idea-lab/games/river-oars/?v=20261213b
 - 企画・生成画面・改善: [制作記録](assets/river-oars/design-notes.md) · [生成原案と実画面比較](assets/river-oars/comparison.jpg)
-- 検証: `node --test tests/river-oars.test.cjs`、[ブラウザ8条件](assets/river-oars/qa/browser-results.json)
+- 検証: `node --test tests/river-oars.test.cjs`、[ブラウザ16条件](assets/river-oars/qa/browser-results.json)
+- 公開記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_13.html（2026-12-13 10:17 JST）。[公開台帳](assets/river-oars/publication.json)に記事のスマホ幅3条件とPCの実検査を記録。
