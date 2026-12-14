@@ -621,3 +621,9 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 - 企画・生成画面・改善: [制作記録](assets/river-oars/design-notes.md) · [生成原案と実画面比較](assets/river-oars/comparison.jpg)
 - 検証: `node --test tests/river-oars.test.cjs`、[ブラウザ16条件](assets/river-oars/qa/browser-results.json)
 - 公開記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_13.html（2026-12-13 10:17 JST）。[公開台帳](assets/river-oars/publication.json)に記事のスマホ幅3条件とPCの実検査を記録。
+
+## アザラシ中継局（2026-12-14）
+
+水族館の中継ディレクター。水面の泡や岩場の影を見て全景・水面・岩場を切り替え、30 秒に6場面のうち4つを映す。PCの1/2/3またはタッチで操作。放送途中のタブ切替は一時停止。
+[試遊](https://kicchomen.github.io/game-idea-lab/games/seal-broadcast/?v=20261214a) · [企画と検証](assets/seal-broadcast/design-notes.md) · [画面比較](assets/seal-broadcast/comparison.jpg)。
+Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル配信後 `node tests/seal-broadcast-browser.cjs`（PlaywrightとChrome）。実機・初見の人のプレイは未検証。
