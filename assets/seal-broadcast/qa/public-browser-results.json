@@ -1,0 +1,166 @@
+[
+  {
+    "viewport": [
+      1060,
+      740
+    ],
+    "frame": [
+      1060,
+      740
+    ],
+    "embed": false,
+    "input": "keyboard",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": null
+  },
+  {
+    "viewport": [
+      1060,
+      740
+    ],
+    "frame": [
+      810,
+      646
+    ],
+    "embed": true,
+    "input": "keyboard",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": [
+      [
+        1280,
+        720
+      ],
+      [
+        1060,
+        620
+      ]
+    ]
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "frame": [
+      320,
+      568
+    ],
+    "embed": false,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": null
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "frame": [
+      288,
+      488
+    ],
+    "embed": true,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": [
+      [
+        1280,
+        720
+      ],
+      [
+        1060,
+        620
+      ]
+    ]
+  },
+  {
+    "viewport": [
+      360,
+      640
+    ],
+    "frame": [
+      360,
+      640
+    ],
+    "embed": false,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": null
+  },
+  {
+    "viewport": [
+      360,
+      640
+    ],
+    "frame": [
+      328,
+      488
+    ],
+    "embed": true,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": [
+      [
+        1280,
+        720
+      ],
+      [
+        1060,
+        620
+      ]
+    ]
+  },
+  {
+    "viewport": [
+      390,
+      700
+    ],
+    "frame": [
+      390,
+      700
+    ],
+    "embed": false,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": null
+  },
+  {
+    "viewport": [
+      390,
+      700
+    ],
+    "frame": [
+      358,
+      488
+    ],
+    "embed": true,
+    "input": "touch",
+    "loss": "2/6",
+    "success": "6/6",
+    "repeated": true,
+    "articleImages": [
+      [
+        1280,
+        720
+      ],
+      [
+        1060,
+        620
+      ]
+    ]
+  }
+]
