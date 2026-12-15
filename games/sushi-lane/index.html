@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>すしレーンの番人</title><link rel="stylesheet" href="style.css"><script defer src="engine.js"></script><script defer src="game.js"></script></head><body>
+<main class="game" aria-label="すしレーンの番人">
+<h1>すしレーンの番人</h1>
+<div class="hud"><span>残り <b id="time">45秒</b></span><span>配膳 <b id="served">0/6</b></span><span>ミス <b id="misses">0/3</b></span></div>
+<div class="shop"><div class="noren"></div><div class="belt"><div class="plates" id="plates" aria-label="流れる皿"></div></div></div>
+<div class="seats" id="seats" aria-label="注文している席"></div>
+<p class="msg" aria-live="polite" id="msg">皿を選ぶ → 席を選ぶ</p>
+<button type="button" class="start" id="start">スタート</button>
+</main></body></html>

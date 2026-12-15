@@ -1,0 +1,290 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "embedded": false,
+    "iframeHeight": null,
+    "ready": {
+      "width": 320,
+      "height": 568,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 320,
+      "height": 568,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 320,
+      "height": 568,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "embedded": true,
+    "iframeHeight": 550,
+    "ready": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "embedded": false,
+    "iframeHeight": null,
+    "ready": {
+      "width": 360,
+      "height": 640,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 360,
+      "height": 640,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 360,
+      "height": 640,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "embedded": true,
+    "iframeHeight": 550,
+    "ready": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "embedded": false,
+    "iframeHeight": null,
+    "ready": {
+      "width": 390,
+      "height": 844,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 390,
+      "height": 844,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 390,
+      "height": 844,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "embedded": true,
+    "iframeHeight": 550,
+    "ready": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 948,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer touch",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "embedded": false,
+    "iframeHeight": null,
+    "ready": {
+      "width": 1280,
+      "height": 720,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 1280,
+      "height": 720,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 1280,
+      "height": 720,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer click",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "embedded": true,
+    "iframeHeight": 550,
+    "ready": {
+      "width": 1248,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "won": {
+      "width": 1248,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "lost": {
+      "width": 1248,
+      "height": 550,
+      "entered": true,
+      "scrollX": false,
+      "scrollY": false,
+      "buttonH": 44,
+      "min": 71
+    },
+    "controls": "pointer click",
+    "test": "success/wrong-plate failure/idle failure/retry/repeated action",
+    "errors": []
+  }
+]

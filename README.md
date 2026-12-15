@@ -627,3 +627,9 @@ Chromium replay scripts (Playwright installed): `node tests/hand-crank-cinema-br
 水族館の中継ディレクター。水面の泡や岩場の影を見て全景・水面・岩場を切り替え、30 秒に6場面のうち4つを映す。PCの1/2/3またはタッチで操作。放送途中のタブ切替は一時停止。
 [試遊](https://kicchomen.github.io/game-idea-lab/games/seal-broadcast/?v=20261214a) · [企画と検証](assets/seal-broadcast/design-notes.md) · [画面比較](assets/seal-broadcast/comparison.jpg)。
 Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル配信後 `node tests/seal-broadcast-browser.cjs`（PlaywrightとChrome）。実機・初見の人のプレイは未検証。
+
+## すしレーンの番人（2026-12-15）
+
+回転寿司の配膳係として、流れる皿を選び、注文が合う席へ。45秒以内に6皿、3回ミスで終了。
+- [試遊](games/sushi-lane/?v=20261215a) · [制作と検証](assets/sushi-lane/design-notes.md) · [先に生成した原案と実画面の比較](assets/sushi-lane/comparison.jpg)
+- `node --test tests/sushi-lane.test.cjs`。ブラウザはルートを公開するローカルサーバーから `node tests/sushi-lane-browser.cjs`（Playwright、環境に応じて `CHROME_BIN`）。8条件、実機・初見は未検証。
