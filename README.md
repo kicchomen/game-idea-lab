@@ -633,3 +633,4 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 回転寿司の配膳係として、流れる皿を選び、注文が合う席へ。45秒以内に6皿、3回ミスで終了。
 - [試遊](games/sushi-lane/?v=20261215a) · [制作と検証](assets/sushi-lane/design-notes.md) · [先に生成した原案と実画面の比較](assets/sushi-lane/comparison.jpg)
 - `node --test tests/sushi-lane.test.cjs`。ブラウザはルートを公開するローカルサーバーから `node tests/sushi-lane-browser.cjs`（Playwright、環境に応じて `CHROME_BIN`）。8条件、実機・初見は未検証。
+- [公開記事](https://game-idea-lab.blogspot.com/2026/12/blog-post_15.html)（12/15 10:18 JST） · [公開台帳](assets/sushi-lane/publication.json)

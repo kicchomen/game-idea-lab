@@ -1,0 +1,20 @@
+{
+  "title": "発案＆試遊｜すしレーンの番人",
+  "blogId": "3556407006374124911",
+  "postId": "1764928315313520163",
+  "articleUrl": "https://game-idea-lab.blogspot.com/2026/12/blog-post_15.html",
+  "publishedAtLocal": "2026-12-15T10:18:43.393+09:00",
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIFMH-4ynCt_S2vjGiU9c0_dREI1M4K70BpCLNRJfZZE2DsAWujFZv4t8OcMtY9raN6F85q7WZ1e-T52cHksLOgP_OWeHOV7lUn90UiGuzKeX_bFOw0xjdH2HARTFl-Bbw9BBDE2gQ67pVwHwdl_Q1e7Ek2iLHBfRjxZpRswAXNDxtA_v9LvIlt87cwPs/s72-c/cover.jpg",
+  "gameUrl": "https://kicchomen.github.io/game-idea-lab/games/sushi-lane/?v=20261215a",
+  "pagesGameCommit": "87e3efeec43cdf9bcb87879720ec2a0cf6540b56",
+  "pagesBuild": "All eight served game source/assets matched the main commit byte for byte",
+  "generatedUiBeforeImplementation": true,
+  "savedBodyReloadMatch": true,
+  "nodeSuitePassed": 1352,
+  "preflightBrowserScenarios": 8,
+  "publicBrowserScenarios": 8,
+  "physicalPhoneTested": false,
+  "humanFirstPlayTested": false,
+  "independentReview": "初稿の相対ゲージ、到達不能な時間切れ、位置入替時の誤クリックを指摘。3点とも修正し、修正版を全8条件で検証。",
+  "hostWarning": "BloggerページのreCAPTCHA Timeoutが出る環境があったが、画像2点のデコードと埋め込みの試遊は8条件で通過した。ゲーム内エラーなし。"
+}
