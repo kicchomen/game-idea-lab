@@ -634,3 +634,9 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](games/sushi-lane/?v=20261215a) · [制作と検証](assets/sushi-lane/design-notes.md) · [先に生成した原案と実画面の比較](assets/sushi-lane/comparison.jpg)
 - `node --test tests/sushi-lane.test.cjs`。ブラウザはルートを公開するローカルサーバーから `node tests/sushi-lane-browser.cjs`（Playwright、環境に応じて `CHROME_BIN`）。8条件、実機・初見は未検証。
 - [公開記事](https://game-idea-lab.blogspot.com/2026/12/blog-post_15.html)（12/15 10:18 JST） · [公開台帳](assets/sushi-lane/publication.json)
+
+## 締切前の一面（2026-12-16）
+
+夕刊の編集長として、60秒で一面を組む。16秒後に届く速報を折り目の上に、地域と文化の記事も各1本以上載せて印刷。全5本を載せ、上の8マスを埋めれば最高評価。
+- [試遊](games/press-deadline/?v=20261216a) · [企画と検証](assets/press-deadline/design-notes.md) · [原案と実画面](assets/press-deadline/comparison.jpg) · [埋め込み比較](assets/press-deadline/embedded-comparison.jpg)
+- `node --test tests/press-deadline.test.mjs`。ブラウザは `node tests/press-deadline-browser.cjs`（PlaywrightとChrome、必要に応じて `CHROME_BIN`）。単独・高さ550pxの埋め込みの計8条件、各10状態。実機・初見は未検証。

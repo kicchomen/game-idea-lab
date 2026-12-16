@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1c29">
+  <title>締切前の一面｜ゲームアイデア実験室</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.mjs"></script>
+</head>
+<body>
+  <!-- Reusable two-colour newspaper cuts. All headlines, states and controls are live DOM. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="cuts" aria-hidden="true">
+    <symbol id="bolt" viewBox="0 0 40 64">
+      <path fill="currentColor" d="M19 1H39L23 25H39L5 63 15 34H1Z"/>
+    </symbol>
+    <symbol id="ship" viewBox="0 0 80 60">
+      <g stroke="currentColor" fill="none" stroke-width="3.8" stroke-linejoin="round">
+        <path d="M11 29H69L59 46H21Z M20 29V18H60V29 M30 18V9H50V18 M40 9V2H50 M30 18V29 M40 18V29 M50 18V29"/>
+        <path d="M3 52Q8 48 15 52T27 52T39 52T51 52T63 52T76 52" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="fish" viewBox="0 0 96 58">
+      <path fill="currentColor" d="M1 29C18 4 54 6 76 26L94 12 90 29 94 46 76 33Q31 65 1 29 M31 10Q51 1 65 15Q48 7 31 10 M34 49 Q49 55 58 47 Q48 50 34 49"/>
+      <circle cx="18" cy="26" r="3.6" fill="#fbefda"/>
+      <path d="M29 15Q37 30 28 44" stroke="#fbefda" stroke-width="2" fill="none"/>
+    </symbol>
+    <symbol id="scope" viewBox="0 0 74 82">
+      <g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M10 44L54 22 62 39 15 54Z M47 26L54 41 M14 52L6 56 2 48 10 44 M36 49L36 80 M15 80L34 50 55 80"/>
+        <circle cx="34" cy="49" r="4" fill="var(--card)"/>
+      </g>
+      <path fill="currentColor" d="M45 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z M63 6l3 7 7 2-7 3-3 7-2-7-7-3 7-2Z M28 13l2 4 4 2-4 1-2 5-1-5-5-1 5-2Z"/>
+    </symbol>
+    <symbol id="firework" viewBox="0 0 150 85">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.4">
+        <path d="M58 25V5 M62 26L71 8 M65 29L83 16 M68 33L91 28 M68 37L87 41 M65 40L83 52 M62 43L70 60 M58 43L58 63 M54 43L45 61 M50 40L33 52 M48 37L28 41 M48 33L25 28 M51 29L33 16 M54 26L45 8"/>
+        <path d="M104 27V14 M110 30L120 21 M112 36H127 M110 42L120 52 M104 45V53 M98 42L92 48 M96 36H89 M98 30L87 20" stroke-width="2.6"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M0 84V78H11V66H18V70H23V56H31V73H37V68H43V78H53V74H63V81H75V62H83V58H88V74H96V67H105V72H110V61H122V76H129V65H135V77H150V84Z"/>
+        <path d="M58 29l2 4 4 2-4 1-2 5-2-5-4-1 4-2Z M132 4l2 6 7 2-7 2-2 7-2-7-6-2 6-2Z M14 36l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+        <circle cx="41" cy="3" r="2"/><circle cx="29" cy="11" r="2"/><circle cx="22" cy="43" r="2"/><circle cx="75" cy="3" r="2"/><circle cx="141" cy="50" r="2"/><circle cx="19" cy="26" r="2"/><circle cx="112" cy="11" r="2"/>
+      </g>
+    </symbol>
+    <symbol id="undo-mark" viewBox="0 0 48 44">
+      <path d="M19 2L0 14 19 25V17H26C45 17 44 36 30 36H21V42H31C52 42 52 11 26 11H19Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 50 46">
+      <path d="M2 23H44 M26 4L45 23 26 42" fill="none" stroke="currentColor" stroke-width="7"/>
+    </symbol>
+  </svg>
+  <main id="desk" aria-label="一面を編集するゲーム">
+    <header class="desk-head">
+      <h1>締切前の一面</h1>
+      <button id="help" type="button" aria-haspopup="dialog">
+        <span>夕刊 / 第1版</span><small>遊び方</small>
+      </button>
+      <button type="button" id="clock" aria-haspopup="dialog" aria-label="遊び方と一時停止">
+        <span>残り</span><strong id="seconds">60</strong><span>秒</span><i aria-hidden="true"></i>
+      </button>
+    </header>
+    <section class="paper" aria-label="夕刊の一面">
+      <b class="reg top" aria-hidden="true"></b>
+      <div class="ribbon">速報を、折り目より上へ。</div>
+      <div aria-hidden="true" class="masthead">締切前の一面</div>
+      <div class="checks" aria-label="印刷の条件">
+        <span id="local">地域</span>
+        <span id="culture">文化</span>
+        <span id="upper">速報は上</span>
+        <span id="count">計1/3本</span>
+      </div>
+      <div id="sheet" role="group" aria-label="新聞の紙面。4列4段、折り目は2段目の下。矢印キーでマスを移動できます">
+        <div id="grid"></div>
+        <div id="ink" aria-hidden="true"></div>
+        <div class="fold" aria-hidden="true"><span>折り目</span></div>
+      </div>
+      <div id="editing">
+        <section class="tray" aria-label="入稿待ちの記事">
+          <div class="tray-title">
+            <h2>入稿待ち</h2><b></b>
+            <div id="forecast">速報 2×1 ・ 16秒後</div>
+            <button id="flash" type="button" data-id="flash" hidden>
+              <svg aria-hidden="true"><use href="#bolt"/></svg>停電速報 <small>2×1</small>
+            </button>
+          </div>
+          <div class="queue">
+            <button type="button" data-id="market"></button>
+            <button type="button" data-id="port"></button>
+            <button type="button" data-id="sky"></button>
+          </div>
+        </section>
+        <div class="actions">
+          <button type="button" id="undo" disabled>
+            <svg aria-hidden="true"><use href="#undo-mark"/></svg>ひとつ戻す
+          </button>
+          <button type="button" id="print">印刷する<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <p class="hint"><span role="status" id="message">記事を選ぶとスタート。紙面の記事も動かせます。</span></p>
+      </div>
+      <section id="result" aria-live="polite" hidden>
+        <h2 id="verdict"></h2>
+        <p id="summary"></p>
+        <p id="detail"></p>
+        <button type="button" id="retry">もう一度<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </section>
+      <b class="reg bottom" aria-hidden="true"></b>
+    </section>
+    <noscript>このゲームにはJavaScriptが必要です。</noscript>
+  </main>
+  <dialog id="rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">一面のつくり方</h2>
+    <p>記事を選ぶと<strong>60秒</strong>の編集開始。紙面のマスを押すと、そこが記事の<strong>左上</strong>になります。</p>
+    <p>紙面の記事も、押してから別のマスを押すと移動。元の左上を押せば選択を解除できます。</p>
+    <p><strong>16秒後</strong>に赤い速報が届きます。花火特集を動かして、赤い折り目の上に横2マスを確保！</p>
+    <p><strong>地域・文化・速報</strong>を各1本以上載せ、締切前に印刷。さらに全5本を載せて上8マスを埋めたら最高の一面です。</p>
+    <p class="fine">時計で一時停止。記事はすべて架空です。</p>
+    <button type="button" id="resume">紙面に戻る</button>
+  </dialog>
+</body>
+</html>

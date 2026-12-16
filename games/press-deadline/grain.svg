@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="142">
+  <filter id="stock" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="2.6" intercept="-.8"/>
+      <feFuncG type="linear" slope="2.6" intercept="-.8"/>
+      <feFuncB type="linear" slope="2.6" intercept="-.8"/>
+    </feComponentTransfer>
+  </filter>
+  <path fill="white" d="M0 0H142V142H0z" filter="url(#stock)"/>
+</svg>

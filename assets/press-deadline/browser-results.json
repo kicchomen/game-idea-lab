@@ -1,0 +1,1437 @@
+{
+  "browser": "Chromium 143.0.7499.0",
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "embedded": false,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            517
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            517
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            517
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            564
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            320,
+            568
+          ],
+          "game": [
+            320,
+            517
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 53,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "embedded": true,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            483
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            483
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            483
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            531
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            288,
+            550
+          ],
+          "game": [
+            288,
+            483
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 47,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "embedded": false,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            558
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            558
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            558
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            603
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            360,
+            640
+          ],
+          "game": [
+            360,
+            558
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 59,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "embedded": true,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            501
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            501
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            501
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            548
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            328,
+            550
+          ],
+          "game": [
+            328,
+            501
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 48,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "embedded": false,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            591
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            591
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            591
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            635
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            390,
+            844
+          ],
+          "game": [
+            390,
+            591
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 64,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "embedded": true,
+      "controls": "touch",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            358,
+            550
+          ],
+          "game": [
+            358,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 45,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "embedded": false,
+      "controls": "mouse and keyboard",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            674
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            674
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            674
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            713
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            1280,
+            720
+          ],
+          "game": [
+            475,
+            674
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 71,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "embedded": true,
+      "controls": "mouse and keyboard",
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "editing": {
+          "phase": "editing",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "playing": {
+          "phase": "editing",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "win": {
+          "phase": "printed",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "blocked": {
+          "phase": "editing",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "rejected": {
+          "phase": "rejected",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "deadline": {
+          "phase": "late",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "again": {
+          "phase": "ready",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            544
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        },
+        "perfect": {
+          "phase": "printed",
+          "viewport": [
+            1248,
+            550
+          ],
+          "game": [
+            363,
+            499
+          ],
+          "scrollX": false,
+          "scrollY": false,
+          "clipped": [],
+          "truncated": [],
+          "minCell": 44,
+          "minKey": 44
+        }
+      },
+      "warnings": []
+    }
+  ]
+}
