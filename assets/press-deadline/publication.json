@@ -1,0 +1,66 @@
+{
+  "title": "発案＆試遊｜締切前の一面",
+  "blogId": "3556407006374124911",
+  "postId": "7215202387964321546",
+  "articleUrl": "https://game-idea-lab.blogspot.com/2026/12/blog-post_16.html",
+  "publishedAtLocal": "2026-12-16T10:32:40.452+09:00",
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJA4Mncivbdh9ZJTHjxK5bDVkEBONUiceO3Fb3_riuynOP7n8fHVk1RznBzZ64V5ReLqOwQjiQ8dXefMlI-1JidkOefe_sHjgRyQyhQ_EphfTIeck0ic84LuqVc_riArk5Yj0HZJfjnPXQavpP-l7xFkJvfP68Z1AvS6Yg4ekm5cxPmLoGLejkb31GjT4/w1200-h630-p-k-no-nu/image.png",
+  "articleImages": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJA4Mncivbdh9ZJTHjxK5bDVkEBONUiceO3Fb3_riuynOP7n8fHVk1RznBzZ64V5ReLqOwQjiQ8dXefMlI-1JidkOefe_sHjgRyQyhQ_EphfTIeck0ic84LuqVc_riArk5Yj0HZJfjnPXQavpP-l7xFkJvfP68Z1AvS6Yg4ekm5cxPmLoGLejkb31GjT4/s960/image.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxRNNKbVCVpL2DLhMaFZRRW9h-IDnveQD1-3da30sFGvQJSaZV8Lku9iXGbzdy0IoFBqMucreouC4L4vjsldN92BRrdrnfJia4ZFupELQwEAGlcHQ5IyHTEOn-Wt41K5wMvN8uEXOqhI1nJgrEiIy8HeS9vGleIxaG_-a7B8qQTEXzHTco6YHfLs_XCTQ/s720/image.png"
+  ],
+  "gameUrl": "https://kicchomen.github.io/game-idea-lab/games/press-deadline/?v=20261216a",
+  "articleBodySource": "https://game-idea-lab.blogspot.com/feeds/posts/default/7215202387964321546",
+  "articleBodySha256": "61af2bd5942d0312f326d378b90b15376b6466da35dbbd30f50093b54cd0b42c",
+  "pagesGameCommit": "93ceea5c105d5c42aa3f5bbbf85f9c5bfbf8e057",
+  "pagesWorkflowRunId": "49693357096",
+  "pagesWorkflowRunUrl": "https://github.com/kicchomen/game-idea-lab/actions/runs/49693357096",
+  "pagesBuild": {
+    "status": "completed",
+    "conclusion": "success",
+    "publicGameFilesByteMatched": 5,
+    "publicEditorialImagesByteMatched": 4,
+    "publicGameFileSha256": {
+      "engine.mjs": "048e0f9e3220490bfb14f5a5c28b9bafda7bdaa4bc69addde68366115400c6d9",
+      "game.mjs": "f83468cb298bc482130903d2ca3d1a9d9578f19db4ff2578fe01bd39a1ead20d",
+      "grain.svg": "3fc782a21e06d987ac7cd8a2dddcea8c1362443f44607975beb12b118aa81e75",
+      "index.html": "4fded25e2d58f3fa514fee8738e824f808d3618a6ffed8016d83a12ebadb43ca",
+      "style.css": "a38700c82eccb9fd9d8105bc472a353c955b93db87552373720c05396e50af99"
+    }
+  },
+  "generatedUiBeforeImplementation": true,
+  "savedBodyReloadMatch": true,
+  "nodeSuitePassed": 1364,
+  "preflightBrowserScenarios": 8,
+  "preflightBrowserStates": 80,
+  "publicArticleBrowserScenarios": [
+    {
+      "viewportWidthCssPx": 320,
+      "iframeWidthCssPx": 273,
+      "iframeHeightCssPx": 550,
+      "maxObservedGameHeightCssPx": 517.35,
+      "horizontalOverflow": false,
+      "placedArticle": "港だより"
+    },
+    {
+      "viewportWidthCssPx": 360,
+      "iframeWidthCssPx": 313,
+      "iframeHeightCssPx": 550,
+      "maxObservedGameHeightCssPx": 549.68,
+      "horizontalOverflow": false,
+      "placedArticle": "港だより"
+    },
+    {
+      "viewportWidthCssPx": 390,
+      "iframeWidthCssPx": 343,
+      "iframeHeightCssPx": 550,
+      "maxObservedGameHeightCssPx": 546,
+      "horizontalOverflow": false,
+      "placedArticle": "港だより"
+    }
+  ],
+  "publicArticleBrowser": "Chromeの画面幅変更（物理スマホではない）。実記事で画像960×540および390×636が読み込まれ、埋め込みの操作と別タブ用リンクを確認。",
+  "physicalPhoneTested": false,
+  "humanFirstPlayTested": false,
+  "independentReview": "速報用の空きがない場合に、緑の印ではなく花火特集の移動を案内するよう修正。ブラウザ回帰検証済み。"
+}
