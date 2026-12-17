@@ -641,3 +641,9 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](games/press-deadline/?v=20261216a) · [企画と検証](assets/press-deadline/design-notes.md) · [原案と実画面](assets/press-deadline/comparison.jpg) · [埋め込み比較](assets/press-deadline/embedded-comparison.jpg)
 - `node --test tests/press-deadline.test.mjs`。ブラウザは `node tests/press-deadline-browser.cjs`（PlaywrightとChrome、必要に応じて `CHROME_BIN`）。単独・高さ550pxの埋め込みの計8条件、各10状態。実機・初見は未検証。
 - [公開記事](https://game-idea-lab.blogspot.com/2026/12/blog-post_16.html)（12/16 10:32 JST） · [公開台帳](assets/press-deadline/publication.json)
+
+## 夜の水族館｜ガラス磨き係（2026-12-17）
+
+スポンジを追う魚をライトで誘い、45秒で水槽の汚れを6か所磨く。指かマウスでこするか、矢印キーで場所を選んでスペースを長押し。Lでライト、Pで一時停止・再開。
+- [試遊](https://kicchomen.github.io/game-idea-lab/games/glasskeeper/?v=20261217a) · [企画と検証](assets/glasskeeper/design-notes.md) · [原案と実画面](assets/glasskeeper/comparison.jpg) · [埋め込み比較](assets/glasskeeper/embedded-comparison.jpg)
+- `node --test tests/glasskeeper.test.mjs`。ブラウザは `node tests/glasskeeper-browser.cjs`（PlaywrightとChromium、必要に応じて `CHROME_BIN`）。単独・高さ550pxの埋め込みと横持ちで計9条件。物理スマホ・初見の人による試遊は未検証。

@@ -1,0 +1,1258 @@
+{
+  "chromium": "143.0.7499.0",
+  "source": "local",
+  "controls": "Playwright mouse, CDP touch, keyboard events; simulated clock",
+  "emulated": true,
+  "cases": [
+    {
+      "width": 1440,
+      "height": 810,
+      "embedded": false,
+      "touch": false,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 6,
+          "seconds": 24
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 0,
+          "seconds": 45
+        },
+        "keyboard": {
+          "phase": "won",
+          "viewport": [
+            1440,
+            810
+          ],
+          "tank": [
+            1388,
+            536
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 65,
+          "points": 6,
+          "seconds": 23
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "embedded": false,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            320,
+            568
+          ],
+          "tank": [
+            301,
+            340
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "embedded": false,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 45,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 45,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 45,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 45,
+          "points": 3,
+          "seconds": 38
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            360,
+            640
+          ],
+          "tank": [
+            340,
+            388
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 45,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "embedded": false,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 59,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 59,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 59,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 59,
+          "points": 3,
+          "seconds": 38
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            390,
+            844
+          ],
+          "tank": [
+            368,
+            537
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 59,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 810,
+      "embedded": true,
+      "touch": false,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 24
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            720,
+            550
+          ],
+          "tank": [
+            685,
+            287
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "embedded": true,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 38
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            273,
+            550
+          ],
+          "tank": [
+            256,
+            331
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "embedded": true,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            313,
+            550
+          ],
+          "tank": [
+            295,
+            326
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "embedded": true,
+      "touch": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 25
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            343,
+            550
+          ],
+          "tank": [
+            323,
+            319
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "embedded": false,
+      "touch": true,
+      "landscape": true,
+      "states": {
+        "ready": {
+          "phase": "ready",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "partial": {
+          "phase": "running",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "pause": {
+          "phase": "paused",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 43
+        },
+        "timeout": {
+          "phase": "lost",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 0
+        },
+        "retry": {
+          "phase": "ready",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        },
+        "halfway": {
+          "phase": "running",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 3,
+          "seconds": 37
+        },
+        "cleared": {
+          "phase": "won",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 6,
+          "seconds": 24
+        },
+        "reset": {
+          "phase": "ready",
+          "viewport": [
+            568,
+            320
+          ],
+          "tank": [
+            546,
+            204
+          ],
+          "clipped": [],
+          "overflow": false,
+          "minButton": 44,
+          "points": 0,
+          "seconds": 45
+        }
+      },
+      "errors": []
+    }
+  ]
+}
