@@ -1,0 +1,13 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const E=require('./engine');
+const step=(s,n)=>{while(n--)s=E.tick(s);return s};
+const execute=(ps)=>ps.reduce((s,[v,n])=>step(E.valve(s,v),n),E.start());
+const moves=[[0,75],[-1,55],[1,65],[2,55],[-1,105]];
+test('first move warms one bath, the other baths cool',()=>{const s=step(E.valve(E.start(),0),20);assert.deepEqual(s.heat,[3950,3847,3870]);assert.equal(s.reserve,840)});
+test('same valve closes; closure replenishes while every bath cools',()=>{let s=step(E.valve(E.start(),0),20);const t=step(E.valve(s,0),10);assert.equal(t.selected,-1);assert.equal(t.reserve,940);assert(t.heat.every((v,i)=>v<s.heat[i]))});
+test('switches atomically, and pressure bounds and cut-off hold',()=>{let s=step(E.valve(E.start(),0),125);assert.equal(s.reserve,0);const t=step(E.valve(s,1),20);assert.equal(t.selected,1);assert(t.heat.every((v,i)=>v<s.heat[i]));assert.equal(step(E.valve(t,-1),200).reserve,1000)});
+test('five continuous seconds in range are required',()=>{let s={...E.start(),heat:[4100,4100,4100]};assert.equal(step(s,99).result,'playing');assert.equal(step(s,100).result,'win');s={...s,streak:95,heat:[4000,4100,4100]};assert.equal(E.tick(s).streak,0);s={...s,streak:95,heat:[4300,4100,4100]};assert.equal(E.tick(s).streak,0)});
+test('loss at the exact deadline, immutable after outcome',()=>{let s=step(E.start(),E.TIME-1);assert.equal(s.result,'playing');s=E.tick(s);assert.equal(s.result,'lose');assert.equal(E.tick(s),s);assert.equal(E.valve(s,2),s)});
+test('one valve held and rapid cycling without full closure lose',()=>{assert.equal(step(E.valve(E.start(),0),E.TIME).result,'lose');let s=E.start();for(let i=0;i<34;i++)s=step(E.valve(s,i%3),20);assert.equal(s.result,'lose')});
+test('winning routes differ after recharge and can be replayed identically',()=>{const x=execute(moves);assert.equal(x.result,'win');assert.deepEqual(execute(moves),x);assert.equal(execute([[0,72],[-1,55],[2,53],[1,65],[-1,105]]).result,'win')});

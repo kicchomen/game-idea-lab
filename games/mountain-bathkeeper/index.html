@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山の湯守｜ゲームアイデア実験室</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script>
+<script defer src="play.js"></script>
+</head>
+<body><main aria-labelledby="title">
+<header><p class="edition">NIGHT SHIFT / HOT SPRINGS</p><h1 id="title">山の湯守</h1><div class="source"><span>源泉</span><div role="meter" aria-label="源泉の残り" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" id="source"><i></i></div></div><time id="clock" aria-label="残り時間">0:34</time></header>
+<section class="scene" aria-label="夜の露天風呂"><img src="assets/bath-scene.webp" width="1650" height="510" alt=""><div class="water" aria-hidden="true"><i></i><i></i><i></i></div></section>
+<div class="gauges" aria-label="三つの湯の温度">
+  <div class="gauge" data-bath="0" aria-label="石の湯"><small>石の湯</small><div><output>38.5</output><span>°</span><b class="trend">−</b></div><div class="range" aria-hidden="true"><i></i></div><small class="quality">低め</small></div>
+  <div class="gauge" data-bath="1" aria-label="月の湯"><small>月の湯</small><div><output>38.6</output><span>°</span><b class="trend">−</b></div><div class="range" aria-hidden="true"><i></i></div><small class="quality">低め</small></div>
+  <div class="gauge" data-bath="2" aria-label="森の湯"><small>森の湯</small><div><output>38.8</output><span>°</span><b class="trend">−</b></div><div class="range" aria-hidden="true"><i></i></div><small class="quality">低め</small></div>
+</div>
+<div class="controls" aria-label="湯の行き先"><button type="button" data-valve="0" aria-pressed="false">石の弁</button><button type="button" data-valve="1" aria-pressed="false">月の弁</button><button type="button" data-valve="2" aria-pressed="false">森の弁</button></div>
+<footer><div class="goal"><p id="status" role="status">三つの湯を同時に適温にして、5秒保つ。</p><progress aria-label="三つの湯が適温の継続時間" id="hold" max="5" value="0"></progress></div><button type="button" id="reset">やり直す</button><p class="help">同じ弁をもう一度押すと全閉。湯は冷めるけれど源泉が回復します。<span>PC：1・2・3／0で全閉</span></p></footer>
+</main></body>
+</html>
