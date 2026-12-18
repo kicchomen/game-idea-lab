@@ -1,0 +1,32 @@
+{
+  "slug": "mountain-bathkeeper",
+  "title": "発案＆試遊｜山の湯守：三つの露天風呂を同時に適温へ",
+  "blogger": {
+    "blogId": "3556407006374124911",
+    "postId": "2998363673505187508",
+    "state": "published",
+    "url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_18.html",
+    "publishedAt": "2026-12-18T11:20:00+09:00",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7dAAYLkclT_o1YWXcgfl3Qm3gLVYHeF2d0ICMdMTSDWKj1hTvmRsrLYcX4EWWZaiuESZo2CrjCjET31aLyLzc35r_Fj666BUEVUepVY9yEY1wZI4kFf61VkKkeS2kvKKVqcuxpNTAu3jCIqog_ZiCxdLISmhGotzLkpzWYA8LBrl1iUZa6z4KGEMw4jI/s1200/cover.jpg"
+  },
+  "pages": {
+    "url": "https://kicchomen.github.io/game-idea-lab/games/mountain-bathkeeper/",
+    "commit": "480fc82457f8d7b8921d062b6b58c53097433ab3",
+    "run": 50207823409,
+    "result": "success"
+  },
+  "qa": {
+    "articlePreviewWidths": [
+      320,
+      360,
+      390
+    ],
+    "actualEmbedWidths": [
+      273,
+      313,
+      343
+    ],
+    "verifiedCoverAndResetOnPublicPage": true,
+    "physicalPhonePlaytest": false
+  }
+}
