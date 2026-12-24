@@ -1,0 +1,222 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "states": [
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 524
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 524
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 524
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 524
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 507
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 507
+      },
+      {
+        "width": 296,
+        "height": 570,
+        "scrollW": 296,
+        "scrollH": 570,
+        "bottom": 524
+      }
+    ]
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "states": [
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 552.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 552.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 552.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 552.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 535.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 535.65625
+      },
+      {
+        "width": 336,
+        "height": 570,
+        "scrollW": 336,
+        "scrollH": 570,
+        "bottom": 552.65625
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "states": [
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 554.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 554.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 554.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 554.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 537.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 537.859375
+      },
+      {
+        "width": 366,
+        "height": 570,
+        "scrollW": 366,
+        "scrollH": 570,
+        "bottom": 554.859375
+      }
+    ]
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "states": [
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 735.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 735.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 735.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 735.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 717.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 717.984375
+      },
+      {
+        "width": 1076,
+        "height": 770,
+        "scrollW": 1076,
+        "scrollH": 770,
+        "bottom": 735.984375
+      }
+    ]
+  }
+]

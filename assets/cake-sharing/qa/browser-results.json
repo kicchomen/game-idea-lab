@@ -1,0 +1,530 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "layouts": [
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 526.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 526.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 526.1875
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "bottom": 543.1875
+      }
+    ],
+    "errors": [],
+    "lossRoute": [
+      [
+        0,
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        10,
+        15,
+        16
+      ],
+      [
+        7,
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "layouts": [
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 560.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 560.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 560.609375
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "bottom": 577.609375
+      }
+    ],
+    "errors": [],
+    "lossRoute": [
+      [
+        0,
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        10,
+        15,
+        16
+      ],
+      [
+        7,
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "layouts": [
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 571.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 571.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 571.65625
+      },
+      {
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "bottom": 588.65625
+      }
+    ],
+    "errors": [],
+    "lossRoute": [
+      [
+        0,
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        10,
+        15,
+        16
+      ],
+      [
+        7,
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "layouts": [
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 717.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 717.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 717.984375
+      },
+      {
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "bottom": 735.984375
+      }
+    ],
+    "errors": [],
+    "lossRoute": [
+      [
+        0,
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        10,
+        15,
+        16
+      ],
+      [
+        7,
+        12,
+        13,
+        14
+      ]
+    ]
+  }
+]

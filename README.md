@@ -647,3 +647,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 スポンジを追う魚をライトで誘い、45秒で水槽の汚れを6か所磨く。指かマウスでこするか、矢印キーで場所を選んでスペースを長押し。Lでライト、Pで一時停止・再開。
 - [試遊](https://kicchomen.github.io/game-idea-lab/games/glasskeeper/?v=20261217a) · [企画と検証](assets/glasskeeper/design-notes.md) · [原案と実画面](assets/glasskeeper/comparison.jpg) · [埋め込み比較](assets/glasskeeper/embedded-comparison.jpg)
 - `node --test tests/glasskeeper.test.mjs`。ブラウザは `node tests/glasskeeper-browser.cjs`（PlaywrightとChromium、必要に応じて `CHROME_BIN`）。単独・高さ550pxの埋め込みと横持ちで計9条件。物理スマホ・初見の人による試遊は未検証。
+
+## ケーキの切り分け屋（2026-12-24）
+
+クリスマスの洋菓子店で、隣り合う4切れを希望のトッピングに合わせて5人へ渡す。残りのケーキから次の注文を確保する空間分割パズル。
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/cake-sharing/
+- [生成画面と実試遊比較](assets/cake-sharing/comparison.html)／[企画・PDCA](assets/cake-sharing/design-notes.md)
+- `node --test tests/cake-sharing.test.cjs`。ChromeのPCとスマホ相当3幅、埋め込み試験も実施（実機・初見は未検証）。
