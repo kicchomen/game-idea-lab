@@ -654,3 +654,4 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 試遊: https://kicchomen.github.io/game-idea-lab/games/cake-sharing/
 - [生成画面と実試遊比較](assets/cake-sharing/comparison.html)／[企画・PDCA](assets/cake-sharing/design-notes.md)
 - `node --test tests/cake-sharing.test.cjs`。ChromeのPCとスマホ相当3幅、埋め込み試験も実施（実機・初見は未検証）。
+- 記事: https://game-idea-lab.blogspot.com/2026/12/5.html （12/24 10:14 JST）。[公開台帳](assets/cake-sharing/publication.json) · [公開ページの操作検証](assets/cake-sharing/qa/public-results.json)

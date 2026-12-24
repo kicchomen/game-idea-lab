@@ -1,0 +1,26 @@
+{
+  "title": "発案＆試遊｜ケーキの切り分け屋：5人にクリスマスケーキを",
+  "blogger_id": "2006383344368042063",
+  "published_at": "2026-12-24T10:14:06.400+09:00",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/5.html",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/cake-sharing/",
+  "source_commit": "5955bef4d9d648c473838b9cf2fc059235f0dac7",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/51479861764",
+  "labels": [
+    "ゲームアイデア",
+    "パズル",
+    "試遊"
+  ],
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "gemini_ui": "https://gemini.google.com/app/6cbf13528efcf7f8",
+  "gemini_cover": "https://gemini.google.com/app/b3de7f034ade2e15",
+  "preview_verified": true,
+  "cover_is_concept": true,
+  "physical_device_verified": false
+}
