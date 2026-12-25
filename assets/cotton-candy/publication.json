@@ -1,0 +1,34 @@
+{
+  "title": "発案＆試遊｜ふわふわ綿あめ屋：糸を巻いて、まん丸に",
+  "blogger_id": "2653494484269674173",
+  "published_at": "2026-12-25T10:19:10.195+09:00",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/cotton-candy.html",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/cotton-candy/",
+  "source_commit": "3edd5d9ab053de1b4bb2a8558f0b89fd01e0affb",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/51700465096",
+  "labels": [
+    "アクション",
+    "ゲームアイデア",
+    "試遊"
+  ],
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiU3ntWAmrTRlr7eq4oohwEVJixp5AvGSnrtrMzLuD0AkWgJ_wrNQp5fzHB3FhZYH-5oVcIJLc0h4xES9_nmxnMC7L-wltEhh-Exg5oWUlrF5AWis281riAe5Ux636wUtyCVRBzyQHx4UGWcb8Z6-xbwgUd1n44Vyqpp8_FGeRYcSgejjB21vIhCw7Nm4U/s72-c/cover.jpg",
+  "gemini_ui_and_cover": "https://gemini.google.com/app/5dfcde55eb9e6467",
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "preview_verified": true,
+  "exact_saved_feed_body_match": true,
+  "physical_device_verified": false,
+  "cover_is_concept": true,
+  "engine_and_existing_repo_tests_passed": 1386,
+  "input_browser_checks": [
+    "two simultaneous touch points",
+    "pointercancel",
+    "keyboard",
+    "pause/resume"
+  ]
+}

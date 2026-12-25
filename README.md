@@ -662,3 +662,4 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 試遊: https://kicchomen.github.io/game-idea-lab/games/cotton-candy/
 - 企画・PDCA: [制作ノート](assets/cotton-candy/design-notes.md)・[生成原案と試遊画面比較](assets/cotton-candy/comparison.html)
 - テスト: `node --test tests/cotton-candy.test.cjs`。Chromeブラウザ7条件は `tests/cotton-candy-browser.cjs`、2点タッチ・中断・キーボードは `tests/cotton-candy-input-browser.cjs`。実機/初見は未検証。
+- 記事: https://game-idea-lab.blogspot.com/2026/12/cotton-candy.html （12/25 10:19 JST）。[公開台帳](assets/cotton-candy/publication.json) · [公開ページの操作検証](assets/cotton-candy/qa/public-results.json)
