@@ -655,3 +655,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [生成画面と実試遊比較](assets/cake-sharing/comparison.html)／[企画・PDCA](assets/cake-sharing/design-notes.md)
 - `node --test tests/cake-sharing.test.cjs`。ChromeのPCとスマホ相当3幅、埋め込み試験も実施（実機・初見は未検証）。
 - 記事: https://game-idea-lab.blogspot.com/2026/12/5.html （12/24 10:14 JST）。[公開台帳](assets/cake-sharing/publication.json) · [公開ページの操作検証](assets/cake-sharing/qa/public-results.json)
+
+## ふわふわ綿あめ屋 / Cotton Candy（2026-12-25）
+
+祭りの屋台で8方向に糸を巻き、45秒で3本の綿あめを完成させる試作。左右で選択方向を変え、巻くで1ずつ増やす。全方向3以上で完成、1方向5以上で当該1本を作り直し。
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/cotton-candy/
+- 企画・PDCA: [制作ノート](assets/cotton-candy/design-notes.md)・[生成原案と試遊画面比較](assets/cotton-candy/comparison.html)
+- テスト: `node --test tests/cotton-candy.test.cjs`。Chromeブラウザ7条件は `tests/cotton-candy-browser.cjs`、2点タッチ・中断・キーボードは `tests/cotton-candy-input-browser.cjs`。実機/初見は未検証。

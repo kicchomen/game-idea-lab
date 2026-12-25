@@ -1,0 +1,10 @@
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright'),assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME_BIN,headless:true}),p=await b.newPage({viewport:{width:320,height:568},isMobile:true,hasTouch:true});await p.clock.install();await p.goto(process.env.CANDY_URL||'http://127.0.0.1:8873/games/cotton-candy/');const c=await p.context().newCDPSession(p);
+const pos=async(id,n)=>{const z=await p.locator('#'+id).boundingBox();return{x:z.x+z.width/2,y:z.y+z.height/2,id:n}};const a=await pos('left',1),d=await pos('right',2),w=await pos('wrap',3);
+const event=async(type,touchPoints)=>c.send('Input.dispatchTouchEvent',{type,touchPoints});
+const sector=async()=>Number((await p.locator('#bowl').getAttribute('aria-label')).match(/選択 (\d+)/)[1]);
+assert.equal(await sector(),2);await event('touchStart',[a]);assert.equal(await sector(),1);await event('touchStart',[a,d]);assert.equal(await sector(),1);await event('touchEnd',[a]);await event('touchEnd',[]);assert.equal(await sector(),1);
+await event('touchStart',[w]);assert.equal(await p.locator('.progress').getAttribute('aria-valuenow'),'4');await event('touchCancel',[]);await p.clock.runFor(1200);assert.equal(await p.locator('.progress').getAttribute('aria-valuenow'),'4');
+await p.locator('#reset').tap();await p.keyboard.press('Tab');await p.locator('#wrap').focus();await p.keyboard.press('Enter');assert.equal(await p.locator('.progress').getAttribute('aria-valuenow'),'4');await p.keyboard.press('ArrowRight');assert.equal(await sector(),3);
+await p.keyboard.press('p');assert(await p.locator('#pause').isVisible());const time=await p.locator('#time').innerText();await p.clock.fastForward(10000);assert.equal(await p.locator('#time').innerText(),time);await p.locator('#resume').tap();await p.clock.runFor(2000);assert.notEqual(await p.locator('#time').innerText(),time);
+await b.close();console.log('2touch/cancel/keyboard/pause passed')})().catch(e=>{console.error(e);process.exit(1)});
