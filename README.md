@@ -663,3 +663,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 企画・PDCA: [制作ノート](assets/cotton-candy/design-notes.md)・[生成原案と試遊画面比較](assets/cotton-candy/comparison.html)
 - テスト: `node --test tests/cotton-candy.test.cjs`。Chromeブラウザ7条件は `tests/cotton-candy-browser.cjs`、2点タッチ・中断・キーボードは `tests/cotton-candy-input-browser.cjs`。実機/初見は未検証。
 - 記事: https://game-idea-lab.blogspot.com/2026/12/cotton-candy.html （12/25 10:19 JST）。[公開台帳](assets/cotton-candy/publication.json) · [公開ページの操作検証](assets/cotton-candy/qa/public-results.json)
+
+## 磁石の仕分け工房 / Magnet Workshop（2026-12-26）
+
+落ちる青・赤の鋼球を左右の磁石で引き寄せ、40秒で6球を同じ色の箱へ仕分ける。引き寄せすぎるとくっつく。長押し・離すタイミングで慣性を調整するアクション。
+- 試遊: https://kicchomen.github.io/game-idea-lab/games/magnet-workshop/
+- [生成画面と実試遊比較](assets/magnet-workshop/comparison.html)／[企画・PDCA](assets/magnet-workshop/design-notes.md)
+- `node --test tests/magnet-workshop.test.cjs`。ブラウザ検証は `tests/magnet-workshop-browser.cjs`、タッチと入力修正は `tests/magnet-workshop-input-browser.cjs`。物理端末・人の初見は未検証。

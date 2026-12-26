@@ -1,0 +1,31 @@
+{
+  "res": [
+    "same-direction A + ArrowLeft aliases release independently",
+    "virtual accessibility pulse does not survive reset and prematurely cancel new pulse",
+    "pause clears input and freezes time; resume works",
+    "Command+R / Command+P not intercepted",
+    "two simultaneous real Chrome CDP touch points, one release, touch cancel",
+    "actual touch steering completes 6/6 (simulated clock)",
+    "ordinary timeout route with two wrong tray landings",
+    "retry after timeout"
+  ],
+  "win": {
+    "phase": "won",
+    "visible": false,
+    "x": 101.68,
+    "y": 264.71,
+    "color": "blue",
+    "score": 6,
+    "miss": 0
+  },
+  "timeout": {
+    "phase": "lost",
+    "visible": true,
+    "x": 104.3,
+    "y": 138.73,
+    "color": "blue",
+    "score": 5,
+    "miss": 2
+  },
+  "errors": []
+}

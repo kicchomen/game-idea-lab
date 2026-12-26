@@ -1,0 +1,1157 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "embed": false,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "right",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 537
+          }
+        ],
+        "board": 306.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "play",
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 142,
+            "h": 45,
+            "bottom": 491
+          },
+          {
+            "id": "right",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 537
+          }
+        ],
+        "board": 306.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "win",
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "right",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 537
+          }
+        ],
+        "board": 306.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "retry",
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "right",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 537
+          }
+        ],
+        "board": 306.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "loss",
+        "width": 320,
+        "height": 568,
+        "viewport": [
+          320,
+          568
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "right",
+            "w": 142,
+            "h": 45,
+            "bottom": 489
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 537
+          }
+        ],
+        "board": 306.765625,
+        "title": 207.125
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31360,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "embed": false,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "right",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 604
+          }
+        ],
+        "board": 351.578125,
+        "title": 207.125
+      },
+      {
+        "stage": "play",
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 162,
+            "h": 51,
+            "bottom": 557
+          },
+          {
+            "id": "right",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 604
+          }
+        ],
+        "board": 351.578125,
+        "title": 207.125
+      },
+      {
+        "stage": "win",
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "right",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 604
+          }
+        ],
+        "board": 351.578125,
+        "title": 207.125
+      },
+      {
+        "stage": "retry",
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "right",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 604
+          }
+        ],
+        "board": 351.578125,
+        "title": 207.125
+      },
+      {
+        "stage": "loss",
+        "width": 360,
+        "height": 640,
+        "viewport": [
+          360,
+          640
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "right",
+            "w": 162,
+            "h": 51,
+            "bottom": 555
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 604
+          }
+        ],
+        "board": 351.578125,
+        "title": 207.125
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31600,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "embed": false,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "right",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 653.75
+          }
+        ],
+        "board": 361.90625,
+        "title": 250.296875
+      },
+      {
+        "stage": "play",
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 170,
+            "h": 56,
+            "bottom": 604.75
+          },
+          {
+            "id": "right",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 653.75
+          }
+        ],
+        "board": 361.90625,
+        "title": 250.296875
+      },
+      {
+        "stage": "win",
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "right",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 653.75
+          }
+        ],
+        "board": 361.90625,
+        "title": 250.296875
+      },
+      {
+        "stage": "retry",
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "right",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 653.75
+          }
+        ],
+        "board": 361.90625,
+        "title": 250.296875
+      },
+      {
+        "stage": "loss",
+        "width": 390,
+        "height": 700,
+        "viewport": [
+          390,
+          700
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "right",
+            "w": 170,
+            "h": 56,
+            "bottom": 602.75
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 653.75
+          }
+        ],
+        "board": 361.90625,
+        "title": 250.296875
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31720,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "embed": false,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "right",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 832
+          }
+        ],
+        "board": 528.375,
+        "title": 333.640625
+      },
+      {
+        "stage": "play",
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 275,
+            "h": 67,
+            "bottom": 783
+          },
+          {
+            "id": "right",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 832
+          }
+        ],
+        "board": 528.375,
+        "title": 333.640625
+      },
+      {
+        "stage": "win",
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "right",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 832
+          }
+        ],
+        "board": 528.375,
+        "title": 333.640625
+      },
+      {
+        "stage": "retry",
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "right",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 832
+          }
+        ],
+        "board": 528.375,
+        "title": 333.640625
+      },
+      {
+        "stage": "loss",
+        "width": 1100,
+        "height": 850,
+        "viewport": [
+          1100,
+          850
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "right",
+            "w": 275,
+            "h": 67,
+            "bottom": 781
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 832
+          }
+        ],
+        "board": 528.375,
+        "title": 333.640625
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31600,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 288,
+    "h": 550,
+    "embed": true,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 288,
+        "height": 550,
+        "viewport": [
+          288,
+          550
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "right",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 501.59375
+          }
+        ],
+        "board": 253.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "play",
+        "width": 288,
+        "height": 550,
+        "viewport": [
+          288,
+          550
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 126,
+            "h": 45,
+            "bottom": 455.59375
+          },
+          {
+            "id": "right",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 501.59375
+          }
+        ],
+        "board": 253.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "win",
+        "width": 288,
+        "height": 550,
+        "viewport": [
+          288,
+          550
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "right",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 501.59375
+          }
+        ],
+        "board": 253.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "retry",
+        "width": 288,
+        "height": 550,
+        "viewport": [
+          288,
+          550
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "right",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 501.59375
+          }
+        ],
+        "board": 253.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "loss",
+        "width": 288,
+        "height": 550,
+        "viewport": [
+          288,
+          550
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "right",
+            "w": 126,
+            "h": 45,
+            "bottom": 453.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 501.59375
+          }
+        ],
+        "board": 253.953125,
+        "title": 207.125
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31720,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 328,
+    "h": 570,
+    "embed": true,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 328,
+        "height": 570,
+        "viewport": [
+          328,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "right",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 544.59375
+          }
+        ],
+        "board": 319.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "play",
+        "width": 328,
+        "height": 570,
+        "viewport": [
+          328,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 146,
+            "h": 45,
+            "bottom": 498.59375
+          },
+          {
+            "id": "right",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 544.59375
+          }
+        ],
+        "board": 319.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "win",
+        "width": 328,
+        "height": 570,
+        "viewport": [
+          328,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "right",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 544.59375
+          }
+        ],
+        "board": 319.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "retry",
+        "width": 328,
+        "height": 570,
+        "viewport": [
+          328,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "right",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 544.59375
+          }
+        ],
+        "board": 319.953125,
+        "title": 207.125
+      },
+      {
+        "stage": "loss",
+        "width": 328,
+        "height": 570,
+        "viewport": [
+          328,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "right",
+            "w": 146,
+            "h": 45,
+            "bottom": 496.59375
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 544.59375
+          }
+        ],
+        "board": 319.953125,
+        "title": 207.125
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31720,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  },
+  {
+    "w": 358,
+    "h": 570,
+    "embed": true,
+    "layouts": [
+      {
+        "stage": "ready",
+        "width": 358,
+        "height": 570,
+        "viewport": [
+          358,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "right",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 559
+          }
+        ],
+        "board": 348.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "play",
+        "width": 358,
+        "height": 570,
+        "viewport": [
+          358,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 161,
+            "h": 45,
+            "bottom": 513
+          },
+          {
+            "id": "right",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 559
+          }
+        ],
+        "board": 348.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "win",
+        "width": 358,
+        "height": 570,
+        "viewport": [
+          358,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "right",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 559
+          }
+        ],
+        "board": 348.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "retry",
+        "width": 358,
+        "height": 570,
+        "viewport": [
+          358,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "right",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 559
+          }
+        ],
+        "board": 348.765625,
+        "title": 207.125
+      },
+      {
+        "stage": "loss",
+        "width": 358,
+        "height": 570,
+        "viewport": [
+          358,
+          570
+        ],
+        "controls": [
+          {
+            "id": "left",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "right",
+            "w": 161,
+            "h": 45,
+            "bottom": 511
+          },
+          {
+            "id": "reset",
+            "w": 125,
+            "h": 44,
+            "bottom": 559
+          }
+        ],
+        "board": 348.765625,
+        "title": 207.125
+      }
+    ],
+    "errors": [],
+    "successfulMs": 31720,
+    "condition": "keyboard steering & retry (mobile viewport emulation)"
+  }
+]
