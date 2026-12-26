@@ -670,3 +670,4 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 試遊: https://kicchomen.github.io/game-idea-lab/games/magnet-workshop/
 - [生成画面と実試遊比較](assets/magnet-workshop/comparison.html)／[企画・PDCA](assets/magnet-workshop/design-notes.md)
 - `node --test tests/magnet-workshop.test.cjs`。ブラウザ検証は `tests/magnet-workshop-browser.cjs`、タッチと入力修正は `tests/magnet-workshop-input-browser.cjs`。物理端末・人の初見は未検証。
+- 記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_26.html （12/26 10:17 JST）。[公開台帳](assets/magnet-workshop/publication.json) · [公開ページの検証](assets/magnet-workshop/qa/public-results.json)

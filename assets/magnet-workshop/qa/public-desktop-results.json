@@ -1,0 +1,48 @@
+{
+  "w": 1100,
+  "h": 850,
+  "media": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihoN8hV7onIRjUHUterrryafWFDHr8t1E1U6KM1OgtZfZIClpHlAwO_donCjmJ4tM9bPwbKw972eJUQJJSEz7smw_zXJ9FKUGw77VodrUbHyCVamJvvJ2aZqwIorriKewdgDFkT03Jd7Wx0ilACLaTA9HZ8oczmP1ASrXiYg4nkGQlcdW50PY_Um8gUzk/s1200/cover.jpg",
+      "loaded": true,
+      "display": 810
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzuDoLqTzGG4j-u2RKxAieDyp_GYcI5oFGsFzpoQpxHtGQPwQKYFAqnI2IOxIVUoaSc4NCqqfkyZiiNOfku4q-EyIhRUuMN_18vpDORIWCJYhtHkvGNlU1EBFj9Na-HOgzt_-5Gw0jgwtiNFVAOJeMfXln9ijnyF6e_UxsU_pQuUNhpS-ASFmsJGX44Q4/s1140/design-display.jpg",
+      "loaded": true,
+      "display": 380
+    }
+  ],
+  "layout": {
+    "w": 660,
+    "h": 570,
+    "sw": 660,
+    "sh": 570,
+    "controls": [
+      {
+        "id": "left",
+        "w": 275,
+        "h": 45,
+        "bottom": 508
+      },
+      {
+        "id": "right",
+        "w": 275,
+        "h": 45,
+        "bottom": 508
+      },
+      {
+        "id": "reset",
+        "w": 125,
+        "h": 44,
+        "bottom": 556
+      }
+    ]
+  },
+  "article": "https://game-idea-lab.blogspot.com/2026/12/blog-post_26.html",
+  "url": "https://kicchomen.github.io/game-idea-lab/games/magnet-workshop/",
+  "realMouseHoldRelease": true,
+  "reset": true,
+  "errors": [],
+  "gameErrors": []
+}

@@ -1,0 +1,36 @@
+{
+  "title": "発案＆試遊｜磁石の仕分け工房：引き寄せる、離す、同じ色の箱へ",
+  "blogger_id": "1398473065694405692",
+  "published_at": "2026-12-26T10:17:07.565+09:00",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_26.html",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/magnet-workshop/",
+  "labels": [
+    "アクション",
+    "ゲームアイデア",
+    "試遊"
+  ],
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihoN8hV7onIRjUHUterrryafWFDHr8t1E1U6KM1OgtZfZIClpHlAwO_donCjmJ4tM9bPwbKw972eJUQJJSEz7smw_zXJ9FKUGw77VodrUbHyCVamJvvJ2aZqwIorriKewdgDFkT03Jd7Wx0ilACLaTA9HZ8oczmP1ASrXiYg4nkGQlcdW50PY_Um8gUzk/s72-c/cover.jpg",
+  "sha256": "e26990ef51875a7387fdb9f937cbc5facc7ffb83c5b512de759695fbbf245ff3",
+  "source_commit": "f19948ed09ea828e0bf0f7c3a33aaab136c2feca",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/51875827454",
+  "pages_artifacts_exact_hash_verified": true,
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "preview_verified": true,
+  "exact_saved_feed_body_match": true,
+  "physical_device_verified": false,
+  "cover_is_concept": true,
+  "engine_and_existing_repo_tests_passed": 1395,
+  "independent_review_fixes": [
+    "physical-key map",
+    "cancel old virtual pulses",
+    "modifier shortcuts",
+    "deadline reachable",
+    "start text moved off ball"
+  ]
+}
