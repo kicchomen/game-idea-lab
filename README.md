@@ -671,3 +671,7 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [生成画面と実試遊比較](assets/magnet-workshop/comparison.html)／[企画・PDCA](assets/magnet-workshop/design-notes.md)
 - `node --test tests/magnet-workshop.test.cjs`。ブラウザ検証は `tests/magnet-workshop-browser.cjs`、タッチと入力修正は `tests/magnet-workshop-input-browser.cjs`。物理端末・人の初見は未検証。
 - 記事: https://game-idea-lab.blogspot.com/2026/12/blog-post_26.html （12/26 10:17 JST）。[公開台帳](assets/magnet-workshop/publication.json) · [公開ページの検証](assets/magnet-workshop/qa/public-results.json)
+
+## 冬の焚き火番 / Campfire Keeper (2026-12-27)
+[試遊](https://kicchomen.github.io/game-idea-lab/games/campfire-keeper/)。
+薪（遅く上げる）、あおぐ（すぐ上げるが火の粉が増える）、風よけ（7秒間）をタップ、PCは1/2/3でも操作し、45秒内に安全な火力でぬくもり25を貯める。ゲーム値は現実の焚き火の指導ではない。実装前の[生成UIと実画面の比較](assets/campfire-keeper/comparison.html)、[企画・PDCA](assets/campfire-keeper/design-notes.md)、[ブラウザ検証](assets/campfire-keeper/qa/browser-results.json)。物理スマホ・初見人間は未検証。
