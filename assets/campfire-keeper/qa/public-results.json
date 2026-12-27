@@ -1,0 +1,158 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "layout": {
+      "width": 288,
+      "scroll": 288,
+      "bodyScroll": 320,
+      "viewport": 320
+    },
+    "imgs": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR66ka-AKzoJ1fUsl0w88qH5S5z-1B5h9zFK9iG8aYHTX7yIeFkEycKWrgK3MXsMuoY9JLnsMVQufTSS6U0PvqKEvRWcvB4VmT4jjGs09qB2LLiYlO6B1wm_IPVL-NA_lo3nsArozWRVVvB7mUyPa3-c-stWY083Geu0D-qTnilBkRssI5vA3WTxBFMYc/s1200/cover.jpg",
+        "alt": "雪のキャンプ場で燃える焚き火とテント",
+        "width": 1200,
+        "display": 288
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO5wd6Psr9vhe88KucYv-eDoRZTTyvL-xz58O9zSJ72Z3LDrFGTDJJRQ_Bn8bpU329e47t6hZtKwC4ZXoZBiWEGjX4f_al1MCGzqapA5e1c2HjdMijNk5FQxNgwjLZRV2KC2dM8oq2rLQzT8ScddA0fV8vF44m5K0sP5wljjXVMDi9S_UTJOPepP-5Q0Y/s1140/design-display.jpg",
+        "alt": "実装前に生成した冬の焚き火番の試遊画面デザイン",
+        "width": 760,
+        "display": 288
+      }
+    ],
+    "ready": {
+      "viewport": [
+        288,
+        570
+      ],
+      "scroll": [
+        288,
+        570
+      ],
+      "bottom": 449.796875,
+      "image": 960
+    },
+    "errors": [],
+    "passed": true,
+    "actions": "start, log, pause, resume, reset"
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "layout": {
+      "width": 328,
+      "scroll": 328,
+      "bodyScroll": 360,
+      "viewport": 360
+    },
+    "imgs": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR66ka-AKzoJ1fUsl0w88qH5S5z-1B5h9zFK9iG8aYHTX7yIeFkEycKWrgK3MXsMuoY9JLnsMVQufTSS6U0PvqKEvRWcvB4VmT4jjGs09qB2LLiYlO6B1wm_IPVL-NA_lo3nsArozWRVVvB7mUyPa3-c-stWY083Geu0D-qTnilBkRssI5vA3WTxBFMYc/s1200/cover.jpg",
+        "alt": "雪のキャンプ場で燃える焚き火とテント",
+        "width": 1200,
+        "display": 328
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO5wd6Psr9vhe88KucYv-eDoRZTTyvL-xz58O9zSJ72Z3LDrFGTDJJRQ_Bn8bpU329e47t6hZtKwC4ZXoZBiWEGjX4f_al1MCGzqapA5e1c2HjdMijNk5FQxNgwjLZRV2KC2dM8oq2rLQzT8ScddA0fV8vF44m5K0sP5wljjXVMDi9S_UTJOPepP-5Q0Y/s1140/design-display.jpg",
+        "alt": "実装前に生成した冬の焚き火番の試遊画面デザイン",
+        "width": 760,
+        "display": 328
+      }
+    ],
+    "ready": {
+      "viewport": [
+        328,
+        570
+      ],
+      "scroll": [
+        328,
+        570
+      ],
+      "bottom": 513.796875,
+      "image": 960
+    },
+    "errors": [],
+    "passed": true,
+    "actions": "start, log, pause, resume, reset"
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "layout": {
+      "width": 358,
+      "scroll": 358,
+      "bodyScroll": 390,
+      "viewport": 390
+    },
+    "imgs": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR66ka-AKzoJ1fUsl0w88qH5S5z-1B5h9zFK9iG8aYHTX7yIeFkEycKWrgK3MXsMuoY9JLnsMVQufTSS6U0PvqKEvRWcvB4VmT4jjGs09qB2LLiYlO6B1wm_IPVL-NA_lo3nsArozWRVVvB7mUyPa3-c-stWY083Geu0D-qTnilBkRssI5vA3WTxBFMYc/s1200/cover.jpg",
+        "alt": "雪のキャンプ場で燃える焚き火とテント",
+        "width": 1200,
+        "display": 358
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO5wd6Psr9vhe88KucYv-eDoRZTTyvL-xz58O9zSJ72Z3LDrFGTDJJRQ_Bn8bpU329e47t6hZtKwC4ZXoZBiWEGjX4f_al1MCGzqapA5e1c2HjdMijNk5FQxNgwjLZRV2KC2dM8oq2rLQzT8ScddA0fV8vF44m5K0sP5wljjXVMDi9S_UTJOPepP-5Q0Y/s1140/design-display.jpg",
+        "alt": "実装前に生成した冬の焚き火番の試遊画面デザイン",
+        "width": 760,
+        "display": 358
+      }
+    ],
+    "ready": {
+      "viewport": [
+        358,
+        570
+      ],
+      "scroll": [
+        358,
+        570
+      ],
+      "bottom": 559,
+      "image": 960
+    },
+    "errors": [],
+    "passed": true,
+    "actions": "start, log, pause, resume, reset"
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "layout": {
+      "width": 810,
+      "scroll": 810,
+      "bodyScroll": 1100,
+      "viewport": 1100
+    },
+    "imgs": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR66ka-AKzoJ1fUsl0w88qH5S5z-1B5h9zFK9iG8aYHTX7yIeFkEycKWrgK3MXsMuoY9JLnsMVQufTSS6U0PvqKEvRWcvB4VmT4jjGs09qB2LLiYlO6B1wm_IPVL-NA_lo3nsArozWRVVvB7mUyPa3-c-stWY083Geu0D-qTnilBkRssI5vA3WTxBFMYc/s1200/cover.jpg",
+        "alt": "雪のキャンプ場で燃える焚き火とテント",
+        "width": 1200,
+        "display": 810
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO5wd6Psr9vhe88KucYv-eDoRZTTyvL-xz58O9zSJ72Z3LDrFGTDJJRQ_Bn8bpU329e47t6hZtKwC4ZXoZBiWEGjX4f_al1MCGzqapA5e1c2HjdMijNk5FQxNgwjLZRV2KC2dM8oq2rLQzT8ScddA0fV8vF44m5K0sP5wljjXVMDi9S_UTJOPepP-5Q0Y/s1140/design-display.jpg",
+        "alt": "実装前に生成した冬の焚き火番の試遊画面デザイン",
+        "width": 760,
+        "display": 380
+      }
+    ],
+    "ready": {
+      "viewport": [
+        660,
+        570
+      ],
+      "scroll": [
+        660,
+        570
+      ],
+      "bottom": 559,
+      "image": 960
+    },
+    "errors": [],
+    "passed": true,
+    "actions": "start, log, pause, resume, reset"
+  }
+]

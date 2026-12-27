@@ -1,0 +1,38 @@
+{
+  "title": "発案＆試遊｜冬の焚き火番：風が吹いても、ぬくもりを守ろう",
+  "blogger_id": "4199505857747783156",
+  "published_at": "2026-12-27T10:14:59.425+09:00",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_27.html",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/campfire-keeper/",
+  "labels": [
+    "アクション",
+    "ゲームアイデア",
+    "試遊"
+  ],
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR66ka-AKzoJ1fUsl0w88qH5S5z-1B5h9zFK9iG8aYHTX7yIeFkEycKWrgK3MXsMuoY9JLnsMVQufTSS6U0PvqKEvRWcvB4VmT4jjGs09qB2LLiYlO6B1wm_IPVL-NA_lo3nsArozWRVVvB7mUyPa3-c-stWY083Geu0D-qTnilBkRssI5vA3WTxBFMYc/s72-c/cover.jpg",
+  "exact_saved_feed_body_match": true,
+  "source_commit": "196ce4a27cbe00721d504c130e8018e8f12c92cc",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52036474374",
+  "pages_artifacts_exact_hash_verified": true,
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "preview_verified": true,
+  "physical_device_verified": false,
+  "cover_is_concept": true,
+  "engine_and_existing_repo_tests_passed": 1379,
+  "independent_review_fixes": [
+    "strong wind balance",
+    "aria-disabled focus retention",
+    "change-only aria-live updates",
+    "keyboard hints",
+    "full campsite composition"
+  ],
+  "public_full_success_failure_320": true,
+  "public_other_widths": "start, log, pause, resume, reset; full success and failure in local tests",
+  "article_sha256": "38a29255db87ad5d3df5868f9943af4295dfb2aceeec1aece81ccb2fd6e3c19d"
+}
