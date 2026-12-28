@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),{chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright'),fs=require('fs'),path=require('path'),url=require('url');
 const base=process.env.GAME_URL||url.pathToFileURL(path.resolve('games/star-trapeze/index.html')).href;
 (async()=>{const b=await chromium.launch({headless:true,executablePath:process.env.CHROME_BIN||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'}),results=[];
-for(const [w,h] of (process.env.PC_ONLY?[[1100,850]]:[[320,568],[360,640],[390,700],[1100,850],[320,550],[360,550],[390,550]])){
+for(const [w,h] of (process.env.PUBLIC_CORE?[[320,568],[360,640],[390,700],[1100,850]]:process.env.PC_ONLY?[[1100,850]]:[[320,568],[360,640],[390,700],[1100,850],[320,550],[360,550],[390,550]])){
  const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:1,hasTouch:w<500,isMobile:w<500}),errors=[];
  p.on('pageerror',e=>errors.push(e.message));p.on('requestfailed',r=>errors.push(r.url()+':'+r.failure().errorText));
  const t0=new Date('2026-12-28T00:00:00Z');await p.clock.install({time:t0});await p.clock.pauseAt(new Date(t0.getTime()+10000));await p.goto(base);await p.locator('#reset').evaluate(e=>e.click());

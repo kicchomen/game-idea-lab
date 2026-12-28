@@ -1,0 +1,31 @@
+{
+  "title": "発案＆試遊｜星降る空中ブランコ：タイミングを見て次のバーへ",
+  "blogger_id": "4039012289262240169",
+  "published_at": "2026-12-28T11:48:24.115+09:00",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/blog-post_28.html",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/star-trapeze/",
+  "labels": [
+    "アクション",
+    "ゲームアイデア",
+    "試遊"
+  ],
+  "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXfcOYvALsu_yrZXLBukVuDfwdreqz5sCzKlt2ISHaOJdT7V3YMqqjlS5KMBfAJTGPsn-4TkfYPvDe1Duuz08eecVmVXWGz0jF2kNxZTfP_XY9z1pw8b1P7hkx73kOuxGxCRrH-NFT2HgC-gOuPjeMWm-pjRMYS6MxJGuaKWZkzH0x23QBnDl-c_EsQZY/s72-c/cover.jpg",
+  "source_commit": "2eb5d1c0135f81eeac39dc9beaf8e23412a865dd",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52211646287",
+  "pages_artifacts_exact_hash_verified": true,
+  "preview_verified": true,
+  "physical_device_verified": false,
+  "article_sha256": "576e7754fbd74e9caf9e305816966a02848c0e7b6563923770a9fa6bcb976b2b",
+  "exact_saved_feed_body_match": true,
+  "local_browser_qa": "qa/local-results.json",
+  "public_browser_qa": "qa/public-results.json",
+  "embed_browser_qa": "qa/embed-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "cover_is_concept": true,
+  "qa_visual_comparison": "comparison.html"
+}

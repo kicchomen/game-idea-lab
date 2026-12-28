@@ -1,0 +1,26 @@
+[
+  {
+    "w": 320,
+    "frameWidth": 304,
+    "frameHeight": 570,
+    "passed": true
+  },
+  {
+    "w": 360,
+    "frameWidth": 344,
+    "frameHeight": 570,
+    "passed": true
+  },
+  {
+    "w": 390,
+    "frameWidth": 374,
+    "frameHeight": 570,
+    "passed": true
+  },
+  {
+    "w": 1100,
+    "frameWidth": 1084,
+    "frameHeight": 570,
+    "passed": true
+  }
+]
