@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>星降る空中ブランコ</title><link rel="stylesheet" href="style.css?v=20261228a"></head>
+<body><main id="app" aria-label="星降る空中ブランコ" data-mode="hold">
+<header class="mast"><span class="top-flourish" aria-hidden="true">✦ ◇ ✦</span><h1>星降る空中ブランコ</h1><div class="flourish" aria-hidden="true">— ◇ —</div></header>
+<section class="stats" aria-label="ゲームの状況"><div><span class="stat-star" aria-hidden="true">★</span> STAR <strong id="stars">0/3</strong></div><div>LIFE <strong id="lives" aria-label="残り3回">♥♥♥</strong></div><div>STAGE <strong id="stage">1</strong></div></section>
+<section class="stage" id="stage-area" aria-label="空中ブランコの舞台">
+<svg id="scene" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<radialGradient id="rim"><stop offset="0" stop-color="#fff4ab"/><stop offset=".5" stop-color="#ffcf59"/><stop offset="1" stop-color="#aa641c"/></radialGradient>
+<linearGradient id="gold"><stop stop-color="#fff1ae"/><stop offset=".42" stop-color="#f2bb50"/><stop offset="1" stop-color="#98611e"/></linearGradient>
+<radialGradient id="skin"><stop stop-color="#fff5d0"/><stop offset="1" stop-color="#e8ab66"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="star-symbol"><path d="M0,-14 3.8,-4.8 13.3,-4.3 6.3,2.3 8.2,12 -0,6.6 -8.2,12 -6.3,2.3 -13.3,-4.3 -3.8,-4.8Z" fill="#ffcf57" stroke="#fff2ac" stroke-width="1.2"/><path d="M0 -12L0 5 7.5 10 5.3 2 12 -3.4 3 -3.8Z" fill="#ee9625" opacity=".7"/></g>
+<g id="trapeze"><line class="rope" x1="-6" y1="0" x2="-22" y2="130"/><line class="rope" x1="6" y1="0" x2="22" y2="130"/><line class="rope-twist" x1="-6" y1="0" x2="-22" y2="130"/><line class="rope-twist" x1="6" y1="0" x2="22" y2="130"/><rect x="-25" y="125.8" width="50" height="8.5" rx="4.25" fill="url(#gold)" stroke="#8f5a27" stroke-width="1.4"/><circle cx="-22" cy="130" r="3.2" fill="#fff0a5"/><circle cx="22" cy="130" r="3.2" fill="#fff0a5"/></g>
+<g id="acrobat">
+<path d="M-4 22Q-28 18 -35 25Q-28 24 -22 31L-9 33" fill="#e9ae3a" stroke="#fce08c" stroke-width="1"/>
+<path d="M-5 14L-12 4L-16 0M5 14L12 4L16 0" fill="none" stroke="#f8c98b" stroke-linecap="round" stroke-width="5"/>
+<circle cx="-16" cy="0" r="3" fill="#ffe6b8"/><circle cx="16" cy="0" r="3" fill="#ffe6b8"/>
+<path d="M-8 15Q-11 29 -9 36L6 36Q11 30 8 15Z" fill="#b77222" stroke="#ffe59a" stroke-width="1.5"/><path d="M-9 35 L-10 49 -21 61 M2 36L2 49 -11 65" stroke="#ffe3ab" stroke-width="5.7" fill="none" stroke-linecap="round"/><path d="M-21 61l-5 4m15 0-4 4" stroke="#e6b148" stroke-width="6" stroke-linecap="round"/>
+<circle cx="0" cy="13" r="8.1" fill="url(#skin)"/><path d="M-8 13Q-12 2 -2 3L3 0 5 6Q10 7 8 13L5 12 3 8Q0 13 -8 13" fill="#8d5229" stroke="#523014" stroke-width=".7"/><circle cx="3.7" cy="14" r="1" fill="#321e28"/>
+<use href="#star-symbol" transform="translate(0 26) scale(.36)"/>
+</g>
+</defs>
+<image href="scene.jpg" x="0" y="0" width="400" height="400" preserveAspectRatio="xMidYMid slice"/>
+<path id="flight-arc" d="" fill="none" stroke="#fddb74" stroke-width="2.4" stroke-dasharray="3 5" stroke-linecap="round"/>
+<g id="sky-stars"><use id="star0" href="#star-symbol" x="155" y="137" filter="url(#glow)"/><use id="star1" href="#star-symbol" x="200" y="115" filter="url(#glow)"/><use id="star2" href="#star-symbol" x="245" y="137" filter="url(#glow)"/></g>
+<g id="ring" transform="translate(330 190)"><ellipse rx="32" ry="23" fill="#2bbbc7" fill-opacity=".08" stroke="#61e7ff" stroke-width="2.7" filter="url(#glow)"/></g>
+<use id="left-rig" href="#trapeze"/><use id="right-rig" href="#trapeze"/>
+<circle cx="46" cy="55" r="9" fill="url(#rim)" stroke="#ffdf8a" stroke-width="1.2"/><circle cx="354" cy="55" r="9" fill="url(#rim)" stroke="#ffdf8a" stroke-width="1.2"/>
+<g id="player"><use href="#acrobat"/></g>
+</svg>
+<div class="result" id="result" hidden><span id="result-icon" aria-hidden="true">★</span><strong id="result-title"></strong><button id="continue">次のチャレンジ</button></div></section>
+<p id="status" role="status" aria-live="polite">タイミングを見てジャンプ！</p>
+<section class="controls" aria-label="操作"><button id="jump" class="gold" type="button">ジャンプ<small>SPACE</small></button><button id="catch" class="teal" type="button" aria-disabled="true">キャッチ<small>C / ENTER</small></button></section>
+<footer><button id="reset" type="button">もう一度</button><small>ジャンプ → 光る輪でキャッチ</small></footer>
+</main><script src="engine.js?v=20261228a"></script><script src="app.js?v=20261228a"></script></body></html>

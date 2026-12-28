@@ -1,0 +1,44 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "stageHeight": 355.609375,
+    "passed": true
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "stageHeight": 421.40625,
+    "passed": true
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "stageHeight": 472.953125,
+    "passed": true
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "stageHeight": 554.96875,
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 550,
+    "stageHeight": 363.609375,
+    "passed": true
+  },
+  {
+    "w": 360,
+    "h": 550,
+    "stageHeight": 361.53125,
+    "passed": true
+  },
+  {
+    "w": 390,
+    "h": 550,
+    "stageHeight": 357.234375,
+    "passed": true
+  }
+]
