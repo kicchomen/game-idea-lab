@@ -27,5 +27,20 @@
     1100
   ],
   "cover_is_concept": true,
-  "qa_visual_comparison": "comparison.html"
+  "qa_visual_comparison": "comparison.html",
+  "engine_and_existing_repo_tests_passed": 1384,
+  "article_public_browser_qa": "qa/article-public-results.json",
+  "article_public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "article_public_browser_verified": true,
+  "public_full_success_failure_widths": [
+    320,
+    360,
+    390,
+    1100
+  ]
 }

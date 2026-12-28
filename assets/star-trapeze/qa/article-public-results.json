@@ -1,0 +1,42 @@
+[
+  {
+    "w": 320,
+    "frameWidth": 288,
+    "frameHeight": 570,
+    "title": "発案＆試遊｜星降る空中ブランコ：タイミングを見て次のバーへ",
+    "cover": 1100,
+    "design": 506,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "w": 360,
+    "frameWidth": 328,
+    "frameHeight": 570,
+    "title": "発案＆試遊｜星降る空中ブランコ：タイミングを見て次のバーへ",
+    "cover": 1100,
+    "design": 506,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "w": 390,
+    "frameWidth": 358,
+    "frameHeight": 570,
+    "title": "発案＆試遊｜星降る空中ブランコ：タイミングを見て次のバーへ",
+    "cover": 1100,
+    "design": 506,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "w": 1100,
+    "frameWidth": 660,
+    "frameHeight": 570,
+    "title": "発案＆試遊｜星降る空中ブランコ：タイミングを見て次のバーへ",
+    "cover": 1100,
+    "design": 506,
+    "errors": [],
+    "passed": true
+  }
+]
