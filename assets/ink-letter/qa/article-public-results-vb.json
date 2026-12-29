@@ -1,0 +1,118 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "iframe": {
+      "w": 288,
+      "h": 550,
+      "scrollWidth": 288,
+      "scrollHeight": 550,
+      "costBottom": 518.46875,
+      "buttonBottom": 523,
+      "buttonHeight": 44,
+      "stylesheet": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/style.css?v=20261229b"
+    },
+    "bodyImages": [
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivGMapidC6jyurbUTusC9rErASEjCu3tMaoeM2aT5AjdCh1oHTRpnd31LYDXosikCLLYcxgamqVV6pTN3XsxSzQ1Bmgd8sbpl1e10k6Btk63tUix7qy3OFx2j3F_NH6PxyKqbfgC9mzikG3mAP2OOxcyf4vnbOeQgBP2fdiPPO-yEFoHWpGACAHVW7VZk/s1600/cover.jpg"
+      },
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf2I4MgaM2T_wyWIz4K_KPlK9S1flRnKa7W9_5eE58cBdfg5BU_V0LSupbAEfA8G4yrua4WZkUC6Vyo62DCDL_OjURm679zq1UdSw7dtmTnjcn55ARV8rYe6ob6kPOue6veq_-TfoCvTROVCCc7pFEHmKMygA1b6vzo7ivWWPkwkX3Fg7lbUl2SN92xe4/s1600/design-display.jpg"
+      }
+    ],
+    "outer": {
+      "sw": 320,
+      "w": 320
+    },
+    "errors": []
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "iframe": {
+      "w": 328,
+      "h": 550,
+      "scrollWidth": 328,
+      "scrollHeight": 550,
+      "costBottom": 518.46875,
+      "buttonBottom": 523,
+      "buttonHeight": 44,
+      "stylesheet": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/style.css?v=20261229b"
+    },
+    "bodyImages": [
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivGMapidC6jyurbUTusC9rErASEjCu3tMaoeM2aT5AjdCh1oHTRpnd31LYDXosikCLLYcxgamqVV6pTN3XsxSzQ1Bmgd8sbpl1e10k6Btk63tUix7qy3OFx2j3F_NH6PxyKqbfgC9mzikG3mAP2OOxcyf4vnbOeQgBP2fdiPPO-yEFoHWpGACAHVW7VZk/s1600/cover.jpg"
+      },
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf2I4MgaM2T_wyWIz4K_KPlK9S1flRnKa7W9_5eE58cBdfg5BU_V0LSupbAEfA8G4yrua4WZkUC6Vyo62DCDL_OjURm679zq1UdSw7dtmTnjcn55ARV8rYe6ob6kPOue6veq_-TfoCvTROVCCc7pFEHmKMygA1b6vzo7ivWWPkwkX3Fg7lbUl2SN92xe4/s1600/design-display.jpg"
+      }
+    ],
+    "outer": {
+      "sw": 360,
+      "w": 360
+    },
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "iframe": {
+      "w": 358,
+      "h": 550,
+      "scrollWidth": 358,
+      "scrollHeight": 550,
+      "costBottom": 519.078125,
+      "buttonBottom": 523,
+      "buttonHeight": 44,
+      "stylesheet": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/style.css?v=20261229b"
+    },
+    "bodyImages": [
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivGMapidC6jyurbUTusC9rErASEjCu3tMaoeM2aT5AjdCh1oHTRpnd31LYDXosikCLLYcxgamqVV6pTN3XsxSzQ1Bmgd8sbpl1e10k6Btk63tUix7qy3OFx2j3F_NH6PxyKqbfgC9mzikG3mAP2OOxcyf4vnbOeQgBP2fdiPPO-yEFoHWpGACAHVW7VZk/s1600/cover.jpg"
+      },
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf2I4MgaM2T_wyWIz4K_KPlK9S1flRnKa7W9_5eE58cBdfg5BU_V0LSupbAEfA8G4yrua4WZkUC6Vyo62DCDL_OjURm679zq1UdSw7dtmTnjcn55ARV8rYe6ob6kPOue6veq_-TfoCvTROVCCc7pFEHmKMygA1b6vzo7ivWWPkwkX3Fg7lbUl2SN92xe4/s1600/design-display.jpg"
+      }
+    ],
+    "outer": {
+      "sw": 390,
+      "w": 390
+    },
+    "errors": []
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "iframe": {
+      "w": 660,
+      "h": 550,
+      "scrollWidth": 660,
+      "scrollHeight": 550,
+      "costBottom": 508.796875,
+      "buttonBottom": 523,
+      "buttonHeight": 44,
+      "stylesheet": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/style.css?v=20261229b"
+    },
+    "bodyImages": [
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivGMapidC6jyurbUTusC9rErASEjCu3tMaoeM2aT5AjdCh1oHTRpnd31LYDXosikCLLYcxgamqVV6pTN3XsxSzQ1Bmgd8sbpl1e10k6Btk63tUix7qy3OFx2j3F_NH6PxyKqbfgC9mzikG3mAP2OOxcyf4vnbOeQgBP2fdiPPO-yEFoHWpGACAHVW7VZk/s1600/cover.jpg"
+      },
+      {
+        "loaded": true,
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf2I4MgaM2T_wyWIz4K_KPlK9S1flRnKa7W9_5eE58cBdfg5BU_V0LSupbAEfA8G4yrua4WZkUC6Vyo62DCDL_OjURm679zq1UdSw7dtmTnjcn55ARV8rYe6ob6kPOue6veq_-TfoCvTROVCCc7pFEHmKMygA1b6vzo7ivWWPkwkX3Fg7lbUl2SN92xe4/s1600/design-display.jpg"
+      }
+    ],
+    "outer": {
+      "sw": 1100,
+      "w": 1100
+    },
+    "errors": []
+  }
+]

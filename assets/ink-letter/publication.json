@@ -1,20 +1,21 @@
 {
   "title": "発案＆試遊｜冬の手紙、インクの書き手：45秒で3通の手紙を完成",
   "play_url": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/",
-  "source_commit": "91a82ccb5dcfdf57f515cd43655cfbca8146982c",
-  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52423141399",
+  "source_commit": "326db3cd619b790164a6e7e28a8daf8eaf29f723",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52424144823",
   "pages_workflow_passed": true,
   "pages_artifacts_exact_hash_verified": true,
   "hashes": {
-    "games/ink-letter/index.html": "aa14b00f3d8a8a823811f790531ccb28de97d117d671a8ba812e4fedb20f1293",
-    "games/ink-letter/style.css": "872aea98ffb9199628d5705b5398ee6e37ce77e3766c654a59115197fd892e4d",
+    "games/ink-letter/index.html": "d1890ba22c11d33333c8b4176c7b4328f06d35b8b9aceebb8d77feae5c6026a2",
+    "games/ink-letter/style.css": "b7426d659fb21bedf2682135e9e370d3f38ee2e4d0bac2f86facc4035c0e5f3c",
     "games/ink-letter/engine.js": "386b87d972b6fbd7bb944d5cdb353d6f1dddf386160de5ddb187d66db317f56c",
     "games/ink-letter/app.js": "439c3f3fcb1c95943b22ff463ce3578eb7b0b46e3ca2ec6cda07f4142eb9a48c",
     "assets/ink-letter/cover.jpg": "7c0100fb3f9dbe4a100a55ff5d8dbd20164f44757118c757a606420a026892c7",
-    "assets/ink-letter/design-display.jpg": "d23862f4530218843e1dbb6570ffcf27965e40135993c31aef5c133f54ad77cf"
+    "assets/ink-letter/design-display.jpg": "d23862f4530218843e1dbb6570ffcf27965e40135993c31aef5c133f54ad77cf",
+    "index.html": "5f2f2236a8267c8de65c7ae2770f087cef0545a33d8c2eefbb8bbc8f948f2aeb"
   },
   "engine_and_existing_repo_tests_passed": 1391,
-  "public_browser_qa": "qa/public-results.json",
+  "public_browser_qa": "qa/public-results-vb.json",
   "public_browser_widths": [
     320,
     360,
@@ -24,7 +25,11 @@
   "public_embed_widths": [
     288,
     328,
-    358
+    358,
+    273,
+    313,
+    343,
+    660
   ],
   "physical_device_verified": false,
   "public_full_success_failure_widths": [
@@ -36,7 +41,11 @@
   "public_embed_success_failure_widths": [
     288,
     328,
-    358
+    358,
+    273,
+    313,
+    343,
+    660
   ],
   "qa_visual_comparison": "comparison.html",
   "cover_is_concept": true,
@@ -56,15 +65,28 @@
   "article_public_browser_widths": [
     320,
     360,
-    390
+    390,
+    1100
   ],
   "article_public_browser_embed_widths": [
-    273,
-    313,
-    343
+    288,
+    328,
+    358,
+    660
   ],
   "article_public_browser_verified": true,
   "blogger_pc_embed_partial_play_reset_verified": true,
   "blogger_exact_iframe_qa": "qa/blogger-iframe-width-results.json",
-  "preview_verified": true
+  "preview_verified": true,
+  "initial_source_commit": "91a82ccb5dcfdf57f515cd43655cfbca8146982c",
+  "initial_pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52423141399",
+  "public_visual_hashes": "qa/public-visual-hashes-vb.json",
+  "local_browser_qa": "qa/local-results-vb.json",
+  "article_public_browser_qa": "qa/article-public-results-vb.json",
+  "article_preview_embed_widths": [
+    273,
+    313,
+    343
+  ],
+  "refill_label_fix": "PC幅のみ注記を同一行へ。660×550のボタン高さ44px、文字下508.796875px、枠下523px。全11条件で文字は枠内。ゲーム処理・ブログ本文は不変。"
 }

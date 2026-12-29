@@ -1,0 +1,244 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "embed": false,
+    "drawing": [
+      275.609375,
+      315.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 497,
+      "buttonBottom": 541,
+      "costTop": 525.390625,
+      "costBottom": 536.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 360,
+    "h": 640,
+    "embed": false,
+    "drawing": [
+      315.109375,
+      360.421875
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 561.328125,
+      "buttonBottom": 611.328125,
+      "costTop": 590.171875,
+      "costBottom": 601.578125,
+      "buttonHeight": 50
+    }
+  },
+  {
+    "w": 390,
+    "h": 700,
+    "embed": false,
+    "drawing": [
+      360.484375,
+      412.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 620.375,
+      "buttonBottom": 670.375,
+      "costTop": 650.515625,
+      "costBottom": 662.859375,
+      "buttonHeight": 50
+    }
+  },
+  {
+    "w": 1100,
+    "h": 850,
+    "embed": false,
+    "drawing": [
+      436.3125,
+      498.9375
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 758.8125,
+      "buttonBottom": 808.8125,
+      "costTop": 775.265625,
+      "costBottom": 794.265625,
+      "buttonHeight": 50
+    }
+  },
+  {
+    "w": 288,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259.859375,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.390625,
+      "costBottom": 518.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 328,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259.859375,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.390625,
+      "costBottom": 518.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 358,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      258.109375,
+      295.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.734375,
+      "costBottom": 519.078125,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 273,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.390625,
+      "costBottom": 518.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 313,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259.859375,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.390625,
+      "costBottom": 518.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 343,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      258.984375,
+      296.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 507.390625,
+      "costBottom": 518.46875,
+      "buttonHeight": 44
+    }
+  },
+  {
+    "w": 660,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      236.234375,
+      270.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    },
+    "refillGeometry": {
+      "buttonTop": 479,
+      "buttonBottom": 523,
+      "costTop": 493.796875,
+      "costBottom": 508.796875,
+      "buttonHeight": 44
+    }
+  }
+]

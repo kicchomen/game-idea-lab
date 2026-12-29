@@ -1,0 +1,68 @@
+[
+  {
+    "file": "1100x850-play.png",
+    "local_sha256": "812b45037ff20243629d261e3330447504767ec4a97e641996ebbdba6f7c509b",
+    "public_sha256": "812b45037ff20243629d261e3330447504767ec4a97e641996ebbdba6f7c509b",
+    "identical": true
+  },
+  {
+    "file": "320x568-play.png",
+    "local_sha256": "343dc703548db2a090f102026f6b6b3c5a9db542dcfbf498d79e3bc8bca57e31",
+    "public_sha256": "343dc703548db2a090f102026f6b6b3c5a9db542dcfbf498d79e3bc8bca57e31",
+    "identical": true
+  },
+  {
+    "file": "360x640-play.png",
+    "local_sha256": "5d18acbbbd7b0e97b14d0b7695becb9cebf95dc26d6348b576f819fe4a404d58",
+    "public_sha256": "5d18acbbbd7b0e97b14d0b7695becb9cebf95dc26d6348b576f819fe4a404d58",
+    "identical": true
+  },
+  {
+    "file": "390x700-play.png",
+    "local_sha256": "5b85825dd968888220cbb2ee9d6f4cd492c54b90fe97f2c7faa2e926e5c5c7b7",
+    "public_sha256": "5b85825dd968888220cbb2ee9d6f4cd492c54b90fe97f2c7faa2e926e5c5c7b7",
+    "identical": true
+  },
+  {
+    "file": "embed-273x550-play.png",
+    "local_sha256": "c8f5c2f23944049a0ff16a4490853cd9f080444e72235548a31eaa60d1dd01eb",
+    "public_sha256": "c8f5c2f23944049a0ff16a4490853cd9f080444e72235548a31eaa60d1dd01eb",
+    "identical": true
+  },
+  {
+    "file": "embed-288x550-play.png",
+    "local_sha256": "547af34bfdecf69839591b775567397e5ad7d11a218dae0001943d74a85b5ba9",
+    "public_sha256": "547af34bfdecf69839591b775567397e5ad7d11a218dae0001943d74a85b5ba9",
+    "identical": true
+  },
+  {
+    "file": "embed-313x550-play.png",
+    "local_sha256": "d42a23b81466ad7b58aed8287ec8fc5815206e2f7836a5da1ac0986c2272568d",
+    "public_sha256": "d42a23b81466ad7b58aed8287ec8fc5815206e2f7836a5da1ac0986c2272568d",
+    "identical": true
+  },
+  {
+    "file": "embed-328x550-play.png",
+    "local_sha256": "4fbbc9a39c90c9dc4efbec32471edc356f087dad5a5fa89c9ddf010b2747d11a",
+    "public_sha256": "4fbbc9a39c90c9dc4efbec32471edc356f087dad5a5fa89c9ddf010b2747d11a",
+    "identical": true
+  },
+  {
+    "file": "embed-343x550-play.png",
+    "local_sha256": "22de0307eeef393a69ff8c5a17a94359543071edbb627492a7a1cbb30d20caa7",
+    "public_sha256": "22de0307eeef393a69ff8c5a17a94359543071edbb627492a7a1cbb30d20caa7",
+    "identical": true
+  },
+  {
+    "file": "embed-358x550-play.png",
+    "local_sha256": "4a4595aee160170a1fb48e9aa11d3a9e7158f7fde1681bbb4b5283c8ed73b691",
+    "public_sha256": "4a4595aee160170a1fb48e9aa11d3a9e7158f7fde1681bbb4b5283c8ed73b691",
+    "identical": true
+  },
+  {
+    "file": "embed-660x550-play.png",
+    "local_sha256": "88c42205a02e3848b7bd6b418d438b0fa73d392aa103ae8e952194e7784421b4",
+    "public_sha256": "88c42205a02e3848b7bd6b418d438b0fa73d392aa103ae8e952194e7784421b4",
+    "identical": true
+  }
+]
