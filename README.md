@@ -675,3 +675,11 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 ## 冬の焚き火番 / Campfire Keeper (2026-12-27)
 [試遊](https://kicchomen.github.io/game-idea-lab/games/campfire-keeper/)。
 薪（遅く上げる）、あおぐ（すぐ上げるが火の粉が増える）、風よけ（7秒間）をタップ、PCは1/2/3でも操作し、45秒内に安全な火力でぬくもり25を貯める。ゲーム値は現実の焚き火の指導ではない。実装前の[生成UIと実画面の比較](assets/campfire-keeper/comparison.html)、[企画・PDCA](assets/campfire-keeper/design-notes.md)、[ブラウザ検証](assets/campfire-keeper/qa/browser-results.json)。物理スマホ・初見人間は未検証。
+
+## 冬の手紙、インクの書き手 / Ink Letter（2026-12-29）
+
+冬の手紙に万年筆で線を残す45秒の試遊。金色の始点から曲線のチェックポイントを順に通過して終点へ。外れた線はにじみ、インクも多く消費する。補充は残り時間3秒を消費。3通を仕上げると成功、時間切れ/にじみ100で失敗、いつでも再挑戦。文字自体の上手さを採点しない。スマホのドラッグ、PCのマウス/矢印キー。無音、依存なし・記録保存なし。
+
+生成UIと実装の比較、初案・独立レビュー・修正・実ブラウザ検証は `assets/ink-letter/design-notes.md` と `comparison.html` を参照。320×568、360×640、390×700、1100×850、埋込288/328/358×550を実際に操作し成功・失敗・再挑戦、スクロールなしを確認。ゲーム内操作領域は埋込最小258×295 CSS px。物理端末未実施。全Nodeテスト1391/1391合格。Blogger公開は別管理。
+
+試遊: https://kicchomen.github.io/game-idea-lab/games/ink-letter/?v=20261229a
