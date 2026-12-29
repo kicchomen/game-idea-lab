@@ -1,0 +1,44 @@
+{
+  "title": "冬の手紙、インクの書き手",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/ink-letter/",
+  "source_commit": "91a82ccb5dcfdf57f515cd43655cfbca8146982c",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52423141399",
+  "pages_workflow_passed": true,
+  "pages_artifacts_exact_hash_verified": true,
+  "hashes": {
+    "games/ink-letter/index.html": "aa14b00f3d8a8a823811f790531ccb28de97d117d671a8ba812e4fedb20f1293",
+    "games/ink-letter/style.css": "872aea98ffb9199628d5705b5398ee6e37ce77e3766c654a59115197fd892e4d",
+    "games/ink-letter/engine.js": "386b87d972b6fbd7bb944d5cdb353d6f1dddf386160de5ddb187d66db317f56c",
+    "games/ink-letter/app.js": "439c3f3fcb1c95943b22ff463ce3578eb7b0b46e3ca2ec6cda07f4142eb9a48c",
+    "assets/ink-letter/cover.jpg": "7c0100fb3f9dbe4a100a55ff5d8dbd20164f44757118c757a606420a026892c7",
+    "assets/ink-letter/design-display.jpg": "d23862f4530218843e1dbb6570ffcf27965e40135993c31aef5c133f54ad77cf"
+  },
+  "engine_and_existing_repo_tests_passed": 1391,
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "public_embed_widths": [
+    288,
+    328,
+    358
+  ],
+  "physical_device_verified": false,
+  "public_full_success_failure_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "public_embed_success_failure_widths": [
+    288,
+    328,
+    358
+  ],
+  "qa_visual_comparison": "comparison.html",
+  "cover_is_concept": true,
+  "blogger_status": "root_preparing_not_yet_verified"
+}

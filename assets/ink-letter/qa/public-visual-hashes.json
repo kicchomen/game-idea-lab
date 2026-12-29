@@ -1,0 +1,44 @@
+[
+  {
+    "file": "1100x850-play.png",
+    "local_sha256": "edebb4bb54bc6dc11724be9e0daef6b029122653d7f1d4511a996645b41a25e9",
+    "public_sha256": "edebb4bb54bc6dc11724be9e0daef6b029122653d7f1d4511a996645b41a25e9",
+    "identical": true
+  },
+  {
+    "file": "320x568-play.png",
+    "local_sha256": "343dc703548db2a090f102026f6b6b3c5a9db542dcfbf498d79e3bc8bca57e31",
+    "public_sha256": "343dc703548db2a090f102026f6b6b3c5a9db542dcfbf498d79e3bc8bca57e31",
+    "identical": true
+  },
+  {
+    "file": "360x640-play.png",
+    "local_sha256": "5d18acbbbd7b0e97b14d0b7695becb9cebf95dc26d6348b576f819fe4a404d58",
+    "public_sha256": "5d18acbbbd7b0e97b14d0b7695becb9cebf95dc26d6348b576f819fe4a404d58",
+    "identical": true
+  },
+  {
+    "file": "390x700-play.png",
+    "local_sha256": "5b85825dd968888220cbb2ee9d6f4cd492c54b90fe97f2c7faa2e926e5c5c7b7",
+    "public_sha256": "5b85825dd968888220cbb2ee9d6f4cd492c54b90fe97f2c7faa2e926e5c5c7b7",
+    "identical": true
+  },
+  {
+    "file": "embed-288x550-play.png",
+    "local_sha256": "547af34bfdecf69839591b775567397e5ad7d11a218dae0001943d74a85b5ba9",
+    "public_sha256": "547af34bfdecf69839591b775567397e5ad7d11a218dae0001943d74a85b5ba9",
+    "identical": true
+  },
+  {
+    "file": "embed-328x550-play.png",
+    "local_sha256": "4fbbc9a39c90c9dc4efbec32471edc356f087dad5a5fa89c9ddf010b2747d11a",
+    "public_sha256": "4fbbc9a39c90c9dc4efbec32471edc356f087dad5a5fa89c9ddf010b2747d11a",
+    "identical": true
+  },
+  {
+    "file": "embed-358x550-play.png",
+    "local_sha256": "4a4595aee160170a1fb48e9aa11d3a9e7158f7fde1681bbb4b5283c8ed73b691",
+    "public_sha256": "4a4595aee160170a1fb48e9aa11d3a9e7158f7fde1681bbb4b5283c8ed73b691",
+    "identical": true
+  }
+]
