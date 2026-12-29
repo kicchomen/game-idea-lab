@@ -1,0 +1,47 @@
+[
+  {
+    "w": 273,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    }
+  },
+  {
+    "w": 313,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      259.859375,
+      297.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    }
+  },
+  {
+    "w": 343,
+    "h": 550,
+    "embed": true,
+    "drawing": [
+      258.984375,
+      296.28125
+    ],
+    "passed": true,
+    "errors": [],
+    "scrolling": {
+      "pageY": 0,
+      "touch": "none"
+    }
+  }
+]

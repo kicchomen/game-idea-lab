@@ -13,3 +13,6 @@ header{display:flex;align-items:center;text-align:center;justify-content:space-b
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 #stain{font-size:12px;color:#f7e6ca;font-variant-numeric:tabular-nums}#stain.danger{color:#ffd1b7}
+/* Short desktop iframe: keep refill cost inside the button without compressing the drawing sheet. */
+@media(min-width:600px){.controls button small{display:inline;margin:0 0 0 .4em;font-size:.8em;line-height:inherit}}
+@media(min-width:600px) and (max-height:600px){.controls button{font-size:16px;line-height:1.15;padding:4px 6px}}
