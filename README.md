@@ -692,3 +692,4 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a)
 - [生成デザインと実プレイの比較](assets/gondola-cargo/comparison.html) · [企画・PDCA](assets/gondola-cargo/design-notes.md)
 - 独立レビュー565状態網羅・全Nodeテスト1426/1426合格。物理端末・人間初見は未検証。
+- 記事: https://game-idea-lab.blogspot.com/2026/12/3.html （12/30 11:32 JST）・[公開台帳](assets/gondola-cargo/publication.json)・[公開ゲーム操作検証](assets/gondola-cargo/qa/public-results.json)・[記事のPC/スマホ動作確認](assets/gondola-cargo/qa/article-public-results.json)

@@ -1,0 +1,266 @@
+[
+  {
+    "width": 320,
+    "body": {
+      "width": 288,
+      "scrollWidth": 288,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 288
+        },
+        {
+          "native": 600,
+          "width": 288
+        }
+      ],
+      "frame": [
+        {
+          "width": 288,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a"
+        }
+      ]
+    },
+    "game": {
+      "w": 288,
+      "h": 550,
+      "sw": 288,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 118
+        },
+        {
+          "h": 44,
+          "w": 118
+        },
+        {
+          "h": 44,
+          "w": 76.6875
+        },
+        {
+          "h": 44,
+          "w": 118
+        },
+        {
+          "h": 44,
+          "w": 118
+        },
+        {
+          "h": 44,
+          "w": 76.6875
+        },
+        {
+          "h": 44,
+          "w": 125.125
+        },
+        {
+          "h": 44,
+          "w": 110.734375
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "body": {
+      "width": 328,
+      "scrollWidth": 328,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 328
+        },
+        {
+          "native": 600,
+          "width": 328
+        }
+      ],
+      "frame": [
+        {
+          "width": 328,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a"
+        }
+      ]
+    },
+    "game": {
+      "w": 328,
+      "h": 550,
+      "sw": 328,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 138
+        },
+        {
+          "h": 44,
+          "w": 138
+        },
+        {
+          "h": 44,
+          "w": 89.6875
+        },
+        {
+          "h": 44,
+          "w": 138
+        },
+        {
+          "h": 44,
+          "w": 138
+        },
+        {
+          "h": 44,
+          "w": 89.6875
+        },
+        {
+          "h": 44,
+          "w": 144.4375
+        },
+        {
+          "h": 44,
+          "w": 127.828125
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "body": {
+      "width": 358,
+      "scrollWidth": 358,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 358
+        },
+        {
+          "native": 600,
+          "width": 358
+        }
+      ],
+      "frame": [
+        {
+          "width": 358,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a"
+        }
+      ]
+    },
+    "game": {
+      "w": 358,
+      "h": 550,
+      "sw": 358,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 153
+        },
+        {
+          "h": 44,
+          "w": 153
+        },
+        {
+          "h": 44,
+          "w": 99.4375
+        },
+        {
+          "h": 44,
+          "w": 153
+        },
+        {
+          "h": 44,
+          "w": 153
+        },
+        {
+          "h": 44,
+          "w": 99.4375
+        },
+        {
+          "h": 44,
+          "w": 158.921875
+        },
+        {
+          "h": 44,
+          "w": 140.640625
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 1100,
+    "body": {
+      "width": 810,
+      "scrollWidth": 810,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 810
+        },
+        {
+          "native": 600,
+          "width": 380
+        }
+      ],
+      "frame": [
+        {
+          "width": 660,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a"
+        }
+      ]
+    },
+    "game": {
+      "w": 660,
+      "h": 550,
+      "sw": 660,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 44,
+          "w": 184
+        },
+        {
+          "h": 44,
+          "w": 184
+        },
+        {
+          "h": 44,
+          "w": 119.59375
+        },
+        {
+          "h": 44,
+          "w": 184
+        },
+        {
+          "h": 44,
+          "w": 184
+        },
+        {
+          "h": 44,
+          "w": 119.59375
+        },
+        {
+          "h": 44,
+          "w": 168.171875
+        },
+        {
+          "h": 44,
+          "w": 148.8125
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  }
+]

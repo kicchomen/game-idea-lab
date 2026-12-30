@@ -1,0 +1,70 @@
+{
+  "title": "発案＆試遊｜雪山のゴンドラ荷合わせ：左右の重さをそろえて3便で運ぼう",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a",
+  "labels": [
+    "ゲームアイデア",
+    "パズル",
+    "試遊"
+  ],
+  "status": "published",
+  "blogger_id": "4955849334088276297",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/3.html",
+  "published_at": "2026-12-30T11:32:27.136+09:00",
+  "article_sha256": "c761a4247cd1d01b8973f409c941c96f5cd43047a4987ac44e9ce24428fd2ba3",
+  "source_commit": "6dd8c232ebd636e5b63c7d949e88c53beb64123a",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52663183777",
+  "pages_workflow_passed": true,
+  "pages_artifacts_exact_hash_verified": true,
+  "hashes": {
+    "games/gondola-cargo/index.html": "44c9271ae4fc6a996fe83093c4301e248bf2b8e9f44b2904e0461bf565535822",
+    "games/gondola-cargo/style.css": "48c9f98434650a20d48a35a024c2462096ad2b384bdfe42c4757983415728a1f",
+    "games/gondola-cargo/engine.js": "42e379b1973a9637705eef776b53f60eb62a395c1f248caadff2aabf07c6f367",
+    "games/gondola-cargo/app.js": "19fdb8cb51c6f4b81c827c3a6bb7134059959aa4bc5a316f4d50b5014f23b55e",
+    "assets/gondola-cargo/cover.jpg": "eff99309d9eb626f2790fe288d6625e175a8332b18e4947fe4b5182e814890a9",
+    "assets/gondola-cargo/design-display.jpg": "08e52a38b99d617d7f68957f9314f5da2316668de49f229f609bc96df192bfbd",
+    "assets/gondola-cargo/ui-reference.png": "47463a2d978c8709312323b6f88f9867943c88e3708baa19a20a9f2820603f65"
+  },
+  "engine_and_existing_repo_tests_passed": 1426,
+  "independent_review_states": 565,
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "public_embed_widths": [
+    288,
+    328,
+    358,
+    273,
+    313,
+    343,
+    660
+  ],
+  "public_browser_conditions_passed": 12,
+  "physical_device_verified": false,
+  "first_time_human_test_verified": false,
+  "qa_visual_comparison": "comparison.html",
+  "cover_is_concept": true,
+  "blogger_status": "published",
+  "cover_cdn": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGxfk1ec_WRVvUx0Eh7S7qa0g_BzycLGwSoaII1GGAc38eowOxFX8Xt8sz8_1Jhyb6kPn28PKpkL2WgeRAzqSslT77LTO_v8hMKffk8_6SA7giLM7UWuFyjcbql5-08YNZVck4e5gNchspRkq4CfgmyAlmZu9iGreb5EDas-K45nL1kp4r-voLNfny0KY/s1600/cover.jpg",
+  "design_cdn": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhXNQcrzZMOOYkM0kKxvU44ho32x_Biu5u3ruhDGr1TQXjyZOfpvd-Qvz2cBsNGTIgpKLDIw2NC487DgGy8VKV8INfUiswH2v3CvpgNmhdqiXufvSS3A0VuKlpgwK0QfRaF-NKOgb6kOsYaumWYFvniRN35WFPveBnyj9KRPUwsEwzcFVIBsbF6Q9P9xs/s1600/design-display.jpg",
+  "public_atom_body_verified": true,
+  "article_public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "article_public_browser_embed_widths": [
+    288,
+    328,
+    358,
+    660
+  ],
+  "article_public_browser_verified": true,
+  "article_public_browser_qa": "qa/article-public-results.json",
+  "blogger_pc_and_phone_embed_partial_play_reset_verified": true,
+  "preview_verified": true
+}
