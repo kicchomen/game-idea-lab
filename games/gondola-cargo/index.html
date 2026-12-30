@@ -1,0 +1,36 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111e30"><title>雪山のゴンドラ荷合わせ</title><link rel="stylesheet" href="style.css?v=20261230a"></head>
+<body><main id="app" data-mode="ready">
+<header><span aria-hidden="true" class="snow">❄</span><h1>雪山のゴンドラ荷合わせ</h1><span aria-hidden="true" class="snow">❄</span></header>
+<div class="stats" aria-label="ゲーム状況"><span>◷ 残り<b id="time">45</b>秒</span><span>▣ 輸送<b id="trips">0</b>/3</span><span>⚖ 差<b id="difference">0</b></span></div>
+<section class="landscape" aria-label="雪山のロープウェイ"><svg viewBox="0 0 320 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="雪山の木の駅と赤・青のゴンドラが行き交う様子">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4993bc"/><stop offset="1" stop-color="#d3e7ef"/></linearGradient>
+  <linearGradient id="snowhill" x2="0.8" y2="1"><stop stop-color="#fffdf2"/><stop offset="1" stop-color="#d5e7eb"/></linearGradient>
+  <g id="pine"><path d="M0 -27L-10 -11H-6L-14 1H-8L-18 14H18L8 1H14L6 -11H10Z" fill="#31586d"/><path d="M0 -27L-10 -11L0 -15L8 -13ZM-6 -9L-14 1L-5 -2L5 2L12 0ZM-8 3L-18 14L-4 9L9 14L16 11Z" fill="#f5f7ee"/><rect x="-2" y="14" width="4" height="4" fill="#564935"/></g>
+  <g id="station"><path d="M-8 28L39 1L80 28Z" fill="#c78c55" stroke="#674b34" stroke-width="2"/><path d="M-12 26L39 -4L84 25L80 29L39 5L-7 33Z" fill="#fdf7e5" stroke="#7a6956" stroke-width="1"/><path d="M0 30L39 10L72 30V64H0Z" fill="#c79260" stroke="#735034" stroke-width="1.6"/>
+  <path d="M5 38H67M5 44H67M5 51H67M5 58H67" stroke="#956943" stroke-width="1"/><rect x="30" y="36" width="16" height="28" fill="#7f634d" stroke="#5e4939"/><rect x="8" y="39" width="13" height="14" fill="#e6b66b" stroke="#624d40"/><rect x="51" y="39" width="13" height="14" fill="#e6b66b" stroke="#624d40"/><path d="M0 65H76L80 70H-4Z" fill="#9a744c"/><path d="M33 70L31 77H48L46 70Z" fill="#795d42"/></g>
+  <g id="car"><path d="M0 -19V-11Q0 -6 5 -6V0" fill="none" stroke="#344954" stroke-width="2.2"/><rect x="-8" y="-21" width="16" height="3" rx="1.5" fill="#37535d"/><path d="M-15 1Q-16 3-16 11L-14 20Q-11 25 0 25Q13 25 15 20L16 9Q16 1 11 0Z" stroke="#294455" stroke-width="1.4" fill="currentColor"/><path d="M-11 3H-1V12H-13ZM2 3H11L13 12H2Z" fill="#9bc1ca" stroke="#355361" stroke-width="1"/><path d="M-11 5L-4 3L-9 11M3 5L9 3L4 11" fill="none" stroke="#e8f3eb" stroke-width="1.4"/><path d="M0 0V24M-15 16H15" stroke="#3d4b54" stroke-width="1.2"/><path d="M-12 20H12" stroke="#f3e9d6" stroke-opacity=".65"/></g>
+ </defs>
+ <rect width="320" height="230" fill="url(#sky)"/>
+ <path d="M0 94L35 59L53 70L84 44L143 108L164 91L205 123L242 64L284 84L320 58V230H0Z" fill="#95bed0"/>
+ <path d="M0 94L35 59L53 70L84 44L143 108L110 87L92 76L81 55L67 72L53 85L38 72L18 94ZM164 91L205 123L187 112L159 108L151 106ZM242 64L284 84L320 58V83L285 101L260 88Z" fill="#f8fbf8"/>
+ <path d="M0 122Q57 109 128 145Q200 161 320 43V230H0Z" fill="#759bab"/>
+ <g opacity=".93"><use href="#pine" transform="translate(12 119) scale(.55)"/><use href="#pine" transform="translate(31 111) scale(.47)"/><use href="#pine" transform="translate(48 122) scale(.65)"/><use href="#pine" transform="translate(75 126) scale(.52)"/><use href="#pine" transform="translate(102 139) scale(.56)"/><use href="#pine" transform="translate(130 152) scale(.48)"/><use href="#pine" transform="translate(152 147) scale(.43)"/><use href="#pine" transform="translate(309 79) scale(.65)"/></g>
+ <path d="M0 193Q33 157 88 163Q144 165 188 115Q248 40 320 53V230H0Z" fill="url(#snowhill)"/>
+ <path d="M10 206Q72 174 119 194T228 139Q277 94 320 80V230H0Z" fill="#f5f8f3"/>
+ <path d="M110 220Q176 148 229 119Q267 96 316 96" fill="none" stroke="#c6dce7" stroke-width="8" stroke-linecap="round"/>
+ <path d="M118 208L160 176M210 168L245 141M270 108L301 100" stroke="#d8e4e7" stroke-width="6" stroke-linecap="round"/>
+ <g><use href="#pine" transform="translate(7 159) scale(.85)"/><use href="#pine" transform="translate(25 154) scale(.63)"/><use href="#pine" transform="translate(56 127) scale(.62)"/><use href="#pine" transform="translate(87 157) scale(.42)"/><use href="#pine" transform="translate(249 208) scale(1.05)"/><use href="#pine" transform="translate(278 189) scale(1.38)"/><use href="#pine" transform="translate(304 203) scale(1.22)"/></g>
+ <!-- two linked ropes, exactly one moving cabin per rope -->
+ <path d="M58 157L266 43M63 169L271 55" stroke="#31434c" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+ <use id="lower-station" href="#station" transform="translate(12 154) scale(.9)"/><use id="upper-station" href="#station" transform="translate(240 27) scale(.8)"/>
+ <g id="red" style="color:#c7554f"><use href="#car"/></g><g id="blue" style="color:#3c99a5"><use href="#car"/></g>
+ <text x="46" y="224" text-anchor="middle" fill="#173047" font-size="10" font-weight="700">山麓駅</text><text x="286" y="101" text-anchor="middle" fill="#173047" font-size="10" font-weight="700">山頂駅</text>
+</svg><div id="status" role="status" aria-live="polite">最初の荷物を選ぼう</div></section>
+<section class="stations" aria-label="両駅の荷物">
+ <div class="station"><h2>山麓 <b id="weight0">0</b>/4</h2><div class="wait" id="wait0">未輸送11</div><button class="cargo" data-side="0" data-i="0" aria-label="山麓の荷物1"><span class="box" aria-hidden="true">▧</span><span>重さ2</span></button><button class="cargo" data-side="0" data-i="1" aria-label="山麓の荷物2"><span class="bag" aria-hidden="true">♟</span><span>重さ3</span></button><button class="undo" data-undo="0">戻す</button></div>
+ <div class="station"><h2>山頂 <b id="weight1">0</b>/4</h2><div class="wait" id="wait1">未輸送11</div><button class="cargo" data-side="1" data-i="0" aria-label="山頂の荷物1"><span class="box" aria-hidden="true">▧</span><span>重さ1</span></button><button class="cargo" data-side="1" data-i="1" aria-label="山頂の荷物2"><span class="bag" aria-hidden="true">♟</span><span>重さ3</span></button><button class="undo" data-undo="1">戻す</button></div>
+</section>
+<div class="controls"><button id="dispatch">出発</button><button id="restart">再挑戦</button></div>
+<footer>先頭2個から各駅2〜4、差1以下。45秒で3便・全荷物！</footer>
+</main><script src="engine.js?v=20261230a"></script><script src="app.js?v=20261230a"></script></body></html>

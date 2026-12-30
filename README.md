@@ -685,3 +685,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 試遊: https://kicchomen.github.io/game-idea-lab/games/ink-letter/?v=20261229a
 
 記事: https://game-idea-lab.blogspot.com/2026/12/453.html
+
+## 雪山のゴンドラ荷合わせ / Gondola Cargo（2026-12-30）
+
+山麓・山頂で先頭2個から荷物を選び、片側2〜4、差1以内で出発。45秒以内・3便で各駅の全11重量を運ぶ。スマホはタップ、PCは1〜4で選択・Dで出発・Rで再挑戦。ゲーム用の数値であり実際のロープウェイ運転の指導ではない。無音、依存なし。
+- [試遊](https://kicchomen.github.io/game-idea-lab/games/gondola-cargo/?v=20261230a)
+- [生成デザインと実プレイの比較](assets/gondola-cargo/comparison.html) · [企画・PDCA](assets/gondola-cargo/design-notes.md)
+- 独立レビュー565状態網羅・全Nodeテスト1426/1426合格。物理端末・人間初見は未検証。
