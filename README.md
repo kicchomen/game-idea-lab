@@ -693,3 +693,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [生成デザインと実プレイの比較](assets/gondola-cargo/comparison.html) · [企画・PDCA](assets/gondola-cargo/design-notes.md)
 - 独立レビュー565状態網羅・全Nodeテスト1426/1426合格。物理端末・人間初見は未検証。
 - 記事: https://game-idea-lab.blogspot.com/2026/12/3.html （12/30 11:32 JST）・[公開台帳](assets/gondola-cargo/publication.json)・[公開ゲーム操作検証](assets/gondola-cargo/qa/public-results.json)・[記事のPC/スマホ動作確認](assets/gondola-cargo/qa/article-public-results.json)
+
+## 年越し写真館 / New Year Photo（2026-12-31）
+
+家族6人を2行×3席に並べ替え、3枚の記念写真を撮る。2人を選択すると位置を交換、希望を満たすごとにチェックが変わる。交換上限は4・4・5回。隣接は上下左右、中央は前後どちらでも可。全希望が成立してから撮影。再挑戦は1枚目から。スマホはタップ、PCはクリック、数字1〜6でも選択、Rで最初から。
+- [試遊](https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a)
+- [生成画面・実装比較](assets/newyear-photo/comparison.html) · [企画と検証](assets/newyear-photo/design-notes.md)
+- 独立レビュー10,782到達状態、最短交換2/3/4、全720配置×3題の正解数16/8/4。ブラウザPC・スマホ相当・埋め込みで成功/失敗/再挑戦を検査。物理端末と初見の人間は未検証。無音、外部依存なし。
