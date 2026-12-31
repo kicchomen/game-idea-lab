@@ -700,3 +700,5 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a)
 - [生成画面・実装比較](assets/newyear-photo/comparison.html) · [企画と検証](assets/newyear-photo/design-notes.md)
 - 独立レビュー10,782到達状態、最短交換2/3/4、全720配置×3題の正解数16/8/4。ブラウザPC・スマホ相当・埋め込みで成功/失敗/再挑戦を検査。物理端末と初見の人間は未検証。無音、外部依存なし。
+
+- [公開記事](https://game-idea-lab.blogspot.com/2026/12/6.html)（12/31 10:16 JST） · [公開台帳](assets/newyear-photo/publication.json) · [公開記事のPC/スマホ動作検証](assets/newyear-photo/qa/article-public-results.json)

@@ -1,0 +1,278 @@
+[
+  {
+    "width": 320,
+    "body": {
+      "width": 288,
+      "scrollWidth": 288,
+      "imgs": [
+        {
+          "native": 1279,
+          "width": 288
+        },
+        {
+          "native": 600,
+          "width": 288
+        }
+      ],
+      "frame": [
+        {
+          "width": 288,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+      ]
+    },
+    "game": {
+      "w": 288,
+      "h": 550,
+      "sw": 288,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 122.5,
+          "w": 70.828125
+        },
+        {
+          "h": 122.5,
+          "w": 70.828125
+        },
+        {
+          "h": 122.5,
+          "w": 70.84375
+        },
+        {
+          "h": 122.5,
+          "w": 70.828125
+        },
+        {
+          "h": 122.5,
+          "w": 70.828125
+        },
+        {
+          "h": 122.5,
+          "w": 70.84375
+        },
+        {
+          "h": 44,
+          "w": 162.5
+        },
+        {
+          "h": 44,
+          "w": 98.484375
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "body": {
+      "width": 328,
+      "scrollWidth": 328,
+      "imgs": [
+        {
+          "native": 1279,
+          "width": 328
+        },
+        {
+          "native": 600,
+          "width": 328
+        }
+      ],
+      "frame": [
+        {
+          "width": 328,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+      ]
+    },
+    "game": {
+      "w": 328,
+      "h": 550,
+      "sw": 328,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 118.125,
+          "w": 80.125
+        },
+        {
+          "h": 44,
+          "w": 183.671875
+        },
+        {
+          "h": 44,
+          "w": 111.3125
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "body": {
+      "width": 358,
+      "scrollWidth": 358,
+      "imgs": [
+        {
+          "native": 1279,
+          "width": 358
+        },
+        {
+          "native": 600,
+          "width": 358
+        }
+      ],
+      "frame": [
+        {
+          "width": 358,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+      ]
+    },
+    "game": {
+      "w": 358,
+      "h": 550,
+      "sw": 358,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 118.125,
+          "w": 88.3125
+        },
+        {
+          "h": 118.125,
+          "w": 88.328125
+        },
+        {
+          "h": 118.125,
+          "w": 88.3125
+        },
+        {
+          "h": 118.125,
+          "w": 88.3125
+        },
+        {
+          "h": 118.125,
+          "w": 88.328125
+        },
+        {
+          "h": 118.125,
+          "w": 88.3125
+        },
+        {
+          "h": 44,
+          "w": 202.34375
+        },
+        {
+          "h": 44,
+          "w": 122.640625
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  },
+  {
+    "width": 1100,
+    "body": {
+      "width": 810,
+      "scrollWidth": 810,
+      "imgs": [
+        {
+          "native": 1279,
+          "width": 810
+        },
+        {
+          "native": 600,
+          "width": 380
+        }
+      ],
+      "frame": [
+        {
+          "width": 660,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a"
+      ]
+    },
+    "game": {
+      "w": 660,
+      "h": 550,
+      "sw": 660,
+      "sh": 550,
+      "buttons": [
+        {
+          "h": 110.625,
+          "w": 112.921875
+        },
+        {
+          "h": 110.625,
+          "w": 112.921875
+        },
+        {
+          "h": 110.625,
+          "w": 112.9375
+        },
+        {
+          "h": 110.625,
+          "w": 112.921875
+        },
+        {
+          "h": 110.625,
+          "w": 112.921875
+        },
+        {
+          "h": 110.625,
+          "w": 112.9375
+        },
+        {
+          "h": 44,
+          "w": 258.390625
+        },
+        {
+          "h": 44,
+          "w": 156.609375
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "errors": []
+  }
+]

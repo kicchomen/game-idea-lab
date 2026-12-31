@@ -1,0 +1,65 @@
+{
+  "title": "発案＆試遊｜年越し写真館：家族6人の希望をそろえて記念撮影",
+  "play_url": "https://kicchomen.github.io/game-idea-lab/games/newyear-photo/?v=20261231a",
+  "labels": [
+    "ゲームアイデア",
+    "パズル",
+    "試遊"
+  ],
+  "status": "published",
+  "blogger_id": "3231571985691091382",
+  "public_url": "https://game-idea-lab.blogspot.com/2026/12/6.html",
+  "published_at": "2026-12-31T10:16:18.185+09:00",
+  "article_sha256": "882ed7731bd49d67beeec17b2834b0ca01326f165f396cbe09cb8729960e19f1",
+  "source_commit": "8860c6f2c62af2f75a53493ab14a244c2aa14a32",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/52876920647",
+  "pages_workflow_passed": true,
+  "pages_artifacts_exact_hash_verified": true,
+  "hashes": {
+    "games/newyear-photo/index.html": "c2f3ffa14e5ca0ebe095853537f3c5d353c917e886d562e70afbb24a189f82a4",
+    "games/newyear-photo/style.css": "cb4649642c4fc2f8688d6b9df8388ac2d78eee9a20be73b3a1b000a7d62f5303",
+    "games/newyear-photo/engine.js": "75dac56edfb248df9c5dd165247ed0a4c575e72aef2832807128af9e061a5000",
+    "games/newyear-photo/app.js": "56813563df0c8ecb62d0f482adcb8bfa02af3d990ef0cefcbc8e486f6af23678",
+    "assets/newyear-photo/cover.jpg": "47db2298d2b2755b8f5c5ffd485a86fd9cbe2f74ed2d572156fe2fd0883c3c6f",
+    "assets/newyear-photo/design-display.jpg": "b1ea737d6286664a0780b588df52e56fc611584c46db0c1eb99efe2e37502084",
+    "assets/newyear-photo/ui-reference.png": "63abb9a884671eab25f18b13dfd9cb1ca2fc92d5d27f12a207ba75e0b1005950"
+  },
+  "engine_and_existing_repo_tests_passed": 1432,
+  "independent_review_states": 10782,
+  "public_browser_qa": "qa/public-results.json",
+  "public_browser_widths": [
+    320,
+    360,
+    390,
+    1100,
+    273,
+    313,
+    343,
+    660
+  ],
+  "public_browser_conditions_passed": 8,
+  "physical_device_verified": false,
+  "first_time_human_test_verified": false,
+  "qa_visual_comparison": "comparison.html",
+  "cover_is_concept": true,
+  "blogger_status": "published",
+  "cover_cdn": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWHu17iM-fl4Bht01bsIKz-Fk2pGNF0DfuYqNQoYxSWlKsU-fU_RS6pOjC3d-cppXEFOMFLYIX2d3KulTTnECLTPw9B6v0WOiyjVD8vG3bYx0bMIQG4kM_Bl1_X7K2bFShWF6KmiMuI6CxWrkYEYHphV8Ps9gRxXIEqKZIxgraCOu3seSFEgTfMZPpLjc/s1600/cover.jpg",
+  "design_cdn": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmN-dxU_7TMWj1LPbLJbh8_KqcvDHLzISBSerxHSnIVFh_n_HdCvPO6E-v2z6Slw1SybHD8jAT2tpyAwLFcrvJksXwNnOBrtJqRUH25v3ujL5eTlqS8fB_e_dTuHUpBBaPn779uNQGjO6lAvCfuDTQKlNInyrWPLPgyygM8nwYvNK59NFo661IEHowGoQ/s1600/design-display.jpg",
+  "public_atom_body_verified": true,
+  "article_public_browser_widths": [
+    320,
+    360,
+    390,
+    1100
+  ],
+  "article_public_browser_embed_widths": [
+    288,
+    328,
+    358,
+    660
+  ],
+  "article_public_browser_verified": true,
+  "article_public_browser_qa": "qa/article-public-results.json",
+  "blogger_pc_and_phone_embed_partial_play_reset_verified": true,
+  "preview_verified": true
+}
