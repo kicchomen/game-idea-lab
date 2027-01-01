@@ -702,3 +702,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 独立レビュー10,782到達状態、最短交換2/3/4、全720配置×3題の正解数16/8/4。ブラウザPC・スマホ相当・埋め込みで成功/失敗/再挑戦を検査。物理端末と初見の人間は未検証。無音、外部依存なし。
 
 - [公開記事](https://game-idea-lab.blogspot.com/2026/12/6.html)（12/31 10:16 JST） · [公開台帳](assets/newyear-photo/publication.json) · [公開記事のPC/スマホ動作検証](assets/newyear-photo/qa/article-public-results.json)
+
+## 新春こまの庭 / New Year Spinning Top（2027-01-01）
+
+慣性のあるこまを4方向で操り、補充兼ブレーキを使って石・縁を避け、25秒以内に金の鈴3つを集めよう。回転切れ・時間切れは失敗。残り時間と回転で得点。スマホ・PC保持ボタン、PC矢印／WASD／スペース、Rで再挑戦。無音、外部依存なし。
+- [試遊](https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a)
+- [生成UIと実画面の比較](assets/spinning-top/comparison.html) · [企画・PDCA](assets/spinning-top/design-notes.md)
+- 独立エンジン検証200ランダム試行・346,203ステップ、全Nodeテスト1439/1439、最終実Chrome 8条件で勝利・失敗・再挑戦・保持・スクロールなし。物理端末と人間初見は未検証。

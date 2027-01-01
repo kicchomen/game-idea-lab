@@ -1,0 +1,6 @@
+c635105c18ecf515effe05bac66fa1c8bceebb3db100b14fd9a87302349be43c  games/spinning-top/index.html
+c4b626e1eb2eac9cb534c5ca25c4c312f45e270ce53d609c2eddeb3a6de8fc53  games/spinning-top/style.css
+3ff107118b45b4f9baa74797786d064fb060413164101682bbcb7128cac772c9  games/spinning-top/engine.js
+9509c6adcf8e4d79a512cff9126cb0852731be55d89e439610838e7bb8519884  games/spinning-top/app.js
+ca7b7fea0747ce3a627a0f990cd95285add79ddc8556bfa66a9c16a238e89418  games/spinning-top/header.jpg
+2cb6b0d36cd0271b1c1dcbe55dbe440868ec147b8646ad9ceda83cc3f472286e  games/spinning-top/paper.jpg

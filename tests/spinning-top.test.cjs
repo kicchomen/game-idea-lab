@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),g=require('../games/spinning-top/engine.js');
+function hold(s,keys,t){for(let i=0;i<Math.round(t*120);i++)g.step(s,keys)}
+const route=[[{up:true},1.5],[{charge:true},1.5],[{left:true},1.25],[{charge:true},.5],[{down:true},1.15],[{charge:true},.7],[{right:true},1.95],[{charge:true},.5],[{down:true},1.4]];
+test('ready does not consume time',()=>{const s=g.create();hold(s,{},10);assert.equal(s.time,25);assert.equal(s.mode,'ready')});
+test('winning route single direction and brake, collects 3 distinct bells',()=>{let s=g.create();for(const [k,t] of route)hold(s,k,t);assert.equal(s.mode,'won');assert.equal(s.count,3);assert.deepEqual(s.got,[true,true,true]);assert.ok(s.time>0&&s.energy>0);const frozen=JSON.stringify(s);hold(s,{up:true},1);assert.equal(JSON.stringify(s),frozen)});
+test('energy spent moving, charge increases and brakes',()=>{let s=g.create();hold(s,{right:true},1);let e=s.energy,v=Math.abs(s.vx);hold(s,{charge:true},.5);assert.ok(s.energy>e&&Math.abs(s.vx)<v/10);hold(s,{charge:true},4);assert.equal(s.energy,100)});
+test('edge loses energy and bounces without escaping',()=>{let s=g.create();s.x=375;s.vx=110;s.mode='playing';hold(s,{right:true},.1);assert.ok(s.x<=400-g.R&&s.energy<49&&s.hit>0)});
+test('stone contact repels, subtracts energy once per cooldown',()=>{let s=g.create();s.x=272;s.y=101;s.vx=110;s.mode='playing';hold(s,{right:true},.15);assert.ok(Math.hypot(s.x-322,s.y-101)>=g.R+24);assert.ok(s.energy<49&&s.energy>45);assert.ok(s.hit>0)});
+test('energy depletion and timeout separately fail; replay fresh',()=>{let s=g.create();hold(s,{right:true},.3);hold(s,{},20);assert.equal(s.mode,'lost');assert.equal(s.energy,0);let t=g.create();hold(t,{charge:true},25.1);assert.equal(t.mode,'lost');assert.equal(t.time,0);assert.equal(g.create().mode,'ready');assert.equal(g.create().count,0)});
+test('diagonal speed bounded; opposite keys cancel; invalid step rejected',()=>{let s=g.create();hold(s,{left:true,right:true},1);assert.equal(s.mode,'ready');hold(s,{right:true,down:true},.5);assert.ok(Math.hypot(s.vx,s.vy)<=170);assert.throws(()=>g.step(s,{},.1))});
