@@ -1,0 +1,42 @@
+{
+  "PC": {
+    "article_width": 666,
+    "article_scroll_width": 666,
+    "embed_width": 660,
+    "embed_height": 550,
+    "game_scrollW": 660,
+    "game_scrollH": 550,
+    "image_natural_widths": [
+      1280,
+      600
+    ],
+    "image_display_widths": [
+      666,
+      380
+    ],
+    "buttons44px": true
+  },
+  "phone": {
+    "article_width": 365,
+    "article_scroll_width": 365,
+    "embed_width": 365,
+    "embed_height": 550,
+    "game_scrollW": 365,
+    "game_scrollH": 550,
+    "image_natural_widths": [
+      1280,
+      600
+    ],
+    "image_display_widths": [
+      365,
+      365
+    ],
+    "buttons44px": true
+  },
+  "title_and_three_labels_verified": true,
+  "both_CDN_images_loaded": true,
+  "play_link_verified": true,
+  "protected_preview_clickTrap_observed": true,
+  "preview_operation_not_possible": true,
+  "separate_fixture_and_public_article_real_input_verified": true
+}

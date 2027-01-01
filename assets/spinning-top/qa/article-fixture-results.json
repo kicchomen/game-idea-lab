@@ -1,0 +1,550 @@
+[
+  {
+    "width": 320,
+    "meta": {
+      "title": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogTitle": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+    },
+    "body": {
+      "width": 288,
+      "scrollWidth": 288,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 288,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+        },
+        {
+          "native": 600,
+          "width": 288,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEaZ_1omJ1s3t8VKIJtW4UTowQW6AmXsOePlL7wM7fx7swSpBrGh35kgFdgl5IA_HPwtHPp1iadHAIW5XWxmsxYupbhWoADmf5uK0XtE3oNNRN7J9QJsmRzucKQ2zVz08bz66uKsypCBK0RC2yN6yV6_YQOk9aEZj-2yaeMNm6rmcav6gBoGoCaQwr5M/s1600/design-display.jpg"
+        }
+      ],
+      "frame": [
+        {
+          "width": 288,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+      ]
+    },
+    "game": {
+      "width": 288,
+      "height": 550,
+      "sw": 288,
+      "sh": 550,
+      "top": 0,
+      "bottom": 550,
+      "items": [
+        {
+          "t": 32.421875,
+          "b": 110.421875,
+          "l": 0,
+          "r": 288,
+          "h": 78,
+          "w": 288,
+          "button": false
+        },
+        {
+          "t": 114.421875,
+          "b": 143.3125,
+          "l": 7,
+          "r": 281,
+          "h": 28.890625,
+          "w": 274,
+          "button": false
+        },
+        {
+          "t": 147.3125,
+          "b": 371.984375,
+          "l": 31.65625,
+          "r": 256.328125,
+          "h": 224.671875,
+          "w": 224.671875,
+          "button": false
+        },
+        {
+          "t": 375.984375,
+          "b": 406.578125,
+          "l": 48,
+          "r": 240,
+          "h": 30.59375,
+          "w": 192,
+          "button": false
+        },
+        {
+          "t": 410.578125,
+          "b": 454.578125,
+          "l": 7,
+          "r": 54.625,
+          "h": 44,
+          "w": 47.625,
+          "button": true
+        },
+        {
+          "t": 410.578125,
+          "b": 454.578125,
+          "l": 57.625,
+          "r": 105.265625,
+          "h": 44,
+          "w": 47.640625,
+          "button": true
+        },
+        {
+          "t": 410.578125,
+          "b": 454.578125,
+          "l": 108.265625,
+          "r": 155.90625,
+          "h": 44,
+          "w": 47.640625,
+          "button": true
+        },
+        {
+          "t": 410.578125,
+          "b": 454.578125,
+          "l": 158.90625,
+          "r": 206.53125,
+          "h": 44,
+          "w": 47.625,
+          "button": true
+        },
+        {
+          "t": 410.578125,
+          "b": 454.578125,
+          "l": 209.53125,
+          "r": 281,
+          "h": 44,
+          "w": 71.46875,
+          "button": true
+        },
+        {
+          "t": 458.578125,
+          "b": 502.578125,
+          "l": 68.65625,
+          "r": 219.34375,
+          "h": 44,
+          "w": 150.6875,
+          "button": true
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "input": "CDP touch",
+    "errors": []
+  },
+  {
+    "width": 360,
+    "meta": {
+      "title": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogTitle": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+    },
+    "body": {
+      "width": 328,
+      "scrollWidth": 328,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 328,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+        },
+        {
+          "native": 600,
+          "width": 328,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEaZ_1omJ1s3t8VKIJtW4UTowQW6AmXsOePlL7wM7fx7swSpBrGh35kgFdgl5IA_HPwtHPp1iadHAIW5XWxmsxYupbhWoADmf5uK0XtE3oNNRN7J9QJsmRzucKQ2zVz08bz66uKsypCBK0RC2yN6yV6_YQOk9aEZj-2yaeMNm6rmcav6gBoGoCaQwr5M/s1600/design-display.jpg"
+        }
+      ],
+      "frame": [
+        {
+          "width": 328,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+      ]
+    },
+    "game": {
+      "width": 328,
+      "height": 550,
+      "sw": 328,
+      "sh": 550,
+      "top": 0,
+      "bottom": 550,
+      "items": [
+        {
+          "t": 19.28125,
+          "b": 97.28125,
+          "l": 0,
+          "r": 328,
+          "h": 78,
+          "w": 328,
+          "button": false
+        },
+        {
+          "t": 101.28125,
+          "b": 131.65625,
+          "l": 21.125,
+          "r": 306.875,
+          "h": 30.375,
+          "w": 285.75,
+          "button": false
+        },
+        {
+          "t": 135.65625,
+          "b": 384.921875,
+          "l": 39.359375,
+          "r": 288.625,
+          "h": 249.265625,
+          "w": 249.265625,
+          "button": false
+        },
+        {
+          "t": 388.921875,
+          "b": 419.703125,
+          "l": 66.953125,
+          "r": 261.046875,
+          "h": 30.78125,
+          "w": 194.09375,
+          "button": false
+        },
+        {
+          "t": 423.703125,
+          "b": 467.703125,
+          "l": 12,
+          "r": 64.359375,
+          "h": 44,
+          "w": 52.359375,
+          "button": true
+        },
+        {
+          "t": 423.703125,
+          "b": 467.703125,
+          "l": 68.359375,
+          "r": 120.71875,
+          "h": 44,
+          "w": 52.359375,
+          "button": true
+        },
+        {
+          "t": 423.703125,
+          "b": 467.703125,
+          "l": 124.71875,
+          "r": 177.078125,
+          "h": 44,
+          "w": 52.359375,
+          "button": true
+        },
+        {
+          "t": 423.703125,
+          "b": 467.703125,
+          "l": 181.078125,
+          "r": 233.453125,
+          "h": 44,
+          "w": 52.375,
+          "button": true
+        },
+        {
+          "t": 423.703125,
+          "b": 467.703125,
+          "l": 237.453125,
+          "r": 316,
+          "h": 44,
+          "w": 78.546875,
+          "button": true
+        },
+        {
+          "t": 471.703125,
+          "b": 515.703125,
+          "l": 80.40625,
+          "r": 247.59375,
+          "h": 44,
+          "w": 167.1875,
+          "button": true
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "input": "CDP touch",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "meta": {
+      "title": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogTitle": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+    },
+    "body": {
+      "width": 358,
+      "scrollWidth": 358,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 358,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+        },
+        {
+          "native": 600,
+          "width": 358,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEaZ_1omJ1s3t8VKIJtW4UTowQW6AmXsOePlL7wM7fx7swSpBrGh35kgFdgl5IA_HPwtHPp1iadHAIW5XWxmsxYupbhWoADmf5uK0XtE3oNNRN7J9QJsmRzucKQ2zVz08bz66uKsypCBK0RC2yN6yV6_YQOk9aEZj-2yaeMNm6rmcav6gBoGoCaQwr5M/s1600/design-display.jpg"
+        }
+      ],
+      "frame": [
+        {
+          "width": 358,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+      ]
+    },
+    "game": {
+      "width": 358,
+      "height": 550,
+      "sw": 358,
+      "sh": 550,
+      "top": 0,
+      "bottom": 550,
+      "items": [
+        {
+          "t": 5.34375,
+          "b": 83.34375,
+          "l": 0,
+          "r": 358,
+          "h": 78,
+          "w": 358,
+          "button": false
+        },
+        {
+          "t": 87.34375,
+          "b": 119.5625,
+          "l": 22.015625,
+          "r": 335.96875,
+          "h": 32.21875,
+          "w": 313.953125,
+          "button": false
+        },
+        {
+          "t": 123.5625,
+          "b": 397.4375,
+          "l": 42.0625,
+          "r": 315.9375,
+          "h": 273.875,
+          "w": 273.875,
+          "button": false
+        },
+        {
+          "t": 401.4375,
+          "b": 433.65625,
+          "l": 73.078125,
+          "r": 284.921875,
+          "h": 32.21875,
+          "w": 211.84375,
+          "button": false
+        },
+        {
+          "t": 437.65625,
+          "b": 481.65625,
+          "l": 12,
+          "r": 69.8125,
+          "h": 44,
+          "w": 57.8125,
+          "button": true
+        },
+        {
+          "t": 437.65625,
+          "b": 481.65625,
+          "l": 73.8125,
+          "r": 131.625,
+          "h": 44,
+          "w": 57.8125,
+          "button": true
+        },
+        {
+          "t": 437.65625,
+          "b": 481.65625,
+          "l": 135.625,
+          "r": 193.453125,
+          "h": 44,
+          "w": 57.828125,
+          "button": true
+        },
+        {
+          "t": 437.65625,
+          "b": 481.65625,
+          "l": 197.453125,
+          "r": 255.265625,
+          "h": 44,
+          "w": 57.8125,
+          "button": true
+        },
+        {
+          "t": 437.65625,
+          "b": 481.65625,
+          "l": 259.265625,
+          "r": 345.984375,
+          "h": 44,
+          "w": 86.71875,
+          "button": true
+        },
+        {
+          "t": 485.65625,
+          "b": 529.65625,
+          "l": 87.15625,
+          "r": 270.84375,
+          "h": 44,
+          "w": 183.6875,
+          "button": true
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "input": "CDP touch",
+    "errors": []
+  },
+  {
+    "width": 1100,
+    "meta": {
+      "title": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogTitle": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
+      "ogImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+    },
+    "body": {
+      "width": 666,
+      "scrollWidth": 666,
+      "imgs": [
+        {
+          "native": 1280,
+          "width": 666,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwASCgRyyH52a6YBG2_CdMNWU8zcXAWn8aLgjZhbumZGN-isgiRVX48pasSDkjLStAQcWJu9dtaVs7FA5UGTqDKtb6bi-ZrWT75Ce5Hq550ikZX7OlKqjXJACQeIpIHbFkfYB-2XvMtz-B3YJEXX2vCsgN6xXeB1MrlpcVRfFslARMcA9ownkKumXSx2c/s1600/cover.jpg"
+        },
+        {
+          "native": 600,
+          "width": 380,
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEaZ_1omJ1s3t8VKIJtW4UTowQW6AmXsOePlL7wM7fx7swSpBrGh35kgFdgl5IA_HPwtHPp1iadHAIW5XWxmsxYupbhWoADmf5uK0XtE3oNNRN7J9QJsmRzucKQ2zVz08bz66uKsypCBK0RC2yN6yV6_YQOk9aEZj-2yaeMNm6rmcav6gBoGoCaQwr5M/s1600/design-display.jpg"
+        }
+      ],
+      "frame": [
+        {
+          "width": 660,
+          "height": 550,
+          "src": "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+        }
+      ],
+      "link": [
+        "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a"
+      ]
+    },
+    "game": {
+      "width": 660,
+      "height": 550,
+      "sw": 660,
+      "sh": 550,
+      "top": 0,
+      "bottom": 550,
+      "items": [
+        {
+          "t": 0.59375,
+          "b": 78.59375,
+          "l": 110,
+          "r": 550,
+          "h": 78,
+          "w": 440,
+          "button": false
+        },
+        {
+          "t": 82.59375,
+          "b": 119.59375,
+          "l": 134.484375,
+          "r": 525.515625,
+          "h": 37,
+          "w": 391.03125,
+          "button": false
+        },
+        {
+          "t": 123.59375,
+          "b": 398.59375,
+          "l": 192.5,
+          "r": 467.5,
+          "h": 275,
+          "w": 275,
+          "button": false
+        },
+        {
+          "t": 402.59375,
+          "b": 438.390625,
+          "l": 202,
+          "r": 458,
+          "h": 35.796875,
+          "w": 256,
+          "button": false
+        },
+        {
+          "t": 442.390625,
+          "b": 486.390625,
+          "l": 122,
+          "r": 194.71875,
+          "h": 44,
+          "w": 72.71875,
+          "button": true
+        },
+        {
+          "t": 442.390625,
+          "b": 486.390625,
+          "l": 198.71875,
+          "r": 271.453125,
+          "h": 44,
+          "w": 72.734375,
+          "button": true
+        },
+        {
+          "t": 442.390625,
+          "b": 486.390625,
+          "l": 275.453125,
+          "r": 348.171875,
+          "h": 44,
+          "w": 72.71875,
+          "button": true
+        },
+        {
+          "t": 442.390625,
+          "b": 486.390625,
+          "l": 352.171875,
+          "r": 424.90625,
+          "h": 44,
+          "w": 72.734375,
+          "button": true
+        },
+        {
+          "t": 442.390625,
+          "b": 486.390625,
+          "l": 428.90625,
+          "r": 538,
+          "h": 44,
+          "w": 109.09375,
+          "button": true
+        },
+        {
+          "t": 490.390625,
+          "b": 534.390625,
+          "l": 215.59375,
+          "r": 444.390625,
+          "h": 44,
+          "w": 228.796875,
+          "button": true
+        }
+      ]
+    },
+    "partialPlayReset": true,
+    "input": "mouse",
+    "errors": []
+  }
+]

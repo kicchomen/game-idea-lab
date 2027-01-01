@@ -1,6 +1,13 @@
 {
   "title": "発案＆試遊｜新春こまの庭：回転を立て直して鈴を3つ集めよう",
   "play_url": "https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a",
-  "labels": ["ゲームアイデア","アクション","試遊"],
-  "status": "ready_for_publication"
+  "labels": [
+    "アクション",
+    "ゲームアイデア",
+    "試遊"
+  ],
+  "status": "published",
+  "public_url": "https://game-idea-lab.blogspot.com/2027/01/3.html",
+  "blogger_id": "1324732033687208742",
+  "published_at": "2027-01-01T10:28:49.137+09:00"
 }

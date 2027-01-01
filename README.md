@@ -709,3 +709,5 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](https://kicchomen.github.io/game-idea-lab/games/spinning-top/?v=20270101a)
 - [生成UIと実画面の比較](assets/spinning-top/comparison.html) · [企画・PDCA](assets/spinning-top/design-notes.md)
 - 独立エンジン検証200ランダム試行・346,203ステップ、全Nodeテスト1439/1439、最終実Chrome 8条件で勝利・失敗・再挑戦・保持・スクロールなし。物理端末と人間初見は未検証。
+
+- [公開記事](https://game-idea-lab.blogspot.com/2027/01/3.html)（1/1 10:28 JST） · [公開台帳](assets/spinning-top/publication.json) · [公開ゲーム実操作検証](assets/spinning-top/qa/public-game/browser-results.json) · [公開記事PC/スマホ実操作検証](assets/spinning-top/qa/article-public-results.json)

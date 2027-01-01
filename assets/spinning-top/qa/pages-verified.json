@@ -1,0 +1,17 @@
+{
+  "source_commit": "cd4c2b2df87eba4e43b36335d6083ee4e1cfaca7",
+  "pages_workflow": "https://github.com/kicchomen/game-idea-lab/actions/runs/53068073546",
+  "pages_workflow_passed": true,
+  "hashes": {
+    "games/spinning-top/index.html": "c635105c18ecf515effe05bac66fa1c8bceebb3db100b14fd9a87302349be43c",
+    "games/spinning-top/style.css": "c4b626e1eb2eac9cb534c5ca25c4c312f45e270ce53d609c2eddeb3a6de8fc53",
+    "games/spinning-top/engine.js": "3ff107118b45b4f9baa74797786d064fb060413164101682bbcb7128cac772c9",
+    "games/spinning-top/app.js": "9509c6adcf8e4d79a512cff9126cb0852731be55d89e439610838e7bb8519884",
+    "games/spinning-top/header.jpg": "ca7b7fea0747ce3a627a0f990cd95285add79ddc8556bfa66a9c16a238e89418",
+    "games/spinning-top/paper.jpg": "2cb6b0d36cd0271b1c1dcbe55dbe440868ec147b8646ad9ceda83cc3f472286e",
+    "assets/spinning-top/cover.jpg": "02ee749e2f95bc44d49aa8796ea23dab91c1fc712759e59917efdd02196db40c",
+    "assets/spinning-top/design-display.jpg": "91d2a4d536e3773d4d670e0459b3a9d47286a04410307e338bd953c6b2a3a973",
+    "assets/spinning-top/ui-reference.png": "2ba32868a7b2457bbe6c2080d740bf1bbf48fd1acdc7bbae3d5442a7eff25a90",
+    "assets/spinning-top/comparison.html": "6bdc53140d846ee4ac1f6f85efb2d6f8201dc04cdef7620fa7b2fc7922516a2f"
+  }
+}
