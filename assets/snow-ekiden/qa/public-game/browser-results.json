@@ -1,0 +1,330 @@
+{
+  "320x568": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 320,
+        "h": 568,
+        "scrollW": 320,
+        "scrollH": 568,
+        "bottom": 490.984375
+      },
+      "running": {
+        "w": 320,
+        "h": 568,
+        "scrollW": 320,
+        "scrollH": 568,
+        "bottom": 490.984375
+      },
+      "won": {
+        "w": 320,
+        "h": 568,
+        "scrollW": 320,
+        "scrollH": 568,
+        "bottom": 490.984375
+      },
+      "lost": {
+        "w": 320,
+        "h": 568,
+        "scrollW": 320,
+        "scrollH": 568,
+        "bottom": 490.984375
+      },
+      "retry": {
+        "w": 320,
+        "h": 568,
+        "scrollW": 320,
+        "scrollH": 568,
+        "bottom": 490.984375
+      }
+    },
+    "errors": []
+  },
+  "360x640": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 360,
+        "h": 640,
+        "scrollW": 360,
+        "scrollH": 640,
+        "bottom": 513.984375
+      },
+      "running": {
+        "w": 360,
+        "h": 640,
+        "scrollW": 360,
+        "scrollH": 640,
+        "bottom": 513.984375
+      },
+      "won": {
+        "w": 360,
+        "h": 640,
+        "scrollW": 360,
+        "scrollH": 640,
+        "bottom": 513.984375
+      },
+      "lost": {
+        "w": 360,
+        "h": 640,
+        "scrollW": 360,
+        "scrollH": 640,
+        "bottom": 513.984375
+      },
+      "retry": {
+        "w": 360,
+        "h": 640,
+        "scrollW": 360,
+        "scrollH": 640,
+        "bottom": 513.984375
+      }
+    },
+    "errors": []
+  },
+  "390x700": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 390,
+        "h": 700,
+        "scrollW": 390,
+        "scrollH": 700,
+        "bottom": 529.171875
+      },
+      "running": {
+        "w": 390,
+        "h": 700,
+        "scrollW": 390,
+        "scrollH": 700,
+        "bottom": 529.171875
+      },
+      "won": {
+        "w": 390,
+        "h": 700,
+        "scrollW": 390,
+        "scrollH": 700,
+        "bottom": 529.171875
+      },
+      "lost": {
+        "w": 390,
+        "h": 700,
+        "scrollW": 390,
+        "scrollH": 700,
+        "bottom": 529.171875
+      },
+      "retry": {
+        "w": 390,
+        "h": 700,
+        "scrollW": 390,
+        "scrollH": 700,
+        "bottom": 529.171875
+      }
+    },
+    "errors": []
+  },
+  "1100x850": {
+    "touch": false,
+    "states": {
+      "ready": {
+        "w": 1100,
+        "h": 850,
+        "scrollW": 1100,
+        "scrollH": 850,
+        "bottom": 536.3125
+      },
+      "running": {
+        "w": 1100,
+        "h": 850,
+        "scrollW": 1100,
+        "scrollH": 850,
+        "bottom": 536.3125
+      },
+      "won": {
+        "w": 1100,
+        "h": 850,
+        "scrollW": 1100,
+        "scrollH": 850,
+        "bottom": 536.3125
+      },
+      "lost": {
+        "w": 1100,
+        "h": 850,
+        "scrollW": 1100,
+        "scrollH": 850,
+        "bottom": 536.3125
+      },
+      "retry": {
+        "w": 1100,
+        "h": 850,
+        "scrollW": 1100,
+        "scrollH": 850,
+        "bottom": 536.3125
+      }
+    },
+    "errors": []
+  },
+  "288x550-embed": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 288,
+        "h": 550,
+        "scrollW": 288,
+        "scrollH": 550,
+        "bottom": 482.09375
+      },
+      "running": {
+        "w": 288,
+        "h": 550,
+        "scrollW": 288,
+        "scrollH": 550,
+        "bottom": 474.09375
+      },
+      "won": {
+        "w": 288,
+        "h": 550,
+        "scrollW": 288,
+        "scrollH": 550,
+        "bottom": 482.09375
+      },
+      "lost": {
+        "w": 288,
+        "h": 550,
+        "scrollW": 288,
+        "scrollH": 550,
+        "bottom": 474.09375
+      },
+      "retry": {
+        "w": 288,
+        "h": 550,
+        "scrollW": 288,
+        "scrollH": 550,
+        "bottom": 482.09375
+      }
+    },
+    "errors": []
+  },
+  "328x550-embed": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 328,
+        "h": 550,
+        "scrollW": 328,
+        "scrollH": 550,
+        "bottom": 495.203125
+      },
+      "running": {
+        "w": 328,
+        "h": 550,
+        "scrollW": 328,
+        "scrollH": 550,
+        "bottom": 495.203125
+      },
+      "won": {
+        "w": 328,
+        "h": 550,
+        "scrollW": 328,
+        "scrollH": 550,
+        "bottom": 495.203125
+      },
+      "lost": {
+        "w": 328,
+        "h": 550,
+        "scrollW": 328,
+        "scrollH": 550,
+        "bottom": 495.203125
+      },
+      "retry": {
+        "w": 328,
+        "h": 550,
+        "scrollW": 328,
+        "scrollH": 550,
+        "bottom": 495.203125
+      }
+    },
+    "errors": []
+  },
+  "358x550-embed": {
+    "touch": true,
+    "states": {
+      "ready": {
+        "w": 358,
+        "h": 550,
+        "scrollW": 358,
+        "scrollH": 550,
+        "bottom": 512.75
+      },
+      "running": {
+        "w": 358,
+        "h": 550,
+        "scrollW": 358,
+        "scrollH": 550,
+        "bottom": 512.75
+      },
+      "won": {
+        "w": 358,
+        "h": 550,
+        "scrollW": 358,
+        "scrollH": 550,
+        "bottom": 512.75
+      },
+      "lost": {
+        "w": 358,
+        "h": 550,
+        "scrollW": 358,
+        "scrollH": 550,
+        "bottom": 512.75
+      },
+      "retry": {
+        "w": 358,
+        "h": 550,
+        "scrollW": 358,
+        "scrollH": 550,
+        "bottom": 512.75
+      }
+    },
+    "errors": []
+  },
+  "660x550-embed": {
+    "touch": false,
+    "states": {
+      "ready": {
+        "w": 660,
+        "h": 550,
+        "scrollW": 660,
+        "scrollH": 550,
+        "bottom": 536.3125
+      },
+      "running": {
+        "w": 660,
+        "h": 550,
+        "scrollW": 660,
+        "scrollH": 550,
+        "bottom": 536.3125
+      },
+      "won": {
+        "w": 660,
+        "h": 550,
+        "scrollW": 660,
+        "scrollH": 550,
+        "bottom": 536.3125
+      },
+      "lost": {
+        "w": 660,
+        "h": 550,
+        "scrollW": 660,
+        "scrollH": 550,
+        "bottom": 536.3125
+      },
+      "retry": {
+        "w": 660,
+        "h": 550,
+        "scrollW": 660,
+        "scrollH": 550,
+        "bottom": 536.3125
+      }
+    },
+    "errors": []
+  }
+}

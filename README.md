@@ -718,3 +718,6 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - [試遊](https://kicchomen.github.io/game-idea-lab/games/snow-ekiden/?v=20270102a)
 - [生成UIと実試遊比較](assets/snow-ekiden/comparison.html) · [企画・PDCA](assets/snow-ekiden/design-notes.md)
 - 独立レビュー後の8テスト、最終実Chrome8条件で勝敗・各ペースから開始・再挑戦・キーボード操作・画面内表示。物理端末と人間初見は未検証。
+
+- [公開記事](https://game-idea-lab.blogspot.com/2027/01/blog-post.html)（1/2 16:38 JST） · [公開台帳](assets/snow-ekiden/publication.json) · [公開ゲーム実操作検証](assets/snow-ekiden/qa/public-game/browser-results.json) · [公開記事PC/スマホ実操作検証](assets/snow-ekiden/qa/article-public-results.json)
+- 全Nodeテスト1421/1421、公開Pagesの4本の実装ファイル完全一致、公開ゲーム8条件・公開記事4幅で成功／失敗／再挑戦、操作表示と画像表示を検証。

@@ -1,9 +1,9 @@
 const {chromium}=require('playwright');
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
-const root=path.join(__dirname,'..'),qa=path.join(root,'assets/snow-ekiden/qa');
+const root=path.join(__dirname,'..'),qa=process.env.QA_DIR||path.join(root,'assets/snow-ekiden/qa');
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
 const server=http.createServer((req,res)=>{const f=path.join(root,new URL(req.url,'http://localhost').pathname.replace(/^\//,''));if(!fs.existsSync(f)){res.statusCode=404;return res.end()}const p=fs.statSync(f).isDirectory()?path.join(f,'index.html'):f;res.setHeader('Content-Type',mime[path.extname(p)]||'application/octet-stream');res.end(fs.readFileSync(p));});
-(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port+'/games/snow-ekiden/';
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const url=process.env.GAME_URL||'http://127.0.0.1:'+server.address().port+'/games/snow-ekiden/';
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined,headless:true,args:['--disable-dev-shm-usage']});const out={};
 try{for(const [w,h,touch,embed] of [[320,568,true,false],[360,640,true,false],[390,700,true,false],[1100,850,false,false],[288,550,true,true],[328,550,true,true],[358,550,true,true],[660,550,false,true]]){
 const page=await browser.newPage({viewport:{width:w,height:h},hasTouch:touch,isMobile:touch});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.clock.install();await page.goto(url);
