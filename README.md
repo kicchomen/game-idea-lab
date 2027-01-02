@@ -711,3 +711,10 @@ Node: `node --test tests/seal-broadcast.test.cjs`。ブラウザ: ローカル�
 - 独立エンジン検証200ランダム試行・346,203ステップ、全Nodeテスト1439/1439、最終実Chrome 8条件で勝利・失敗・再挑戦・保持・スクロールなし。物理端末と人間初見は未検証。
 
 - [公開記事](https://game-idea-lab.blogspot.com/2027/01/3.html)（1/1 10:28 JST） · [公開台帳](assets/spinning-top/publication.json) · [公開ゲーム実操作検証](assets/spinning-top/qa/public-game/browser-results.json) · [公開記事PC/スマホ実操作検証](assets/spinning-top/qa/article-public-results.json)
+
+## 雪晴れ駅伝 / Snow Ekiden（2027-01-02）
+
+平地・上り・下りの800m、30秒レース。ペース3択と体力配分でライバルより先にゴールし、たすきをつなぐ。スマホはタップ、PCは1/2/3、Rで再挑戦。無音、外部依存なし。
+- [試遊](https://kicchomen.github.io/game-idea-lab/games/snow-ekiden/?v=20270102a)
+- [生成UIと実試遊比較](assets/snow-ekiden/comparison.html) · [企画・PDCA](assets/snow-ekiden/design-notes.md)
+- 独立レビュー後の8テスト、最終実Chrome8条件で勝敗・各ペースから開始・再挑戦・キーボード操作・画面内表示。物理端末と人間初見は未検証。
